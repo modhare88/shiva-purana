@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 10 — The State of the Brahmāṇḍa — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Vāyavīya Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Pūrva Bhāga</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — The State of the Brahmāṇḍa</a><span>&rsaquo;</span><span class="here">Adhyāya 10 — The State of the Brahmāṇḍa</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 10 — The State of the Brahmāṇḍa</span><span class="bl-mr lang-mr">दशमोऽध्यायः — ब्रह्माण्डस्थितिवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">दशमोऽध्यायः — ब्रह्माण्डस्थितिवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Vāyu describes the evolutes from buddhi to the viśeṣas, the birth and mutual support of Brahmā, Viṣṇu and Rudra, the production and seven coverings of the Egg, Brahmā within it, and crores of such Eggs under Maheśvara&#x27;s resolve.</span><span class="bl-mr lang-mr">वायू बुद्धीपासून विशेषांपर्यंतचे विकार, ब्रह्मा, विष्णू व रुद्र यांचा जन्म व परस्पर आधार, अण्डाची उत्पत्ती व सात आवरणे, त्यातील ब्रह्मा आणि महेश्वराच्या संकल्पाखाली अशा अण्डांच्या कोटी वर्णन करतात.</span> &middot; <span class="bl-en lang-en">48 verses</span><span class="bl-mr lang-mr">48 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The colophon title is brahmāṇḍa-sthiti, &#x27;the state of the Egg&#x27;, and the chapter delivers a full Sāṅkhya-style evolution ending in the Egg and its seven coverings, framed by the trimūrti&#x27;s mutual support and Maheśvara&#x27;s resolve. Verses 45–48 are in eleven-syllable metre (Triṣṭubh by scan); verse 27 scans 17 + 16 and is held for metre.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कोलोफनचे शीर्षक ब्रह्माण्डस्थिती असून अध्याय अण्ड व त्याच्या सात आवरणांवर संपणारा पूर्ण सांख्यप्रकारचा विकास देतो, त्रिमूर्तींच्या परस्पर आधाराने व महेश्वराच्या संकल्पाने चौकटबद्ध. श्लोक ४५–४८ अकरा अक्षरांच्या छंदात (गणनेने त्रिष्टुभ्) आहेत; श्लोक २७ ची गणना १७ + १६ असून छंदासाठी held आहे.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident print/OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">evolutes from buddhi to viśeṣas; ahaṅkāra threefold</span><span class="bl-mr lang-mr">बुद्धीपासून विशेषांपर्यंत विकार; त्रिधा अहंकार</span></li><li><span class="bl-en lang-en">trimūrti born from evolutes, mutually supporting</span><span class="bl-mr lang-mr">विकारांपासून जन्मलेली, परस्पर आधार देणारी त्रिमूर्ती</span></li><li><span class="bl-en lang-en">the Egg, Brahmā within, seven tenfold coverings</span><span class="bl-mr lang-mr">अण्ड, त्यातील ब्रह्मा, सात दशगुण आवरणे</span></li><li><span class="bl-en lang-en">crores of Eggs; all by Maheśvara&#x27;s resolve</span><span class="bl-mr lang-mr">अण्डांच्या कोटी; सर्व महेश्वराच्या संकल्पाने</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 43 verses</a></li><li><a href="verse-45.html"><span class="deva">त्रिष्टुभ्</span> &middot; Triṣṭubh &mdash; 11 × 4 &middot; 4 verses</a></li><li>Held &mdash; no pill yet &middot; 1 verse</li></ul><p class="meta"><a href="../../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">7.1.10.1</span>
+  <span><span class="deva verse-first">पुरुषाधिष्ठितात्पूर्वमव्यक्तादीश्वराज्ञया । बुद्ध्यादयो विशेषान्ता विकाराश्चाभवन् क्रमात्</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">7.1.10.2</span>
+  <span><span class="deva verse-first">ततस्तेभ्यो विकारेभ्यो रुद्रो विष्णुः पितामहः । कारणत्वेन सर्वेषां त्रयो देवाः प्रजज्ञिरे</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">7.1.10.3</span>
+  <span><span class="deva verse-first">सर्वतो भुवनव्याप्तिशक्तिमव्याहतां क्वचित् । ज्ञानमप्रतिमं शश्वदैश्वर्यं चाणिमादिकम्</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">7.1.10.4</span>
+  <span><span class="deva verse-first">सृष्टिस्थितिलयाख्येषु कर्मसु त्रिषु हेतुताम् । प्रभुत्वेन सहैतेषां प्रसीदति महेश्वरः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">7.1.10.5</span>
+  <span><span class="deva verse-first">कल्पान्तरे पुनस्तेषामस्पर्द्धाबुद्धिमोहिनाम् । सर्गरक्षालयाचारं प्रत्येकं प्रददौ च सः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">7.1.10.6</span>
+  <span><span class="deva verse-first">एते परस्परोत्पन्ना धारयन्ति परस्परम् । परस्परेण वर्द्धन्ते परस्परमनुव्रताः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">7.1.10.7</span>
+  <span><span class="deva verse-first">क्वचिद्ब्रह्मा क्वचिद्विष्णुः क्वचिद् रुद्रः प्रशस्यते । नानेन तेषामाधिक्यमैश्वर्यं चातिरिच्यते</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">7.1.10.8</span>
+  <span><span class="deva verse-first">मूर्खा निन्दन्ति तान्वाग्भिः संरम्भाभिनिवेशिनः । यातुधाना भवन्त्येव पिशाचाश्च न संशयः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">7.1.10.9</span>
+  <span><span class="deva verse-first">देवो गुणत्रयातीतश्चतुर्व्यूहो महेश्वरः । सकलः सकलाधारः शक्तेरुत्पत्तिकारणम्</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">7.1.10.10</span>
+  <span><span class="deva verse-first">सोऽयमात्मा त्रयस्यास्य प्रकृतेः पुरुषस्य च । लीलाकृतजगत्सृष्टिरीश्वरत्वे व्यवस्थितः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">7.1.10.11</span>
+  <span><span class="deva verse-first">यः सर्वस्मात्परो नित्यो निष्कलः परमेश्वरः । स एव च तदाधारस्तदात्मा तदधिष्ठितः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">7.1.10.12</span>
+  <span><span class="deva verse-first">तस्मान्महेश्वरश्चैव प्रकृतिः पुरुषस्तथा । सदाशिवो भवो विष्णुर्ब्रह्मा सर्वं शिवात्मकम्</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">7.1.10.13</span>
+  <span><span class="deva verse-first">प्रधानात्प्रथमं जज्ञे बुद्धिः ख्यातिर्मतिर्महान् । महत्तत्त्वस्य सङ्क्षोभादहङ्कारस्त्रिधाऽभवत्</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">7.1.10.14</span>
+  <span><span class="deva verse-first">अहङ्कारश्च भूतानि तन्मात्राणीन्द्रियाणि च । वैकारिकादहङ्कारात्सत्त्वोद्रिक्तात्तु सात्त्विकः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">7.1.10.15</span>
+  <span><span class="deva verse-first">वैकारिकः स सर्गस्तु युगपत्सम्प्रवर्तते । बुद्धीन्द्रियाणि पञ्चैव पञ्चकर्मेन्द्रियाणि च</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">7.1.10.16</span>
+  <span><span class="deva verse-first">एकादशं मनस्तत्र स्वगुणेनोभयात्मकम् । तमोयुक्तादहङ्काराद्भूततन्मात्रसम्भवः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">7.1.10.17</span>
+  <span><span class="deva verse-first">भूतानामादिभूतत्वाद् भूतादिः कथ्यते तु सः । भूतादेः शब्दमात्रं स्यात्तत्र चाकाशसम्भवः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">7.1.10.18</span>
+  <span><span class="deva verse-first">आकाशात्स्पर्श उत्पन्नः स्पर्शाद्वायुसमुद्भवः । वायो रूपं ततस्तेजस्तेजसो रससम्भवः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">7.1.10.19</span>
+  <span><span class="deva verse-first">रसादापः समुत्पन्नास्ताभ्यो गन्धसमुद्भवः । गन्धाच्च पृथिवी जाता भूतेभ्योऽन्यच्चराचरम्</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">7.1.10.20</span>
+  <span><span class="deva verse-first">पुरुषाधिष्ठितत्वाच्च अव्यक्तानुग्रहेण च । महदादिविशेषान्ता ह्यण्डमुत्पादयन्ति ते</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">7.1.10.21</span>
+  <span><span class="deva verse-first">तत्र कार्यं च करणं संसिद्धं ब्रह्मणो यदा । तदण्डे सुप्रवृद्धोऽभूत् क्षेत्रज्ञो ब्रह्मसञ्ज्ञितः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">7.1.10.22</span>
+  <span><span class="deva verse-first">स वै शरीरी प्रथमः स वै पुरुष उच्यते । आदिकर्ता स भूतानां ब्रह्माग्रे समवर्तत</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">7.1.10.23</span>
+  <span><span class="deva verse-first">तस्येश्वरस्याप्रतिमा ज्ञानवैराग्यलक्षणा । धर्मैश्वर्यकरी बुद्धिर्ब्राह्मी यज्ञेऽभिमानिनः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">7.1.10.24</span>
+  <span><span class="deva verse-first">अव्यक्ताज्जायते तस्य मनसा यद्यदीप्सितम् । वशीकृतत्वात्त्रैगुण्यात्सापेक्षत्वात्स्वभावतः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">7.1.10.25</span>
+  <span><span class="deva verse-first">त्रिधा विभज्य चात्मानं त्रैलोक्ये सम्प्रवर्त्तते । सृजते ग्रसते चैव वीक्षते च त्रिभिः स्वयम्</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">7.1.10.26</span>
+  <span><span class="deva verse-first">चतुर्मुखस्तु ब्रह्मत्वे कालत्वे अन्तकः स्मृतः । सहस्रमूर्द्धा पुरुषस्तिस्रोऽवस्थास्स्वयम्भुवः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">7.1.10.27</span>
+  <span><span class="deva verse-first">सत्त्वं रजश्च ब्रह्मत्वे च कालत्वे च तमो रजः । विष्णुत्वे केवलं सत्त्वं गुणवृद्धिस्त्रिधा विभोः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">7.1.10.28</span>
+  <span><span class="deva verse-first">ब्रह्मत्वे सृजते लोकान् कालत्वे सङ्क्षिपत्यपि । पुरुषत्वेऽत्युदासीनः कर्म च त्रिविधं विभोः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">7.1.10.29</span>
+  <span><span class="deva verse-first">एवं त्रिधा विभिन्नत्वाद् ब्रह्मा त्रिगुण उच्यते । चतुर्द्धा प्रविभक्तत्वाच्चातुर्व्यूहः प्रकीर्तितः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">7.1.10.30</span>
+  <span><span class="deva verse-first">आदित्वादादिदेवोऽसावजातत्वादजः स्मृतः । पाति यस्मात्प्रजाः सर्वाः प्रजापतिरिति स्मृतः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">7.1.10.31</span>
+  <span><span class="deva verse-first">हिरण्मयस्तु यो मेरुस्तस्योल्बं सुमहात्मनः । गर्भोदकं समुद्राश्च जरायुश्चाऽपि पर्वताः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">7.1.10.32</span>
+  <span><span class="deva verse-first">तस्मिन्नण्डे त्विमे लोका अन्तर्विश्वमिदं जगत् । चन्द्रादित्यौ सनक्षत्रौ सग्रहौ सह वायुना</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">7.1.10.33</span>
+  <span><span class="deva verse-first">अद्भिर्दशगुणाभिस्तु बाह्यतोऽण्डं समावृतम् । आपो दशगुणेनैव तेजसा बहिरावृताः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">7.1.10.34</span>
+  <span><span class="deva verse-first">तेजो दशगुणेनैव वायुना बहिरावृतम् । आकाशेनावृतो वायुः खं च भूतादिनाऽऽवृतम्</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">7.1.10.35</span>
+  <span><span class="deva verse-first">भूतादिर्महता तद्वदव्यक्तेनावृतो महान् । एतैरावरणैरण्डं सप्तभिर्बहिरावृतम्</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">7.1.10.36</span>
+  <span><span class="deva verse-first">एतदावृत्य चान्योऽन्यमष्टौ प्रकृतयः स्थिताः । सृष्टिपालनविध्वंसकर्मकर्त्र्यो द्विजोत्तमाः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">7.1.10.37</span>
+  <span><span class="deva verse-first">एवं परस्परोत्पन्ना धारयन्ति परस्परम् । आधाराधेयभावेन विकारास्तु विकारिषु</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">7.1.10.38</span>
+  <span><span class="deva verse-first">कूर्मोऽङ्गानि यथा पूर्वं प्रसार्य्य विनियच्छति । विकारांश्च तथाऽव्यक्तं सृष्ट्वा भूयो नियच्छति</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">7.1.10.39</span>
+  <span><span class="deva verse-first">अव्यक्तप्रभवं सर्वमानुलोम्येन जायते । प्राप्ते प्रलयकाले तु प्रातिलोम्येऽनुलीयते</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">7.1.10.40</span>
+  <span><span class="deva verse-first">गुणाः कालवशादेव भवन्ति विषमाः समाः । गुणसाम्ये लयो ज्ञेयो वैषम्ये सृष्टिरुच्यते</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">7.1.10.41</span>
+  <span><span class="deva verse-first">तदिदं ब्रह्मणो योनिरेतदण्डं घनं महत् । ब्रह्मणः क्षेत्रमुद्दिष्टं ब्रह्मा क्षेत्रज्ञ उच्यते</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">7.1.10.42</span>
+  <span><span class="deva verse-first">इतीदृशानामण्डानां कोट्यो ज्ञेयाः सहस्रशः । सर्वगत्वात्प्रधानस्य तिर्य्यगूर्ध्वमधः स्थिताः</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">7.1.10.43</span>
+  <span><span class="deva verse-first">तत्र तत्र चतुर्वक्त्रा ब्रह्माणो हरयो भवाः । सृष्टा प्रधानेन तथा लब्ध्वा शम्भोस्तु सन्निधिम्</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">7.1.10.44</span>
+  <span><span class="deva verse-first">महेश्वरः परोव्यक्तादण्डमव्यक्तसम्भवम् । अण्डाज्जज्ञे विभुर्ब्रह्मा लोकास्तेन कृतास्त्विमे</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">7.1.10.45</span>
+  <span><span class="deva verse-first">अबुद्धिपूर्वः कथितो मयैषः प्रधानसर्गः प्रथमः प्रवृत्तः । आत्यन्तिकश्च प्रलयोऽन्तकाले लीलाकृतः केवलमीश्वरस्य</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">7.1.10.46</span>
+  <span><span class="deva verse-first">यत्तत्स्मृतं कारणमप्रमेयं ब्रह्म प्रधानं प्रकृतेः प्रसूतिः । अनादिमध्यान्तमनन्तवीर्यं शुक्लं सुरक्तं पुरुषेण युक्तम्</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">7.1.10.47</span>
+  <span><span class="deva verse-first">उत्पादकत्वाद्रजसोऽतिरेका ल्लोकस्य सन्तानविवृद्धिहेतून् । अष्टौ विकारानपि चादिकाले सृष्ट्वा समश्नाति तथान्तकाले</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">7.1.10.48</span>
+  <span><span class="deva verse-first">प्रकृत्यवस्थापितकारणानां या च स्थितिर्या च पुनः प्रवृत्तिः । तत्सर्वमप्राकृतवैभवस्य सङ्कल्पमात्रेण महेश्वरस्य</span><span class="verse-spk">वायुः &rarr; मुनयः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-09/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 9 — Creatorship of Creation, Preservation and Dissolution</div></a><a class="next" href="../adhyaya-11/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 11 — Creation and the Rest</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
