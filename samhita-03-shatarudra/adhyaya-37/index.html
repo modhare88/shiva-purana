@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 37 — Kirātāvatāra — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Śatarudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 37 — Kirātāvatāra</a><span>&rsaquo;</span><span class="here">Adhyāya 37 — Kirātāvatāra</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 37 — Kirātāvatāra</span><span class="bl-mr lang-mr">सप्तत्रिंशोऽध्यायः — व्यासोपदेशवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">सप्तत्रिंशोऽध्यायः — व्यासोपदेशवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Vyāsa counsels the Pāṇḍavas; Arjuna is sent to win Śiva by tapas</span><span class="bl-mr lang-mr">व्यास पांडवांना उपदेश करतात; अर्जुन शिवाला तपाने प्रसन्न करायला जातो</span> &middot; <span class="bl-en lang-en">68 verses</span><span class="bl-mr lang-mr">68 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The Kirāta story begins not with Śiva but with the Pāṇḍavas in exile — hungry, humiliated, and afraid of the enemy&#x27;s strength. Two rescues frame the chapter: Kṛṣṇa&#x27;s, when a single leaf satisfies a sage&#x27;s hunger, and Vyāsa&#x27;s, when a teacher&#x27;s word steadies five despairing brothers. Both rescues point the same way: the gods&#x27; strength is won not by force but by worship, and the worship must be Arjuna&#x27;s own. The chapter is therefore a sending-forth: Vyāsa names the mountain, the mantra and the order of the quest, and Arjuna sets out.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>किरातकथा शिवापासून सुरू होत नाही, तर वनवासातील पांडवांपासून — भुकेले, अपमानित आणि शत्रूच्या बळाला भ्यालेले. दोन तारण अध्यायाची चौकट घालतात: कृष्णाचे, जेव्हा एका पानाने ऋषीची भूक भागते, आणि व्यासांचे, जेव्हा शिक्षकाचा शब्द पाच निराश भावांना स्थिर करतो. दोन्ही तारण एकाच दिशेने बोट दाखवतात: देवांचे बळ बळाने नव्हे, तर उपासनेने मिळते आणि ती उपासना अर्जुनाची स्वतःची असली पाहिजे. म्हणून हा अध्याय एक प्रस्थान आहे: व्यास पर्वत, मंत्र आणि शोधाचा क्रम सांगतात आणि अर्जुन निघतो.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident misprints are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">The Pāṇḍavas in the Dvaita forest</span><span class="bl-mr lang-mr">द्वैतवनातील पांडव</span></li><li><span class="bl-en lang-en">Durvāsā&#x27;s visit and Kṛṣṇa&#x27;s rescue</span><span class="bl-mr lang-mr">दुर्वासांचे आगमन आणि कृष्णाचे तारण</span></li><li><span class="bl-en lang-en">Kṛṣṇa tells how he worshipped Śiva</span><span class="bl-mr lang-mr">कृष्ण सांगतो — त्याने शिवाची उपासना कशी केली</span></li><li><span class="bl-en lang-en">The spy&#x27;s report of Duryodhana&#x27;s strength</span><span class="bl-mr lang-mr">दुर्योधनाच्या बळाचा हेराचा अहवाल</span></li><li><span class="bl-en lang-en">Vyāsa&#x27;s arrival and counsel</span><span class="bl-mr lang-mr">व्यासांचे आगमन आणि उपदेश</span></li><li><span class="bl-en lang-en">Truth as the Pāṇḍavas&#x27; strength</span><span class="bl-mr lang-mr">सत्य हेच पांडवांचे बळ</span></li><li><span class="bl-en lang-en">Arjuna sent to Indrakīla for tapas</span><span class="bl-mr lang-mr">अर्जुन इंद्रकीलावर तपाला पाठवला</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 68 verses</a></li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">3.37.1</span>
+  <span><span class="deva verse-first">शृणु प्राज्ञ किराताख्यमवतारं पिनाकिनः । मूकं च हतवान्प्रीतो योऽर्जुनाय वरं ददौ ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">3.37.2</span>
+  <span><span class="deva verse-first">सुयोधनजितास्ते वै पाण्डवाः प्रवराश्च ते । द्रौपद्या च तया साध्व्या द्वैताख्यं वनमाययुः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">3.37.3</span>
+  <span><span class="deva verse-first">तत्रैव सूर्यदत्तां वै स्थालीं चाश्रित्य ते तदा । कालं च वाहयामासुः सुखेन किल पाण्डवाः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">3.37.4</span>
+  <span><span class="deva verse-first">छलार्थं प्रेरितस्तेन दुर्वासा मुनिपुङ्गवः । सुयोधनेन विप्रेन्द्र पाण्डवान्तिकमादरात् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">3.37.5</span>
+  <span><span class="deva verse-first">छात्रैः स्वैर्वायुतैः सार्धं ययाचे तत्र तान्मुदा । भोज्यं चित्तेप्सितं वै स तेभ्यश्चैव समागतः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">3.37.6</span>
+  <span><span class="deva verse-first">स्वीकृत्य पाण्डवैस्तैस्तैः स्नानार्थं प्रेषितास्तदा । दुर्वासःप्रमुखाश्चैव मुनयश्च तपस्विनः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">3.37.7</span>
+  <span><span class="deva verse-first">अथ ते पाण्डवाः सर्वे अन्नाभावान्मुनीश्वर । दुःखिताश्च तदा प्राणांस्त्यक्तुं चित्ते समादधुः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">3.37.8</span>
+  <span><span class="deva verse-first">द्रौपद्या च स्मृतः कृष्ण आगतस्तत्क्षणादपि । शाकं च भक्षयित्वा तु तेषां तृप्तिं समादधत् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">3.37.9</span>
+  <span><span class="deva verse-first">दुर्वासाश्च तदा शिष्यांस्तृप्तान् ज्ञात्वा ययौ पुनः । पाण्डवाः कृच्छ्रनिर्मुक्ताः कृष्णस्य कृपया तदा ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">3.37.10</span>
+  <span><span class="deva verse-first">अथ ते पाण्डवाः कृष्णं पप्रच्छुः किं भविष्यति । बलवान् शत्रुरुत्पन्नः किं कार्यं तद्वद प्रभो ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">3.37.11</span>
+  <span><span class="deva verse-first">इति पृष्टस्तदा तैस्तु श्रीकृष्णः पाण्डवैर्मुने । स्मृत्वा शिवपदाम्भोजौ पाण्डवानिदमब्रवीत् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">3.37.12</span>
+  <span><span class="deva verse-first">श्रूयतां पाण्डवाः श्रेष्ठाः श्रुत्वा कर्तव्यमेव हि । मद्वृत्तान्तं विशेषेण शिवसेवासमन्वितम् ॥</span><span class="verse-spk">श्रीकृष्णः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">3.37.13</span>
+  <span><span class="deva verse-first">द्वारकां च मया गत्वा शत्रूणां विजिगीषया । विचार्य चोपदेशांश्च ह्युपमन्योर्महात्मनः ॥</span><span class="verse-spk">श्रीकृष्णः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">3.37.14</span>
+  <span><span class="deva verse-first">मया ह्याराधितः शम्भुः प्रसन्नः परमेश्वरः । बटुके पर्वतश्रेष्ठे सप्तमासं सुसेवितः ॥</span><span class="verse-spk">श्रीकृष्णः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">3.37.15</span>
+  <span><span class="deva verse-first">इष्टान्कामानदान्मह्यं विश्वेशश्च स्वयं स्थितः । तत्प्रभावान्मया सर्वसामर्थ्यं लब्धमुत्तमम् ॥</span><span class="verse-spk">श्रीकृष्णः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">3.37.16</span>
+  <span><span class="deva verse-first">इदानीं सेव्यते देवो भुक्तिमुक्तिफलप्रदः । यूयं सेवत तं शम्भुमपि सर्वसुखावहम् ॥</span><span class="verse-spk">श्रीकृष्णः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">3.37.17</span>
+  <span><span class="deva verse-first">इत्युक्त्वान्तर्दधे कृष्ण आश्वास्याथ च पाण्डवान् । द्वारकामगमच्छीघ्रं स्मरन् शिवपदाम्बुजम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">3.37.18</span>
+  <span><span class="deva verse-first">पाण्डवा अथ भिल्लं च प्रेषयामासुरोजसा । गुणानां च परीक्षार्थं तस्य दुर्योधनस्य च ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">3.37.19</span>
+  <span><span class="deva verse-first">सोऽपि सर्वं च तत्रत्यं दुर्योधनगुणोदयम् । समीचीनं च तज्ज्ञात्वा पुनः प्राप प्रभून्प्रति ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">3.37.20</span>
+  <span><span class="deva verse-first">तदुक्तं ते निशम्यैवं दुःखं प्रापुर्मुनीश्वर । परस्परं समूचुस्ते पाण्डवा अतिदुःखिताः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">3.37.21</span>
+  <span><span class="deva verse-first">किं कर्तव्यं क्व गन्तव्यमस्माभिरधुना युधि । समर्था अपि वै सर्वे सत्यपाशेन यन्त्रिताः ॥</span><span class="verse-spk">पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">3.37.22</span>
+  <span><span class="deva verse-first">एतस्मिन्समये व्यासो भस्मभूषितमस्तकः । रुद्राक्षाभरणश्चायाज्जटाजूटविभूषितः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">3.37.23</span>
+  <span><span class="deva verse-first">पञ्चाक्षरं जपन्मन्त्रं शिवप्रेमसमाकुलः । तेजसां च स्वयंराशिः साक्षाद्धर्म इवापरः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">3.37.24</span>
+  <span><span class="deva verse-first">तं दृष्ट्वा ते तदा प्रीता उत्थाय पुरतः स्थिताः । दत्त्वासनं तदा तस्मै कुशाजिनसुशोभितम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">3.37.25</span>
+  <span><span class="deva verse-first">तत्रोपविष्टं तं व्यासं पूजयन्ति स्म हर्षिताः । स्तुतिं च विविधां कृत्वा धन्याः स्म इति वादिनः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">3.37.26</span>
+  <span><span class="deva verse-first">तपश्चैव सुसन्तप्तं दानानि विविधानि च । तत्सर्वं सफलं जातं तृप्तास्ते दर्शनात्प्रभो ॥</span><span class="verse-spk">पाण्डवाः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">3.37.27</span>
+  <span><span class="deva verse-first">दुःखं च दूरतो जातं दर्शनात्ते पितामह । दुष्टैश्चैव महादुःखं दत्तं नः क्रूरकर्मभिः ॥</span><span class="verse-spk">पाण्डवाः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">3.37.28</span>
+  <span><span class="deva verse-first">श्रीमतां दर्शने जाते दुःखं चैव गमिष्यति । कदाचिन्न गतं तत्र निश्चयोऽयं विचारितः ॥</span><span class="verse-spk">पाण्डवाः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">3.37.29</span>
+  <span><span class="deva verse-first">महतामाश्रमे प्राप्ते समर्थे सर्वकर्मणि । यदि दुःखं न गच्छेत्तु दैवमेवात्र कारणम् ॥</span><span class="verse-spk">पाण्डवाः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">3.37.30</span>
+  <span><span class="deva verse-first">निश्चयेनैव गच्छेत्तु दारिद्यं दुःखकारणम् । महतां च स्वभावोऽयं कल्पवृक्षसमो मतः ॥</span><span class="verse-spk">पाण्डवाः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">3.37.31</span>
+  <span><span class="deva verse-first">तद्गुणानेव गणयन्महतो वस्तुमात्रतः । आश्रयस्य वशादेव पुंसो वै जायते प्रभो ॥</span><span class="verse-spk">पाण्डवाः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">3.37.32</span>
+  <span><span class="deva verse-first">लघुत्वं च महत्त्वं च नात्र कार्या विचारणा । उत्तमानां स्वभावोऽयं यद्दीनप्रतिपालनम् ॥</span><span class="verse-spk">पाण्डवाः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">3.37.33</span>
+  <span><span class="deva verse-first">रङ्कस्य लक्षणं लोके ह्यतिश्रेयस्करं मतम् । पुरोऽस्य परयत्नो वै सुजनानां च सेवनम् ॥</span><span class="verse-spk">पाण्डवाः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">3.37.34</span>
+  <span><span class="deva verse-first">अतः परं च भाग्यं वै दोषश्चैव न दीयताम् । एतस्मात्कारणात्स्वामिंस्त्वयि दृष्टो शुभं तदा ॥</span><span class="verse-spk">पाण्डवाः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">3.37.35</span>
+  <span><span class="deva verse-first">त्वदागमनमात्रेण सन्तुष्टानि मनांसि नः । दिशोपदेशं येनाशु दुःखं नष्टं भवेच्च नः ॥</span><span class="verse-spk">पाण्डवाः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">3.37.36</span>
+  <span><span class="deva verse-first">इत्येतद्वचनं श्रुत्वा पाण्डवानां महामुनिः । प्रसन्नमानसो भूत्वा व्यासश्चैवाब्रवीदिदम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">3.37.37</span>
+  <span><span class="deva verse-first">हे पाण्डवाश्च यूयं वै न कष्टं कर्तुमर्हथ । धन्याः स्थ कृतकृत्याः स्थ सत्यं नैव विलोपितम् ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">3.37.38</span>
+  <span><span class="deva verse-first">सुजनानां स्वभावोऽयं प्राणान्तेऽपि सुशोभनः । धर्मं त्यजन्ति नैवात्र सत्यं सफलभाजनम् ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">3.37.39</span>
+  <span><span class="deva verse-first">अस्माकं चैव यूयं च ते चापि समतां गताः । तथापि पक्षपातो वै धर्मिष्ठानां मतो बुधैः ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">3.37.40</span>
+  <span><span class="deva verse-first">धृतराष्ट्रेन दुष्टेन प्रथमं च ह्यचक्षुषा । धर्मस्त्यक्तः स्वयं लोभाद्युष्माकं राज्यमाहृतम् ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">3.37.41</span>
+  <span><span class="deva verse-first">तस्य यूयं च ते चापि पुत्रा एव न संशयः । पितर्यपरते बाला अनुकम्प्या महात्मनः ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">3.37.42</span>
+  <span><span class="deva verse-first">पश्चात्पुत्रश्च तेनैव वारितो न कदाचन । अनर्थो नैव जायेत यच्चैवं च कृतं तदा ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">3.37.43</span>
+  <span><span class="deva verse-first">अतः परं च यज्जातं तज्जातं नान्यथा भवेत् । अयं दुष्टो भवन्तश्च धर्मिष्ठाः सत्यवादिनः ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">3.37.44</span>
+  <span><span class="deva verse-first">तस्मादन्ते च तस्यैवाशुभं हि भविता ध्रुवम् । यच्चैव वापितं बीजं तत्प्ररोहो भवेदिह ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">3.37.45</span>
+  <span><span class="deva verse-first">तस्माद्दुःखं न कर्तव्यं भवद्भिः सर्वथा ध्रुवम् । भविष्यति शुभं वो हि नात्र कार्या विचारणा ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">3.37.46</span>
+  <span><span class="deva verse-first">इत्युक्त्वा पाण्डवाः सर्वे तेन व्यासेन प्रीणिताः । युधिष्ठिरमुखास्ते च पुनरेवाब्रुवन्वचः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">3.37.47</span>
+  <span><span class="deva verse-first">सत्यमुक्तं त्वया नाथ दुष्टैर्दुःखं निरन्तरम् । दुष्टात्मभिर्वने चापि दीयते हि मुहुर्मुहुः ॥</span><span class="verse-spk">पाण्डवाः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">3.37.48</span>
+  <span><span class="deva verse-first">तन्नाशयाशुभं मेऽद्य किञ्चिद्देयं शुभं विभो । कृष्णेन कथितं पूर्वमाराध्यः शङ्करः सदा ॥</span><span class="verse-spk">पाण्डवाः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">3.37.49</span>
+  <span><span class="deva verse-first">प्रमादश्च कृतोऽस्माभिस्तद्वचः शिथिलीकृतम् । स देवमार्गस्तु पुनरिदानीमुपदिश्यताम् ॥</span><span class="verse-spk">पाण्डवाः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">3.37.50</span>
+  <span><span class="deva verse-first">इत्येतद्वचनं श्रुत्वा व्यासो हर्षसमन्वितः । उवाच पाण्डवान्प्रीत्या स्मृत्वा शिवपदाम्बुजम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">3.37.51</span>
+  <span><span class="deva verse-first">श्रूयतां वचनं मेऽद्य पाण्डवा धर्मबुद्धयः । सत्यमुक्तं तु कृष्णेन मया संसेव्यते शिवः ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">3.37.52</span>
+  <span><span class="deva verse-first">भवद्भिः सेव्यतां प्रीत्या सुखं स्यादतुलं सदा । सर्वदुःखं भवत्येव शिवासेवात एव हि ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">3.37.53</span>
+  <span><span class="deva verse-first">अथ पञ्चसु तेष्वेव विचार्य शिवपूजने । अर्जुनं योग्यमुच्चार्य व्यासो मुनिवरस्तथा ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">3.37.54</span>
+  <span><span class="deva verse-first">तपःस्थानं विचार्यैवं ततः स मुनिसत्तमः । पाण्डवान्धर्मसन्निष्ठान्पुनरेवाब्रवीदिदम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">3.37.55</span>
+  <span><span class="deva verse-first">श्रूयतां पाण्डवाः सर्वे कथयामि हितं सदा । शिवं सर्वं परं दृष्ट्वा परं ब्रह्म सतां गतिम् ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">3.37.56</span>
+  <span><span class="deva verse-first">ब्रह्मादित्रिपरार्द्धान्तं यत्किञ्चिद् दृश्यते जगत् । तत्सर्वं शिवरूपं च पूज्यं ध्येयं च तत्पुनः ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">3.37.57</span>
+  <span><span class="deva verse-first">सर्वेषां चैव सेव्योऽसौ शङ्करः सर्वदुःखहा । शिवः स्वल्पेन कालेन सम्प्रसीदति भक्तितः ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">3.37.58</span>
+  <span><span class="deva verse-first">सुप्रसन्नो महेशो हि भक्तेभ्यः सकलप्रदः । भुक्तिं मुक्तिमिहामुत्र यच्छतीति सुनिश्चितम् ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">3.37.59</span>
+  <span><span class="deva verse-first">तस्मात्सेव्यः सदा शम्भुर्भुक्तिमुक्तिफलेप्सुभिः । पुरुषः शङ्करः साक्षाद् दृष्टहन्ता सतां गतिः ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num">3.37.60</span>
+  <span><span class="deva verse-first">परन्तु प्रथमं शक्रविद्यां दृढमना जपेत् । क्षत्रियस्य पराख्यस्य चेदमेव समाहितम् ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num">3.37.61</span>
+  <span><span class="deva verse-first">अतोऽर्जुनश्च प्रथमं शक्रविद्यां जपेद् दृढः । करिष्यति परीक्षां प्राक् सन्तुष्टस्तद्भविष्यति ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num">3.37.62</span>
+  <span><span class="deva verse-first">सुप्रसन्नश्च विघ्नानि संहरिष्यति सर्वदा । पुनश्चैवं शिवस्यैव वरं मन्त्रं प्रदास्यति ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num">3.37.63</span>
+  <span><span class="deva verse-first">इत्युक्त्वार्जुनमाहूयोपेन्द्रविद्यामुपादिशत् । स्नात्वा च प्राङ्मुखो भूत्वा जग्राहार्जुन उग्रधीः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-64.html">
+  <span class="verse-num">3.37.64</span>
+  <span><span class="deva verse-first">पार्थिवस्य विधानं च तस्मै मुनिवरो ददौ । प्रत्युवाच च तं व्यासो धनञ्जयमुदारधीः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-65.html">
+  <span class="verse-num">3.37.65</span>
+  <span><span class="deva verse-first">इतो गच्छाधुना पार्थ इन्द्रकीले सुशोभने । जाह्नव्याश्च समीपे वै स्थित्वा सम्यक् तपः कुरु ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-66.html">
+  <span class="verse-num">3.37.66</span>
+  <span><span class="deva verse-first">अदृश्या चैव विद्या स्यात्सदा ते हितकारिणी । इत्याशिषं ददौ तस्मै ततः प्रोवाच तान्मुनिः ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-67.html">
+  <span class="verse-num">3.37.67</span>
+  <span><span class="deva verse-first">धर्ममास्थाय सर्वे वै तिष्ठन्तु नृपसत्तमाः । सिद्धिः स्यात्सर्वथा श्रेष्ठा नात्र कार्या विचारणा ॥</span><span class="verse-spk">व्यासः &rarr; पाण्डवाः</span></span>
+</a>
+<a class="verse-link" href="verse-68.html">
+  <span class="verse-num">3.37.68</span>
+  <span><span class="deva verse-first">इति दत्त्वाशिषं तेभ्यः पाण्डवेभ्यो मुनीश्वरः । स्मृत्वा शिवपदाम्भोजं व्यासश्चान्तर्दधे क्षणात् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-36/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 36 — Droṇa&#x27;s tapas / Aśvatthāmā</div></a><a class="next" href="../adhyaya-38/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 38 — Arjuna&#x27;s mantra-empowerment</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
