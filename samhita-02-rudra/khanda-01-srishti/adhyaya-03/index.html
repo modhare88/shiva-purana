@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 3 — Nāradamohavarṇana — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Rudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Sṛṣṭi Khaṇḍa</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 3 — Nāradamohavarṇana</a><span>&rsaquo;</span><span class="here">Adhyāya 3 — Nāradamohavarṇana</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 3 — Nāradamohavarṇana</span><span class="bl-mr lang-mr">तृतीयोऽध्यायः — नारदमोहवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">तृतीयोऽध्यायः — नारदमोहवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Viṣṇu&#x27;s illusory city; Nārada at the svayaṁvara</span><span class="bl-mr lang-mr">विष्णूचे मायानगर; स्वयंवरात नारद</span> &middot; <span class="bl-en lang-en">59 verses</span><span class="bl-mr lang-mr">59 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>This is the chapter of Nārada&#x27;s great delusion. Viṣṇu, acting by Śiva&#x27;s will, does not argue with Nārada&#x27;s pride but lets it play itself out: a whole city appears on the road, a king, a princess of perfect marks, a svayaṁvara crowded with princes. Nārada asks for Viṣṇu&#x27;s form so the princess will choose him, and Viṣṇu — who knows what the request really asks — gives him the form with a monkey&#x27;s face, unseen by Nārada himself. The princess sees clearly and chooses the true Viṣṇu; the two gaṇas see clearly and laugh; only Nārada cannot see himself. His curse on the gaṇas, spoken in that blindness, is the first of two curses in this story, and it falls on the innocent — the pattern his second curse will repeat.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा अध्याय नारदाच्या महामोहाचा आहे. शिवेच्छेने वागणारे विष्णू नारदाच्या गर्वाशी वाद घालत नाहीत, तर तो स्वतःच उलगडू देतात: मार्गात संपूर्ण नगर प्रकट होते, राजा, सर्वलक्षणसंपन्न राजकन्या, राजपुत्रांनी भरलेला स्वयंवर. नारद राजकन्येने आपल्याला निवडावे म्हणून विष्णूचे रूप मागतात, आणि विष्णू — ज्यांना ही मागणी खरोखर काय आहे हे ठाऊक आहे — त्यांना वानरमुख असलेले रूप देतात, जे नारद स्वतः पाहू शकत नाहीत. राजकन्या स्पष्टपणे पाहते आणि खऱ्या विष्णूला निवडते; दोन गण स्पष्टपणे पाहतात आणि हसतात; फक्त नारद स्वतःला पाहू शकत नाहीत. त्या अंधत्वातून दिलेला गणांवरील शाप हा या कथेतील दोन शापांपैकी पहिला आहे, आणि तो निरपराध्यांवर पडतो — हाच क्रम त्यांचा दुसरा शाप पुन्हा करणार आहे.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā recension as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org ITRANS text (class nasals, e.g. शङ्कर) exactly as printed; the verse text is reproduced without silent correction, and any reading that needs a note is recorded in the verse&#x27;s textual note. English and Marathi translations are fresh, guided by Shastri&#x27;s meaning, never copied verbatim. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Viṣṇu&#x27;s illusory city on Nārada&#x27;s path</span><span class="bl-mr lang-mr">नारदाच्या मार्गातील विष्णूचे मायानगर</span></li><li><span class="bl-en lang-en">King Śīlanidhi and the svayaṁvara of Śrīmatī</span><span class="bl-mr lang-mr">राजा शीलनिधि आणि श्रीमतीचा स्वयंवर</span></li><li><span class="bl-en lang-en">Nārada begs for Viṣṇu&#x27;s form</span><span class="bl-mr lang-mr">नारद विष्णूचे रूप मागतात</span></li><li><span class="bl-en lang-en">The monkey&#x27;s face unseen by Nārada</span><span class="bl-mr lang-mr">नारदाला न दिसणारे वानरमुख</span></li><li><span class="bl-en lang-en">Śrīmatī garlands Viṣṇu</span><span class="bl-mr lang-mr">श्रीमती विष्णूला माळ घालते</span></li><li><span class="bl-en lang-en">The gaṇas&#x27; mockery and Nārada&#x27;s curse</span><span class="bl-mr lang-mr">गणांची खिल्ली आणि नारदाचा शाप</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 58 verses</a></li><li>Held &mdash; no pill yet &middot; 1 verse</li></ul><p class="meta"><a href="../../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">2.1.3.1</span>
+  <span><span class="deva verse-first">सूत सूत महाभाग व्यासशिष्य नमोऽस्तु ते । अद्भुतेयं कथा तात वर्णिता कृपया हि नः</span><span class="verse-spk">ऋषयः &rarr; सूत</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">2.1.3.2</span>
+  <span><span class="deva verse-first">मुनौ गते हरिस्तात किञ्चकार ततः परम् । नारदोऽपि गतः कुत्र तन्मे व्याख्यातुमर्हसि</span><span class="verse-spk">ऋषयः &rarr; सूत</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">2.1.3.3</span>
+  <span><span class="deva verse-first">इत्याकर्ण्य वचस्तेषां सूतः पौराणिकोत्तमः । प्रत्युवाच शिवं स्मृत्वा नानासूतिकरं बुधः</span><span class="verse-spk">व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">2.1.3.4</span>
+  <span><span class="deva verse-first">मुनौ यदृच्छया विष्णुर्गते तस्मिन्हि नारदे । शिवेच्छया चकाराशु मायां मायाविशारदः</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">2.1.3.5</span>
+  <span><span class="deva verse-first">मुनिमार्गस्य मध्ये तु विरेचे नगरं महत् । शतयोजनविस्तारमद्भुतं सुमनोहरम्</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">2.1.3.6</span>
+  <span><span class="deva verse-first">स्वलोकादधिकं रम्यं नानावस्तुविराजितम् । नरनारीविहाराढ्यं चतुर्वर्णाकुलं परम्</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">2.1.3.7</span>
+  <span><span class="deva verse-first">तत्र राजा शीलनिधिर्नामैश्वर्यसमन्वितः । सुतास्वयम्वरोद्युक्तो महोत्सवसमन्वितः</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">2.1.3.8</span>
+  <span><span class="deva verse-first">चतुर्दिग्भ्यः समायातैः संयुतं नृपनन्दनैः । नानावेषैः सुशोभैश्च तत्कन्यावरणोत्सुकैः</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">2.1.3.9</span>
+  <span><span class="deva verse-first">एतादृशं पुरं दृष्ट्वा मोहं प्राप्तोऽथ नारदः । कौतुकी तन्नृपद्वारं जगाम मदनैधितः</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">2.1.3.10</span>
+  <span><span class="deva verse-first">आगतं मुनिवर्यं तं दृष्ट्वा शीलनिधिर्नृपः । उपवेश्यार्चयाञ्चक्रे रत्नसिंहासने वरे</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">2.1.3.11</span>
+  <span><span class="deva verse-first">अथ राजा स्वतनयां नामतः श्रीमतीं वराम् । नारदस्य समानीय पादयोः समपातयत्</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">2.1.3.12</span>
+  <span><span class="deva verse-first">तत्कन्यां प्रेक्ष्य स मुनिर्नारदः प्राह विस्मितः । केयं राजन्महाभागा कन्या सुरसुतोपमा</span><span class="verse-spk">नारदः &rarr; राजा</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">2.1.3.13</span>
+  <span><span class="deva verse-first">तस्य तद्वचनं श्रुत्वा राजा प्राह कृताञ्जलिः । दुहितेयं मम मुने श्रीमती नाम नामतः</span><span class="verse-spk">राजा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">2.1.3.14</span>
+  <span><span class="deva verse-first">प्रदानसमयं प्राप्ता वरमन्वेषती शुभम् । सा स्वयम्वरसम्प्राप्ता सर्वलक्षणलक्षिता</span><span class="verse-spk">राजा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">2.1.3.15</span>
+  <span><span class="deva verse-first">अस्या भाग्यं वद मुने सर्वं जातकमादरात् । कीदृशं तनयेयं मे वरमाप्स्यति तद्वद</span><span class="verse-spk">राजा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">2.1.3.16</span>
+  <span><span class="deva verse-first">इत्युक्तो मुनिशार्दूलस्तामिच्छुः कामविह्वलः । समाभाष्य स राजानं नारदो वाक्यमब्रवीत्</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">2.1.3.17</span>
+  <span><span class="deva verse-first">सुतेयं तव भूपाल सर्वलक्षणलक्षिता । महाभाग्यवती धन्या लक्ष्मीरिव गुणालया</span><span class="verse-spk">नारदः &rarr; राजा</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">2.1.3.18</span>
+  <span><span class="deva verse-first">सर्वेश्वरोऽजितो वीरो गिरीशसदृशो विभुः । अस्याः पतिर्ध्रुवं भावी कामजित्सुरसत्तमः</span><span class="verse-spk">नारदः &rarr; राजा</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">2.1.3.19</span>
+  <span><span class="deva verse-first">इत्युक्त्वा नृपमामन्त्र्य ययौ यादृच्छिको मुनिः । बभूव कामविवशः शिवमायाविमोहितः</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">2.1.3.20</span>
+  <span><span class="deva verse-first">चित्ते विचिन्त्य स मुनिराप्नुयां कन्यकां कथम् । स्वयंवरे नृपालानामेकं मां वृणुयात्कथम्</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">2.1.3.21</span>
+  <span><span class="deva verse-first">सौन्दर्यं सर्वनारीणां प्रियं भवति सर्वथा । तद् दृष्ट्वैव प्रसन्ना सा स्ववशा नात्र संशयः</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">2.1.3.22</span>
+  <span><span class="deva verse-first">विधायेत्थं विष्णुरूपं ग्रहीतुं मुनिसत्तमः । विष्णुलोकं जगामाशु नारदः स्मरविह्वलः</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">2.1.3.23</span>
+  <span><span class="deva verse-first">प्रणिपत्य हृषीकेशं वाक्यमेतदुवाच ह । रहसि त्वां प्रवक्ष्यामि स्ववृत्तान्तमशेषतः</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">2.1.3.24</span>
+  <span><span class="deva verse-first">तथेत्युक्ते तथाभूते शिवेच्छाकार्यकर्तरि । ब्रूहीत्युक्तवति श्रीशे मुनिराह च केशवम्</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">2.1.3.25</span>
+  <span><span class="deva verse-first">त्वदीयो भूपतिः शीलनिधिः स वृषतत्परः । तस्य कन्या विशालाक्षी श्रीमती वरवर्णिनी</span><span class="verse-spk">नारदः &rarr; विष्णुः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">2.1.3.26</span>
+  <span><span class="deva verse-first">जगन्मोहिन्यभिख्याता त्रैलोक्येऽप्यतिसुन्दरी । परिणेतुमहं विष्णो तामिच्छाम्यद्य मा चिरम्</span><span class="verse-spk">नारदः &rarr; विष्णुः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">2.1.3.27</span>
+  <span><span class="deva verse-first">स्वयम्वरं चकारासौ भूपतिस्तनयेच्छया । चतुर्दिग्भ्यः समायाता राजपुत्राः सहस्रशः</span><span class="verse-spk">नारदः &rarr; विष्णुः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">2.1.3.28</span>
+  <span><span class="deva verse-first">यदि दास्यसि रूपं मे तदा तां प्राप्नुयां ध्रुवम् । त्वद्रूपं सा विना कण्ठे जयमालां न धास्यति</span><span class="verse-spk">नारदः &rarr; विष्णुः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">2.1.3.29</span>
+  <span><span class="deva verse-first">स्वरूपं देहि मे नाथ सेवकोऽहं प्रियस्तव । वृणुयान्मां यथा सा वै श्रीमती क्षितिपात्मजा</span><span class="verse-spk">नारदः &rarr; विष्णुः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">2.1.3.30</span>
+  <span><span class="deva verse-first">वचः श्रुत्वा मुनेरित्थं विहस्य मधुसूदनः । शाङ्करीं प्रभुतां बुध्वा प्रत्युवाच दयापरः</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">2.1.3.31</span>
+  <span><span class="deva verse-first">स्वेष्टदेशं मुने गच्छ करिष्यामि हितं तव । भिषग्वरो यथार्तस्य यतः प्रियतरोऽसि मे</span><span class="verse-spk">विष्णुः &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">2.1.3.32</span>
+  <span><span class="deva verse-first">इत्युक्त्वा मुनये तस्मै ददौ विष्णुर्मुखं हरेः । स्वरूपमनुगृह्यास्य तिरोधानं जगाम सः</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">2.1.3.33</span>
+  <span><span class="deva verse-first">एवमुक्तो मुनिर्हृष्टः स्वरूपं प्राप्य वै हरेः । मेने कृतार्थमात्मानं तद्यत्नं न बुबोध सः</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">2.1.3.34</span>
+  <span><span class="deva verse-first">अथ तत्र गतः शीघ्रं नारदो मुनिसत्तमः । चक्रे स्वयम्वरं यत्र राजपुत्रैः समाकुलम्</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">2.1.3.35</span>
+  <span><span class="deva verse-first">स्वयम्वरसभा दिव्या राजपुत्रसमावृता । शुशुभेऽतीव विप्रेन्द्रा यथा शक्रसभापरा</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">2.1.3.36</span>
+  <span><span class="deva verse-first">तस्यां नृपसभायां वै नारदः समुपाविशत् । स्थित्वा तत्र विचिन्त्येति प्रीतियुक्तेन चेतसा</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">2.1.3.37</span>
+  <span><span class="deva verse-first">मां वरिष्यति नान्यं सा विष्णुरूपधरं ध्रुवम् । आननस्य कुरूपत्वं न वेद मुनिसत्तमः</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">2.1.3.38</span>
+  <span><span class="deva verse-first">पूर्वरूपं मुनिं सर्वे ददृशुस्तत्र मानवाः । तद्भेदं बुबुधुस्ते न राजपुत्रादयो द्विजाः</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">2.1.3.39</span>
+  <span><span class="deva verse-first">तत्र रुद्रगणौ द्वौ तद्रक्षणार्थं समागतौ । विप्ररूपधरौ गूढौ तद्भेदं जज्ञतुः परम्</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">2.1.3.40</span>
+  <span><span class="deva verse-first">मूढं मत्वा मुनिं तौ तन्निकटं जग्मतुर्गणौ । कुरुतस्तत्प्रहासं वै भाषमाणौ परस्परम्</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">2.1.3.41</span>
+  <span><span class="deva verse-first">पश्य नारदरूपं हि विष्णोरिव महोत्तमम् । मुखं तु वानरस्येव विकटं च भयङ्करम्</span><span class="verse-spk">गणौ</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">2.1.3.42</span>
+  <span><span class="deva verse-first">इच्छत्ययं नृपसुतां वृथैव स्मरमोहितः । इत्युक्त्वा सच्छलं वाक्यमुपहासं प्रचक्रतुः</span><span class="verse-spk">गणौ</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">2.1.3.43</span>
+  <span><span class="deva verse-first">न शुश्राव यथार्थं तु तद्वाक्यं स्मरविह्वलः । पर्यैक्षच्छ्रीमतीं तां वै तल्लिप्सुर्मोहितो मुनिः</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">2.1.3.44</span>
+  <span><span class="deva verse-first">एतस्मिन्नन्तरे भूपकन्या चान्तःपुरात्तु सा । स्त्रीभिः समावृता तत्राजगाम वरवर्णिनी</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">2.1.3.45</span>
+  <span><span class="deva verse-first">मालां हिरण्मयीं रम्यामादाय शुभलक्षणा । तत्र स्वयम्वरे रेजे स्थिता मध्ये रमेव सा</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">2.1.3.46</span>
+  <span><span class="deva verse-first">बभ्राम सा सभां सर्वां मालामादाय सुव्रता । वरमन्वेषती तत्र स्वात्माभीष्टं नृपात्मजा</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">2.1.3.47</span>
+  <span><span class="deva verse-first">वानरास्यं विष्णुतनुं मुनिं दृष्ट्वा चुकोप सा । दृष्टिं निवार्य च ततः प्रस्थिता प्रीतमानसा</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">2.1.3.48</span>
+  <span><span class="deva verse-first">न दृष्ट्वा स्ववरं तत्र त्रस्तासीन्मनेप्सितम् । अन्तःसभास्थिता कस्मिन्नर्पयामास न स्रजम्</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">2.1.3.49</span>
+  <span><span class="deva verse-first">एतस्मिन्नन्तरे विष्णुराजगाम नृपाकृतिः । न दृष्टः कैश्चिदपरैः केवलं सा ददर्श हि</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">2.1.3.50</span>
+  <span><span class="deva verse-first">अथ सा तं समालोक्य प्रसन्नवदनाम्बुजा । अर्पयामास तत्कण्ठे तां मालां वरवर्णिनी</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">2.1.3.51</span>
+  <span><span class="deva verse-first">तामादाय ततो विष्णू राजरूपधरः प्रभुः । अन्तर्धानमगात्सद्यः स्वस्थानं प्रययौ किल</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">2.1.3.52</span>
+  <span><span class="deva verse-first">सर्वे राजकुमाराश्च निराशाः श्रीमतीं प्रति । मुनिस्तु विह्वलोऽतीव बभूव मदनातुरः</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">2.1.3.53</span>
+  <span><span class="deva verse-first">तदा तावूचतुः सद्यो नारदं स्मरविह्वलम् । विप्ररूपधरौ रुद्रगणौ ज्ञानविशारदौ</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">2.1.3.54</span>
+  <span><span class="deva verse-first">हे नारद मुने त्वं हि वृथा मदनमोहितः । तल्लिप्सुः स्वमुखं पश्य वानरस्येव गर्हितम्</span><span class="verse-spk">गणौ &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">2.1.3.55</span>
+  <span><span class="deva verse-first">इत्याकर्ण्य तयोर्वाक्यं नारदो विस्मितोऽभवत् । मुखं ददर्श मुकुरे शिवमायाविमोहितः</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">2.1.3.56</span>
+  <span><span class="deva verse-first">स्वमुखं वानरस्येव दृष्ट्वा चुक्रोध सत्वरम् । शापं ददौ तयोस्तत्र गणयोर्मोहितो मुनिः</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">2.1.3.57</span>
+  <span><span class="deva verse-first">युवां ममोपहासं वै चक्रतुर्ब्राह्मणस्य हि । भवेतां राक्षसौ विप्रवीर्यजौ वै तदाकृती</span><span class="verse-spk">नारदः &rarr; गणौ</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">2.1.3.58</span>
+  <span><span class="deva verse-first">श्रुत्वा हरगणावित्थं स्वशापं ज्ञानिसत्तमौ । न किञ्चिदूचतुस्तौ हि मुनिमाज्ञाय मोहितम्</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">2.1.3.59</span>
+  <span><span class="deva verse-first">स्वस्थानं जग्मतुर्विप्रा उदासीनौ शिवस्तुतिम् । चक्रतुर्मन्यमानौ वै शिवेच्छां सकलां सदा</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-02/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 2 — Nāradatapovarṇana</div></a><a class="next" href="../adhyaya-04/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 4 — Nāradāya Viṣṇūpadeśavarṇana</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

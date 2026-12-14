@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vidyeśvara Saṁhitā — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Shiva Purana</a><span>&rsaquo;</span>
+  <span class="here">Vidyeśvara Saṁhitā</span>
+</div>
+<h1><span class="bl-en lang-en">Vidyeśvara Saṁhitā</span><span class="bl-mr lang-mr">विद्येश्वरसंहिता</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">विद्येश्वरसंहिता</div>
+<p class="meta"><span class="bl-en lang-en">The opening saṁhitā</span><span class="bl-mr lang-mr">प्रारंभिक संहिता</span> &middot; <span class="bl-en lang-en">25 adhyāyas</span><span class="bl-mr lang-mr">25 अध्याय</span> &middot; <span class="bl-en lang-en">1540 verses</span><span class="bl-mr lang-mr">1540 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The opening saṁhitā of the Kashi recension, in 25 adhyāyas. Its first adhyāya, Munipraśnavarṇana, opens with the sages&#x27; questions.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>काशी आवृत्तीची प्रारंभिक संहिता, २५ अध्याय. तिचा पहिला अध्याय, मुनिप्रश्नवर्णन, ऋषींच्या प्रश्नांनी सुरू होतो.</p></div>
+<h2><span class="bl-en lang-en">Adhyāyas</span><span class="bl-mr lang-mr">अध्याय</span></h2>
+<a class="ch-card" href="adhyaya-01/index.html">
+  <h3>Adhyāya 1 — Munipraśnavarṇana</h3>
+  <div class="deva">प्रथमोऽध्यायः — मुनिप्रश्नवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The sages question Sūta at Prayāga</span><span class="bl-mr lang-mr">ऋषी प्रयागात सूतांना प्रश्न विचारतात</span> &middot; <span class="bl-en lang-en">38 verses</span><span class="bl-mr lang-mr">38 श्लोक</span></p>
+  <p><span class="bl-en lang-en">At Prayāga the sages welcome Sūta and ask him for the one easy remedy for the sins of Kali&#x27;s people.</span><span class="bl-mr lang-mr">प्रयागात ऋषी सूतांचे स्वागत करतात आणि कलीच्या लोकांच्या पापांसाठी एक सोपा उपाय विचारतात.</span></p></a><a class="ch-card" href="adhyaya-02/index.html">
+  <h3>Adhyāya 2 — Muniprashnottaravarṇana</h3>
+  <div class="deva">द्वितीयोऽध्यायः — मुनिप्रश्नोत्तरवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Sūta answers the sages: the greatness of the Śiva Purāṇa</span><span class="bl-mr lang-mr">सूत ऋषींना उत्तर देतात: शिवपुराणाचे माहात्म्य</span> &middot; <span class="bl-en lang-en">67 verses</span><span class="bl-mr lang-mr">67 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Sūta praises the sages&#x27; question and declares the greatness of the Śiva Purāṇa: the essence of Vedānta, destroyer of Kali&#x27;s stains, giver of the four aims. In a long refrain he says that sin, calamity, quarrelling scriptures and disputing gods, holy places and doctrines all endure only until the Purāṇa rises in the world. He then gives the fruits of reading, hearing, worshipping, bowing to, copying and expounding it, praises the Rudra and Kailāsa Saṁhitās, lists the twelve Saṁhitās with their verse counts, and closes with Vyāsa&#x27;s abridgement to twenty-four thousand verses and the seven Saṁhitās by name.</span><span class="bl-mr lang-mr">सूत ऋषींच्या प्रश्नाची स्तुती करतात आणि शिवपुराणाचे माहात्म्य सांगतात: वेदान्ताचे सार, कलीचे डाग नष्ट करणारे, चार पुरुषार्थ देणारे. दीर्घ पुनरावृत्तीत ते म्हणतात की पाप, आपत्ती, भांडणारी शास्त्रे आणि वाद घालणारे देव, तीर्थे व सिद्धान्त हे सर्व पुराण जगात उदयास येईपर्यंतच टिकतात. मग ते त्याचे वाचन, श्रवण, पूजा, नमन, लेखन व व्याख्यान यांची फळे सांगतात, रुद्र व कैलास संहितांची स्तुती करतात, बारा संहितांची श्लोकसंख्येसह यादी देतात आणि व्यासांच्या चोवीस हजार श्लोकांच्या संक्षेपाने व सात संहितांच्या नावांनी अध्याय संपवतात.</span></p></a><a class="ch-card" href="adhyaya-03/index.html">
+  <h3>Adhyāya 3 — Sādhyasādhanavicāra</h3>
+  <div class="deva">तृतीयोऽध्यायः — साध्यसाधनविचारः</div>
+  <p class="meta"><span class="bl-en lang-en">Brahmā teaches the six sages: the goal, the means, and the seeker</span><span class="bl-mr lang-mr">ब्रह्मा सहा ऋषींना शिकवतात: साध्य, साधन आणि साधक</span> &middot; <span class="bl-en lang-en">27 verses</span><span class="bl-mr lang-mr">27 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The six sages, disputing over what is supreme, go to Brahmā and ask who is the highest Person. He tells them Śiva alone is supreme, seen only by supreme devotion, and bids them perform a thousand-year sattra on earth to learn the sādhya and the sādhana. When they ask what the sādhya, the sādhana and the sādhaka are, he answers: the sādhya is attainment of Śiva&#x27;s station, the sādhana is serving him, and the great sādhana is hearing, praising and reflecting — śravaṇa, kīrtana, manana — with hearing first.</span><span class="bl-mr lang-mr">सहा ऋषी सर्वोच्च काय यावर वाद घालत ब्रह्माकडे जातात आणि सर्वोच्च पुरुष कोण असे विचारतात. ते सांगतात की केवळ शिवच सर्वोच्च आहेत, केवळ परम भक्तीनेच दिसतात, आणि साध्य व साधन जाणण्यासाठी पृथ्वीवर हजार वर्षांचा सत्र करण्यास सांगतात. जेव्हा ते साध्य, साधन आणि साधक काय असे विचारतात, तेव्हा ते उत्तर देतात: साध्य म्हणजे शिवपदाची प्राप्ती, साधन म्हणजे त्यांची सेवा, आणि महान साधन म्हणजे श्रवण, कीर्तन, मनन — श्रवण प्रथम.</span></p></a><a class="ch-card" href="adhyaya-04/index.html">
+  <h3>Adhyāya 4 — Śravaṇakīrtanamananāṁ Śreṣṭhatvam</h3>
+  <div class="deva">चतुर्थोऽध्यायः — श्रवणकीर्तनमननानां श्रेष्ठत्वम्</div>
+  <p class="meta"><span class="bl-en lang-en">The supremacy of hearing, praising and reflecting</span><span class="bl-mr lang-mr">श्रवण, कीर्तन व मनन यांचे श्रेष्ठत्व</span> &middot; <span class="bl-en lang-en">23 verses</span><span class="bl-mr lang-mr">23 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The sages ask Brahmā what manana, śravaṇa and kīrtana are. He defines them: manana is the mind&#x27;s constant purification of the Lord&#x27;s names, qualities, form and play; kīrtana is praising him aloud with the voice; śravaṇa is fixing the ear firmly on words about Śiva. Hearing comes first through good company, then kīrtana grows firm, then manana, the best — all by Śaṅkara&#x27;s glance. Sūta then tells the old story: the bewildered Vyāsa on the Sarasvatī bank, visited by Sanatkumāra, who teaches him the triad as he learned it from Nandikeśvara, who learned it from Śiva himself. The sages then ask what one unable in the triad should do for effortless liberation.</span><span class="bl-mr lang-mr">ऋषी ब्रह्माला मनन, श्रवण व कीर्तन काय असे विचारतात. ते त्यांच्या व्याख्या देतात: मनन म्हणजे प्रभूची नावे, गुण, रूप व लीला यांचे मनाने सतत परिशोधन; कीर्तन म्हणजे वाणीने त्याची मोठ्याने स्तुती; श्रवण म्हणजे शिवाविषयीच्या शब्दांवर कान दृढपणे लावणे. सत्संगाने प्रथम श्रवण येते, मग कीर्तन दृढ होते, मग सर्वश्रेष्ठ मनन — सर्व शंकराच्या दृष्टिक्षेपाने. मग सूत जुनी कथा सांगतात: सरस्वतीच्या तीरावर व्याकूळ व्यास, त्यांना भेटलेले सनत्कुमार, जे त्यांना त्रयी शिकवतात जशी त्यांनी नंदिकेश्वराकडून शिकली, ज्यांनी ती स्वतः शिवाकडून शिकली. मग ऋषी विचारतात की त्रयीमध्ये असमर्थ असलेल्याने प्रयत्नाशिवाय मुक्तीसाठी काय करावे.</span></p></a><a class="ch-card" href="adhyaya-05/index.html">
+  <h3>Adhyāya 5 — Śivaliṅgamahimavarṇana</h3>
+  <div class="deva">पञ्चमोऽध्यायः — शिवलिङ्गमहिमवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The glory of the Śiva liṅga</span><span class="bl-mr lang-mr">शिवलिंगाचा महिमा</span> &middot; <span class="bl-en lang-en">31 verses</span><span class="bl-mr lang-mr">31 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Sūta teaches that worship of Śiva&#x27;s liṅga and image carries even one who cannot practise hearing across transmigration, explains why Śiva alone is worshipped in both liṅga and image, and retells Nandikeśvara&#x27;s account of the liṅga&#x27;s origin as the pillar of fire.</span><span class="bl-mr lang-mr">श्रवणाचे पालन न करू शकणाऱ्यालाही शिवाच्या लिंग व मूर्ती यांची पूजा संसारातून तारते, शिव एकटाच लिंगात व मूर्तीत दोन्हीत का पूजला जातो हे सूत स्पष्ट करतात, आणि लिंगाची उत्पत्ती अग्निस्तंभ म्हणून नंदिकेश्वराने सांगितल्याप्रमाणे सांगतात.</span></p></a><a class="ch-card" href="adhyaya-06/index.html">
+  <h3>Adhyāya 6 — Kailāsayātrāvarṇana</h3>
+  <div class="deva">षष्ठोऽध्यायः — कैलासयात्रावर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The gods&#x27; journey to Kailāsa</span><span class="bl-mr lang-mr">देवांची कैलासयात्रा</span> &middot; <span class="bl-en lang-en">28 verses</span><span class="bl-mr lang-mr">28 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Nandikeśvara tells how Brahmā and Viṣṇu quarrelled over who was greater, fought with divine weapons, and how the frightened gods fled to Kailāsa and beheld Śiva enthroned with Umā.</span><span class="bl-mr lang-mr">ब्रह्मा व विष्णू यांच्यात कोण मोठा यावरून कसा वाद झाला, त्यांनी दिव्य अस्त्रांनी कसे युद्ध केले, आणि घाबरलेले देव कैलासाला कसे पळाले व त्यांनी उमा यांच्यासह सिंहासनावर बसलेल्या शिवांचे दर्शन कसे घेतले, हे नंदिकेश्वर सांगतात.</span></p></a><a class="ch-card" href="adhyaya-07/index.html">
+  <h3>Adhyāya 7 — Analastambhāviṣkāravarṇana</h3>
+  <div class="deva">सप्तमोऽध्यायः — अनलस्तम्भाविष्कारवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The manifestation of the pillar of fire</span><span class="bl-mr lang-mr">अग्निस्तंभाचा आविष्कार</span> &middot; <span class="bl-en lang-en">33 verses</span><span class="bl-mr lang-mr">33 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Śiva goes to the battlefield, becomes the formless pillar of fire between Brahmā and Viṣṇu, and watches as the two seek its ends; Brahmā&#x27;s false witness with the ketaka flower is exposed, and Śiva rewards Viṣṇu&#x27;s truthfulness with equality with himself.</span><span class="bl-mr lang-mr">शिव युद्धभूमीवर जातात, ब्रह्मा व विष्णू यांच्यामध्ये निराकार अग्निस्तंभ बनतात, आणि दोघे त्याची टोके शोधताना पाहतात; केतकीच्या फुलासह ब्रह्माची खोटी साक्ष उघड होते, आणि शिव विष्णूच्या सत्यवचनीपणाला स्वतःशी साम्य देऊन गौरवतात.</span></p></a><a class="ch-card" href="adhyaya-08/index.html">
+  <h3>Adhyāya 8 — Śivānugrahavarṇana</h3>
+  <div class="deva">अष्टमोऽध्यायः — शिवानुग्रहवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Śiva forgives Brahmā and rebukes the Ketaka flower</span><span class="bl-mr lang-mr">शिव ब्रह्मदेवाला क्षमा करतात आणि केतक पुष्पाला शाप देतात</span> &middot; <span class="bl-en lang-en">21 verses</span><span class="bl-mr lang-mr">21 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Bhairava cuts off Brahmā’s fifth head for his pride and falsehood. Viṣṇu pleads for Brahmā, Śiva forgives him and grants him the office of teacher of all sacrifices, then banishes the lying Ketaka flower from his worship — yet graces it to serve as a canopy above him.</span><span class="bl-mr lang-mr">भैरव ब्रह्मदेवाच्या गर्व आणि असत्यामुळे त्याचे पाचवे मस्तक छेदतो. विष्णू ब्रह्मदेवासाठी विनवणी करतात; शिव त्यांना क्षमा करून सर्व यज्ञांचे आचार्यपद देतात आणि खोटी साक्ष देणाऱ्या केतक पुष्पाला आपल्या पूजेपासून दूर करतात — तरीही त्याला आपल्या वर छत्र म्हणून राहण्याची कृपा करतात.</span></p></a><a class="ch-card" href="adhyaya-09/index.html">
+  <h3>Adhyāya 9 — Śivasya Maheśvarābhidhānavarṇana</h3>
+  <div class="deva">नवमोऽध्यायः — शिवस्य महेश्वराभिधानवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Śiva proclaimed the Great Lord; Śivarātri and the liṅga</span><span class="bl-mr lang-mr">शिव महेश्वर म्हणून घोषित; शिवरात्री आणि लिंग</span> &middot; <span class="bl-en lang-en">46 verses</span><span class="bl-mr lang-mr">46 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Brahmā and Viṣṇu worship Śiva with divine gifts, and Śiva declares the day Śivarātri, explains the liṅga — formless and with form — as his own nature, names Aruṇācala his holy hill, and teaches the fivefold liberation.</span><span class="bl-mr lang-mr">ब्रह्मा आणि विष्णू दिव्य उपहारांनी शिवांची पूजा करतात आणि शिव शिवरात्रीचा दिवस घोषित करतात, निराकार आणि साकार अशा लिंगाला आपले स्वरूप म्हणून स्पष्ट करतात, अरुणाचलाला आपला पवित्र पर्वत म्हणून नाव देतात आणि पंचविध मुक्ती शिकवतात.</span></p></a><a class="ch-card" href="adhyaya-10/index.html">
+  <h3>Adhyāya 10 — Oṅkāropadeśavarṇana</h3>
+  <div class="deva">दशमोऽध्यायः — ओङ्कारोपदेशवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The fivefold activities and the teaching of Oṃkāra</span><span class="bl-mr lang-mr">पंचविध कार्ये आणि ओंकाराचा उपदेश</span> &middot; <span class="bl-en lang-en">39 verses</span><span class="bl-mr lang-mr">39 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Śiva explains his five acts — creation, maintenance, dissolution, concealment and grace — shows them in the five elements and his five faces, and teaches the Oṃkāra mantra, from which the five-syllabled mantra, the alphabet, the Gāyatrī and all the Vedas arise.</span><span class="bl-mr lang-mr">शिव आपली पाच कार्ये — सृष्टी, स्थिती, संहार, तिरोभाव आणि अनुग्रह — स्पष्ट करतात, ती पंचमहाभूतांत आणि आपल्या पाच मुखांत दाखवतात आणि ओंकार मंत्राचा उपदेश करतात, ज्यातून पंचाक्षर मंत्र, मातृका, गायत्री आणि सर्व वेद उत्पन्न होतात.</span></p></a><a class="ch-card" href="adhyaya-11/index.html">
+  <h3>Adhyāya 11 — Śivaliṅgapūjādivarṇana</h3>
+  <div class="deva">एकादशोऽध्यायः — शिवलिङ्गपूजादिवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Mode of worshipping the phallic form of Śiva and making gifts</span><span class="bl-mr lang-mr">शिवलिंगाची पूजा करण्याची पद्धत आणि दान</span> &middot; <span class="bl-en lang-en">69 verses</span><span class="bl-mr lang-mr">69 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The sages ask how the liṅga is installed, what its marks are, and how it is worshipped, and Sūta answers in full: its materials and measure of twelve aṅgulas, its pīṭha, the temple and the consecration rite, the sixteen upacāras, the worship of the fixed and the moving liṅga, the counts of japa for Praṇava and the five syllables, and the holy extent of a Śiva-kṣetra and the times of worship.</span><span class="bl-mr lang-mr">ऋषी विचारतात की लिंग कसे प्रतिष्ठापित करावे, त्याची लक्षणे काय आणि त्याची पूजा कशी करावी, आणि सूत पूर्ण उत्तर देतात: त्याचे द्रव्य आणि बारा अंगुलांचे माप, त्याचे पीठ, मंदिर आणि प्रतिष्ठा विधी, सोळा उपचार, स्थिर आणि चर लिंगाची पूजा, प्रणव आणि पंचाक्षराच्या जपाची संख्या, आणि शिवक्षेत्राची पवित्र व्याप्ती व पूजेच्या वेळा.</span></p></a><a class="ch-card" href="adhyaya-12/index.html">
+  <h3>Adhyāya 12 — Śivakṣetravarṇana</h3>
+  <div class="deva">द्वादशोऽध्यायः — शिवक्षेत्रवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The narrative of Śiva&#x27;s holy centres and temples</span><span class="bl-mr lang-mr">शिवांच्या पवित्र क्षेत्रांचे आणि मंदिरांचे वर्णन</span> &middot; <span class="bl-en lang-en">43 verses</span><span class="bl-mr lang-mr">43 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Sūta tells of the Śiva-kṣetras: the earth, fifty crores in extent, holds kṣetras here and there for the liberation of their dwellers. He names the holy rivers — Sarasvatī, Gaṅgā, Śoṇabhadra, Narmadā, Godāvarī, Kṛṣṇā-Veṇī, Tuṅgabhadrā, Suvarṇamukharī, Kāverī and more — with their mouths and the abodes their banks give, and the zodiacal times for bathing in each. Then the arithmetic of merit and sin in a holy place: merit multiplies, sin grows great, and merit and sin each have a seed-portion, a growth-portion and an enjoyment-portion, destroyed by knowledge, by the stated means, and by enjoyment alone.</span><span class="bl-mr lang-mr">सूत शिवक्षेत्रांबद्दल सांगतात: पन्नास कोटी विस्तार असलेली पृथ्वी येथे तेथे आपल्या रहिवाशांच्या मुक्तीसाठी क्षेत्रे धारण करते. ते पवित्र नद्यांची नावे सांगतात — सरस्वती, गंगा, शोणभद्र, नर्मदा, गोदावरी, कृष्णा-वेणी, तुंगभद्रा, सुवर्णमुखरी, कावेरी आणि इतर — त्यांची मुखे आणि त्यांच्या तटांनी देणारी पदे आणि प्रत्येकात स्नान करण्याच्या राशींच्या वेळा. मग पवित्र ठिकाणी पुण्य आणि पापाचे गणित: पुण्य वाढते, पाप महान होते आणि पुण्य आणि पाप प्रत्येकाला बीजांश, वृद्ध्यंश आणि भोगांश असतो, जे ज्ञानाने, सांगितलेल्या उपायांनी आणि केवळ भोगाने नष्ट होतात.</span></p></a><a class="ch-card" href="adhyaya-13/index.html">
+  <h3>Adhyāya 13 — Sadācāravarṇana</h3>
+  <div class="deva">त्रयोदशोऽध्यायः — सदाचारवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Description of good conduct</span><span class="bl-mr lang-mr">सदाचाराचे वर्णन</span> &middot; <span class="bl-en lang-en">85 verses</span><span class="bl-mr lang-mr">85 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Sūta describes the good conduct of the twice-born: the marks of each varṇa, the morning routine from rising to bathing, the sandhyā and Gāyatrī, the fruit of dharma and wealth rightly used, and the duty of giving.</span><span class="bl-mr lang-mr">सूत द्विजांचा सदाचार सांगतात — प्रत्येक वर्णाची लक्षणे, उठण्यापासून स्नानापर्यंतचे प्रातःकृत्य, संध्या आणि गायत्री, धर्म आणि योग्य प्रकारे वापरलेल्या धनाचे फल, आणि दानाचे कर्तव्य.</span></p></a><a class="ch-card" href="adhyaya-14/index.html">
+  <h3>Adhyāya 14 — Agniyajñādivarṇana</h3>
+  <div class="deva">चतुर्दशोऽध्यायः — अग्नियज्ञादिवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Description of fire-sacrifice and the rest</span><span class="bl-mr lang-mr">अग्नियज्ञादींचे वर्णन</span> &middot; <span class="bl-en lang-en">46 verses</span><span class="bl-mr lang-mr">46 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Sūta describes the three sacrifices — to fire, to the gods and to Brahman — and the seven weekdays ordained by Mahādeva, each with its god, its fruit and its worship.</span><span class="bl-mr lang-mr">सूत तीन यज्ञांचे वर्णन करतात — अग्नीला, देवांना आणि ब्रह्माला — आणि महादेवाने ठरवलेले सात वार, प्रत्येकाचा देव, त्याचे फल आणि त्याची पूजा.</span></p></a><a class="ch-card" href="adhyaya-15/index.html">
+  <h3>Adhyāya 15 — Deśakālapātrādivarṇana</h3>
+  <div class="deva">पञ्चदशोऽध्यायः — देशकालपात्रादिवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Description of place, time, recipient and the rest</span><span class="bl-mr lang-mr">देश, काळ, पात्र आदींचे वर्णन</span> &middot; <span class="bl-en lang-en">61 verses</span><span class="bl-mr lang-mr">61 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Sūta describes the fitting place, time and recipient for the worship of the gods: the graded holy places, the auspicious times, the worthy brāhmaṇa, and the wealth rightly earned and given.</span><span class="bl-mr lang-mr">सूत देवयजनासाठी योग्य देश, काळ आणि पात्र यांचे वर्णन करतात: क्रमवार पवित्र स्थळे, शुभ काळ, योग्य ब्राह्मण, आणि न्यायाने मिळवलेले व दिलेले धन.</span></p></a><a class="ch-card" href="adhyaya-16/index.html">
+  <h3>Adhyāya 16 — Pārthivapūjāprakārādivarṇana</h3>
+  <div class="deva">षोडशोऽध्यायः — पार्थिवपूजाप्रकारादिवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Modes of worship of clay idols and their results</span><span class="bl-mr lang-mr">मातीच्या प्रतिमांच्या पूजेचे प्रकार आणि त्यांची फळे</span> &middot; <span class="bl-en lang-en">117 verses</span><span class="bl-mr lang-mr">117 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Sūta tells how to make and worship an image of clay — the sixteen offerings, the measures of the food-offering, the days and months for worshipping each god — and then unfolds the teaching that the liṅga is bindu and nāda, the mother and the father, whose worship ends birth.</span><span class="bl-mr lang-mr">सूत मातीची प्रतिमा कशी करावी आणि तिची पूजा कशी करावी हे सांगतात — सोळा उपचार, नैवेद्याची मापे, प्रत्येक देवाची पूजा करण्याचे दिवस आणि महिने — आणि मग लिंग हे बिंदू आणि नाद, आई आणि वडील आहे, याची पूजा जन्म संपवते, हे शिकवतात.</span></p></a><a class="ch-card" href="adhyaya-17/index.html">
+  <h3>Adhyāya 17 — Praṇavapañcākṣaramantramāhātmyavarṇana</h3>
+  <div class="deva">सप्तदशोऽध्यायः — प्रणवपञ्चाक्षरमन्त्रमाहात्म्यवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The syllable Om and the five-syllabled mantra</span><span class="bl-mr lang-mr">ॐ अक्षर आणि पंचाक्षर मंत्र</span> &middot; <span class="bl-en lang-en">153 verses</span><span class="bl-mr lang-mr">153 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Sūta explains the praṇava — its syllables, its subtle and gross forms, and the counts of chanting by which the chanter climbs from the elements to the worlds above the wheel of time — and the five-syllabled mantra, its preparatory rite, and the order of liberation for brāhmaṇas, kṣatriyas, vaiśyas, śūdras and women.</span><span class="bl-mr lang-mr">सूत प्रणव स्पष्ट करतात — त्याची अक्षरे, त्याचे सूक्ष्म आणि स्थूल रूप, आणि जपाच्या संख्या ज्यांनी जप करणारा तत्त्वांपासून काळचक्राच्या वरील लोकांपर्यंत चढतो — आणि पंचाक्षर मंत्र, त्याची पुरश्चरण विधी, आणि ब्राह्मण, क्षत्रिय, वैश्य, शूद्र आणि स्त्रिया यांच्या मुक्तीचा क्रम.</span></p></a><a class="ch-card" href="adhyaya-18/index.html">
+  <h3>Adhyāya 18 — Śivaliṅgamāhātmyavarṇana</h3>
+  <div class="deva">अष्टादशोऽध्यायः — शिवलिङ्गमाहात्म्यवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Bondage and liberation: the glorification of the phallic emblem of Śiva</span><span class="bl-mr lang-mr">बंध आणि मोक्ष — शिवलिंगाचा महिमा</span> &middot; <span class="bl-en lang-en">162 verses</span><span class="bl-mr lang-mr">162 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Sūta explains bondage and liberation — the eightfold bondage of prakṛti, the three bodies, and the wheel of karma — and then glorifies the liṅga: its kinds, the worship of the guru, the meaning of sacred ash, and the power of circumambulation and salutation.</span><span class="bl-mr lang-mr">सूत बंध आणि मोक्ष स्पष्ट करतो — प्रकृतीचे अष्टविध बंधन, तीन शरीरे आणि कर्मचक्र — आणि मग लिंगाचा महिमा सांगतो — त्याचे प्रकार, गुरूची पूजा, पवित्र भस्माचा अर्थ आणि प्रदक्षिणा व नमस्कार यांची शक्ती.</span></p></a><a class="ch-card" href="adhyaya-19/index.html">
+  <h3>Adhyāya 19 — Pārthivaśivaliṅgapūjanamāhātmyavarṇana</h3>
+  <div class="deva">एकोनविंशोऽध्यायः — पार्थिवशिवलिङ्गपूजनमाहात्म्यवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Glorification of the worship of Śiva&#x27;s earthen phallic image</span><span class="bl-mr lang-mr">शिवाच्या पार्थिव लिंगाच्या पूजेचा महिमा</span> &middot; <span class="bl-en lang-en">37 verses</span><span class="bl-mr lang-mr">37 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The sages ask Sūta to tell again the glory of the earthen liṅga, best of all liṅgas; Sūta praises it through a chain of comparisons, tells its fruits for each station of life, and fixes the rule of the unbroken moving liṅga and the twofold fixed one.</span><span class="bl-mr lang-mr">ऋषी सूताला पार्थिव लिंगाचा महिमा पुन्हा सांगण्यास सांगतात, जो सर्व लिंगांमध्ये श्रेष्ठ आहे; सूत त्याची स्तुती तुलनांच्या मालिकेने करतो, जीवनाच्या प्रत्येक अवस्थेसाठी त्याचे फल सांगतो, आणि अखंड चर लिंग व द्विखंड स्थावर लिंग यांचा नियम निश्चित करतो.</span></p></a><a class="ch-card" href="adhyaya-20/index.html">
+  <h3>Adhyāya 20 — Pārthivaśivaliṅgapūjāvidhivarṇana</h3>
+  <div class="deva">विंशोऽध्यायः — पार्थिवशिवलिङ्गपूजाविधिवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Mode of worshipping an earthen phallic image by chanting Vedic mantras</span><span class="bl-mr lang-mr">वैदिक मंत्रांनी पार्थिव लिंगाची पूजा करण्याची पद्धती</span> &middot; <span class="bl-en lang-en">66 verses</span><span class="bl-mr lang-mr">66 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Sūta tells the Vedic method of worshipping the earthen liṅga — the daily preparation, the clay and its colours, then the rite step by step, each act with its mantra from the Śatarudrīya — followed by a brief form, a common form with Śiva&#x27;s names, the great dhyāna of Maheśa, and a closing prayer.</span><span class="bl-mr lang-mr">सूत पार्थिव लिंगाची पूजा करण्याची वैदिक पद्धती सांगतो — दैनंदिन तयारी, मृदा आणि तिचे रंग, मग विधी पायरी पायरीने, प्रत्येक कृती शतरुद्रीय मंत्रासह — त्यानंतर संक्षिप्त रूप, शिवाच्या नावांनी सामान्य रूप, महेशाचे महान ध्यान आणि शेवटची प्रार्थना.</span></p></a><a class="ch-card" href="adhyaya-21/index.html">
+  <h3>Adhyāya 21 — Pārthivapūjanavarṇana</h3>
+  <div class="deva">एकविंशोऽध्यायः — पार्थिवपूजनवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The number of earthen images of Śiva used in worship</span><span class="bl-mr lang-mr">पूजेत वापरल्या जाणाऱ्या शिवाच्या मातीच्या मूर्तींची संख्या</span> &middot; <span class="bl-en lang-en">56 verses</span><span class="bl-mr lang-mr">56 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The sages ask how many earthen liṅgas should be worshipped for each desire, and Sūta gives the numbers — from one liṅga that removes sin to a crore that makes a man Śiva himself — then the sizes of the liṅga, who may worship, and the order of the rite with its retinue.</span><span class="bl-mr lang-mr">प्रत्येक कामनेसाठी किती मातीची लिंगे पूजावीत असे ऋषी विचारतात आणि सूत संख्या सांगतात — पाप हरणाऱ्या एका लिंगापासून ते मनुष्याला शिवच बनवणाऱ्या कोटीपर्यंत — मग लिंगाचे आकार, कोणी पूजा करावी, आणि परिवारासह पूजेचा क्रम सांगतात.</span></p></a><a class="ch-card" href="adhyaya-22/index.html">
+  <h3>Adhyāya 22 — Śivanaivedyavarṇana</h3>
+  <div class="deva">द्वाविंशोऽध्यायः — शिवनैवेद्यवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">On partaking of Śiva&#x27;s naivedya and the greatness of the bilva</span><span class="bl-mr lang-mr">शिवाचा नैवेद्य ग्रहण करणे आणि बिल्वाचे माहात्म्य</span> &middot; <span class="bl-en lang-en">36 verses</span><span class="bl-mr lang-mr">36 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The sages ask whether Śiva&#x27;s naivedya may be taken, and Sūta rules that the devotee should eat it — it purifies, equals a cāndrāyaṇa, and is barred only where Caṇḍa has authority. Then he sings the bilva: all holy fords dwell at its root, and worship, lamps and feeding devotees there give Śiva&#x27;s world. The chapter closes with the twofold worship for the engaged and the renounced.</span><span class="bl-mr lang-mr">शिवाचा नैवेद्य घ्यावा का असे ऋषी विचारतात आणि सूत निर्णय देतात की भक्ताने तो खावा — तो शुद्ध करतो, चांद्रायणासमान आहे, आणि जेथे चंडाचा अधिकार आहे तेथेच वर्ज्य आहे. मग ते बिल्वाचे वर्णन करतात: सर्व पुण्यतीर्थे त्याच्या मुळाशी वसतात, आणि तेथील पूजा, दीप आणि भक्तांना भोजन शिवलोक देतात. अध्यायाची सांगता प्रवृत्त आणि निवृत्त यांच्या दोन प्रकारच्या पूजेने होते.</span></p></a><a class="ch-card" href="adhyaya-23/index.html">
+  <h3>Adhyāya 23 — Śivanāmamāhātmyavarṇana</h3>
+  <div class="deva">त्रयोविंशोऽध्यायः — शिवनाममाहात्म्यवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Glorification of the rudrākṣa and the names of Śiva</span><span class="bl-mr lang-mr">रुद्राक्षाचे आणि शिवाच्या नावांचे माहात्म्य</span> &middot; <span class="bl-en lang-en">45 verses</span><span class="bl-mr lang-mr">45 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The sages ask for the greatness of the sacred ash, the rudrākṣa and the name, and Sūta first praises the three together — name, ash and rudrākṣa — as a Triveṇī on the body, equal to bathing at the confluence. Then, at the sages&#x27; asking, he tells the greatness of the name in full: it burns mountains of sin like a forest fire, carries men across the ocean of saṁsāra, and saved even King Indradyumna and a sinful brahmin woman.</span><span class="bl-mr lang-mr">ऋषी भस्म, रुद्राक्ष आणि नाव यांचे माहात्म्य विचारतात आणि सूत आधी तिन्हींची एकत्र स्तुती करतात — नाव, भस्म आणि रुद्राक्ष — शरीरावरची त्रिवेणी, संगमस्नानासमान. मग ऋषींच्या विनंतीवरून ते नावाचे माहात्म्य पूर्ण सांगतात: ते पर्वताएवढ्या पापांना दावाग्नीसारखे जाळते, संसारसमुद्र पार नेते आणि राजा इंद्रद्युम्न व पापी ब्राह्मण स्त्री यांनाही तारले.</span></p></a><a class="ch-card" href="adhyaya-24/index.html">
+  <h3>Adhyāya 24 — Bhasmadhāraṇavarṇana</h3>
+  <div class="deva">चतुर्विंशोऽध्यायः — भस्मधारणवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The greatness of the holy ashes</span><span class="bl-mr lang-mr">पवित्र भस्माचे माहात्म्य</span> &middot; <span class="bl-en lang-en">116 verses</span><span class="bl-mr lang-mr">116 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Sūta teaches the kinds of sacred ash and the tripundra — the three lines worn on the forehead and the body: who may wear them, with which mantras, at which places, and what fruit they give.</span><span class="bl-mr lang-mr">सूत पवित्र भस्माचे प्रकार आणि त्रिपुण्ड्र — कपाळावर व शरीरावर धारण करावयाच्या तीन रेषा — शिकवतात: कोण धारण करू शकतो, कोणत्या मंत्रांसह, कोणत्या स्थानी आणि त्याचे काय फळ मिळते.</span></p></a><a class="ch-card" href="adhyaya-25/index.html">
+  <h3>Adhyāya 25 — Rudrākṣamahātmyavarṇana</h3>
+  <div class="deva">पञ्चविंशोऽध्यायः — रुद्राक्षमाहात्म्यवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The greatness of Rudrākṣa</span><span class="bl-mr lang-mr">रुद्राक्षाचे माहात्म्य</span> &middot; <span class="bl-en lang-en">95 verses</span><span class="bl-mr lang-mr">95 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Śiva tells Pārvatī how the rudrākṣa arose from his tears, its kinds by colour and size, how many to wear on each limb and with which mantras, the fruits of each of the one- to fourteen-faced beads, and the warning against wearing them without a mantra.</span><span class="bl-mr lang-mr">शिव पार्वतीला सांगतात की रुद्राक्ष त्यांच्या अश्रूंपासून कसा निर्माण झाला, रंग आणि आकारानुसार त्याचे प्रकार, प्रत्येक अंगावर किती आणि कोणत्या मंत्रांसह धारण करावे, एक ते चौदा मुखी प्रत्येक मण्याचे फळ आणि मंत्राविना धारण करण्याविरुद्ध इशारा.</span></p></a>
+<div class="pagenav"><a href="../prologue-01-mahatmya/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Mahātmya — Prologue</div></a><a class="next" href="../samhita-02-rudra/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Rudra Saṁhitā</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
