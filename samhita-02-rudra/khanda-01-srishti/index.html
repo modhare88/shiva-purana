@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sṛṣṭi Khaṇḍa — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span>
+  <a class="crumb" href="../index.html">Rudra Saṁhitā</a><span>&rsaquo;</span>
+  <span class="here">Sṛṣṭi Khaṇḍa</span>
+</div>
+<h1><span class="bl-en lang-en">Sṛṣṭi Khaṇḍa</span><span class="bl-mr lang-mr">सृष्टिखण्ड</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">सृष्टिखण्ड</div>
+<p class="meta"><span class="bl-en lang-en">Khaṇḍa 1 of Rudra Saṁhitā</span><span class="bl-mr lang-mr">रुद्रसंहितेचा खण्ड १</span> &middot; <span class="bl-en lang-en">20 adhyāyas</span><span class="bl-mr lang-mr">20 अध्याय</span> &middot; <span class="bl-en lang-en">1222 verses</span><span class="bl-mr lang-mr">1222 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The first khaṇḍa of Rudra Saṁhitā, 20 adhyāyas.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रुद्रसंहितेचा पहिला खण्ड, २० अध्याय.</p></div>
+<h2><span class="bl-en lang-en">Adhyāyas</span><span class="bl-mr lang-mr">अध्याय</span></h2>
+<a class="ch-card" href="adhyaya-01/index.html">
+  <h3>Adhyāya 1 — Munipraśnavarṇana</h3>
+  <div class="deva">प्रथमोऽध्यायः — मुनिप्रश्नवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The sages question Sūta; the Nārada–Brahmā dialogue is announced</span><span class="bl-mr lang-mr">ऋषी सूतांना प्रश्न विचारतात; नारद–ब्रह्मा संवादाची प्रस्तावना</span> &middot; <span class="bl-en lang-en">32 verses</span><span class="bl-mr lang-mr">32 श्लोक</span></p>
+  <p><span class="bl-en lang-en">At Naimiṣāraṇya the sages welcome Sūta and ask him about Śiva: how the qualityless Lord takes on qualities, how He stood before creation, plays within it, and abides after it, and what He grants the devotee. Sūta answers that the same questions were once asked by Nārada of his father Brahmā, and the sages eagerly ask to hear that dialogue.</span><span class="bl-mr lang-mr">नैमिषारण्यात ऋषी सूतांचे स्वागत करतात आणि शिवाविषयी विचारतात: गुणहीन प्रभू गुण कसा धारण करतो, सृष्टीपूर्वी तो कसा असतो, सृष्टीत कसा क्रीडा करतो, तदनंतर कसा राहतो आणि भक्ताला काय देतो. सूत सांगतात की हेच प्रश्न एकदा नारदाने आपल्या पित्या ब्रह्माला विचारले होते, आणि ऋषी तो संवाद ऐकण्याची उत्सुकता दाखवतात.</span></p></a><a class="ch-card" href="adhyaya-02/index.html">
+  <h3>Adhyāya 2 — Nāradatapovarṇana</h3>
+  <div class="deva">द्वितीयोऽध्यायः — नारदतपोवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Nārada&#x27;s penance; Indra sends Kāma, who fails</span><span class="bl-mr lang-mr">नारदाचे तप; इंद्र कामाला पाठवतो, पण तो अपयशी ठरतो</span> &middot; <span class="bl-en lang-en">55 verses</span><span class="bl-mr lang-mr">55 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Nārada undertakes severe penance in a Himalayan cave, meditating &#x27;I am Brahman&#x27;. Fearing for his throne, Indra sends Kāma with his wife Rati and the spring season to disturb him, but Nārada&#x27;s mind does not waver by Śiva&#x27;s grace. Proud of conquering Kāma, Nārada boasts first to Rudra, then to Brahmā, then to Viṣṇu — each warns him to keep it secret, but deluded by Śiva&#x27;s māyā he does not heed them.</span><span class="bl-mr lang-mr">नारद हिमालयातील गुहेत &#x27;अहं ब्रह्म&#x27; असे ध्यान करून कठोर तप करतात. आपल्या सिंहासनाची भीती वाटून इंद्र रति व वसंतासह कामाला त्यांचे तप भंग करण्यास पाठवतो, पण शिवाच्या कृपेने नारदाचे मन विचलित होत नाही. कामावर विजय मिळवल्याचा गर्व बाळगून नारद प्रथम रुद्राला, मग ब्रह्माला, मग विष्णूला हे सांगतात — प्रत्येकजण ते गुप्त ठेवण्याचा इशारा देतो, पण शिवमायेमुळे मोहित झालेले नारद ऐकत नाहीत.</span></p></a><a class="ch-card" href="adhyaya-03/index.html">
+  <h3>Adhyāya 3 — Nāradamohavarṇana</h3>
+  <div class="deva">तृतीयोऽध्यायः — नारदमोहवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Viṣṇu&#x27;s illusory city; Nārada at the svayaṁvara</span><span class="bl-mr lang-mr">विष्णूचे मायानगर; स्वयंवरात नारद</span> &middot; <span class="bl-en lang-en">59 verses</span><span class="bl-mr lang-mr">59 श्लोक</span></p>
+  <p><span class="bl-en lang-en">By Śiva&#x27;s will Viṣṇu, master of māyā, conjures a splendid city on Nārada&#x27;s path, where King Śīlanidhi holds a svayaṁvara for his daughter Śrīmatī. Nārada, deluded, desires her and begs Viṣṇu for His own beautiful form; Viṣṇu gives him a monkey&#x27;s face instead. At the svayaṁvara Śrīmatī passes Nārada by and garlands Viṣṇu in kingly form. Two of Śiva&#x27;s gaṇas mock Nārada&#x27;s face, and in rage he curses them to be born as demons.</span><span class="bl-mr lang-mr">शिवेच्छेने मायाविशारद विष्णू नारदाच्या मार्गात एक भव्य नगर निर्माण करतात, जेथे राजा शीलनिधि आपल्या कन्या श्रीमतीचा स्वयंवर ठरवतो. मोहित झालेले नारद तिची इच्छा धरतात आणि विष्णूकडे त्यांचे सुंदर रूप मागतात; विष्णू त्यांना वानराचे मुख देतात. स्वयंवरात श्रीमती नारदाला सोडून राजरूपातील विष्णूच्या गळ्यात माळ घालते. शिवाचे दोन गण नारदाच्या मुखाची खिल्ली उडवतात, आणि क्रोधात नारद त्यांना राक्षस होण्याचा शाप देतात.</span></p></a><a class="ch-card" href="adhyaya-04/index.html">
+  <h3>Adhyāya 4 — Nāradāya Viṣṇūpadeśavarṇana</h3>
+  <div class="deva">चतुर्थोऽध्यायः — नारदाय विष्णूपदेशवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Nārada curses Viṣṇu; Viṣṇu teaches him about Śiva</span><span class="bl-mr lang-mr">नारद विष्णूला शाप देतात; विष्णू त्यांना शिवोपदेश देतात</span> &middot; <span class="bl-en lang-en">76 verses</span><span class="bl-mr lang-mr">76 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Seeing his monkey face in a mirror, Nārada in fury curses Viṣṇu to be born as a man, to suffer separation from his wife, and to be helped by monkeys. Then Śiva withdraws His māyā; Nārada wakes, repents bitterly and falls at Viṣṇu&#x27;s feet. Viṣṇu lifts him and teaches: all is Śiva&#x27;s will; Śiva alone is the supreme Brahman, from whom Brahmā, Viṣṇu and Rudra arise; the remedy for sin is the chanting of Śiva&#x27;s hundred names, the six-syllabled mantra, worship of Śiva, and the company of Śiva&#x27;s devotees.</span><span class="bl-mr lang-mr">आरशात आपले वानरमुख पाहून नारद क्रोधाने विष्णूला शाप देतात — मनुष्य म्हणून जन्म घ्यावा, स्त्रीवियोगाचे दुःख भोगावे आणि वानरांनी सहाय्य करावे. मग शिव आपली माया मागे घेतात; नारद जागे होतात, तीव्र पश्चात्ताप करतात आणि विष्णूच्या चरणी पडतात. विष्णू त्यांना उठवून उपदेश देतात: सर्व शिवेच्छा आहे; शिव हाच परब्रह्म आहे, ज्यांच्यापासून ब्रह्मा, विष्णू व रुद्र उत्पन्न होतात; पापाचे निवारण शिवाच्या शतनाम-जपात, षडक्षर मंत्रात, शिवपूजेत आणि शिवभक्तांच्या संगतीत आहे.</span></p></a><a class="ch-card" href="adhyaya-05/index.html">
+  <h3>Adhyāya 5 — Nāradapraśnavarṇana</h3>
+  <div class="deva">पञ्चमोऽध्यायः — नारदप्रश्नवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Nārada goes to Kāśī and questions Brahmā</span><span class="bl-mr lang-mr">नारद काशीला जातात आणि ब्रह्मदेवाला प्रश्न विचारतात</span> &middot; <span class="bl-en lang-en">35 verses</span><span class="bl-mr lang-mr">35 श्लोक</span></p>
+  <p><span class="bl-en lang-en">After Viṣṇu vanishes, Nārada wanders the earth beholding Śiva’s liṅgas. Two gaṇas of Śiva, cursed by Nārada at a princess’s svayaṁvara, beg him for release; Nārada tells them how the curse will end. He then visits Kāśī, worships Kāśīnātha, and goes to Brahmaloka, where he asks Brahmā about Śiva’s true nature, creation, and worship.</span><span class="bl-mr lang-mr">विष्णू अंतर्धान पावल्यानंतर नारद शिवलिंगांचे दर्शन घेत पृथ्वीवर फिरतात. राजकन्येच्या स्वयंवरात नारदांनी शाप दिलेले शिवाचे दोन गण त्यांच्याकडे शापमुक्तीसाठी विनवणी करतात; नारद शापाचा अंत कसा होईल ते सांगतात. मग ते काशीला जाऊन काशीनाथाची पूजा करतात आणि ब्रह्मलोकात जाऊन ब्रह्मदेवाला शिवाचे खरे स्वरूप, सृष्टि आणि पूजा यांविषयी विचारतात.</span></p></a><a class="ch-card" href="adhyaya-06/index.html">
+  <h3>Adhyāya 6 — Viṣṇūtpattivarṇana</h3>
+  <div class="deva">षष्ठोऽध्यायः — विष्णूत्पत्तिवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Brahmā tells how Viṣṇu was born from Śiva</span><span class="bl-mr lang-mr">ब्रह्मदेव विष्णूंची शिवापासून उत्पत्ती सांगतात</span> &middot; <span class="bl-en lang-en">59 verses</span><span class="bl-mr lang-mr">59 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Brahmā answers Nārada by describing the state before creation — darkness without sun, moon or fire — and the formless Brahman beyond mind and speech. From the formless arose the form: Sadāśiva with Śakti Ambikā, the mother of the three gods. Together they made Śivaloka, also called Kāśī. From Śiva’s left side came Viṣṇu, who performed twelve thousand divine years of tapas, slept upon the waters as Nārāyaṇa, and from whom the twenty-four tattvas arose.</span><span class="bl-mr lang-mr">सृष्टीपूर्वीची अवस्था — सूर्य, चंद्र वा अग्नी नसलेला अंधार — आणि मन व वाणी यांच्या पलीकडचे निराकार ब्रह्म यांचे वर्णन करून ब्रह्मदेव नारदांना उत्तर देतात. निराकारातून साकार प्रकट झाले: शक्ती अंबिकेसह सदाशिव, तिन्ही देवांची माता. दोघांनी मिळून शिवलोक, म्हणजेच काशी, निर्माण केला. शिवांच्या डाव्या बाजूने विष्णू प्रकट झाले; त्यांनी बारा हजार दिव्य वर्षे तप केले, नारायण म्हणून जलावर शयन केले आणि त्यांच्यापासून चोवीस तत्त्वे उत्पन्न झाली.</span></p></a><a class="ch-card" href="adhyaya-07/index.html">
+  <h3>Adhyāya 7 — Viṣṇubrahmavivādavarṇana</h3>
+  <div class="deva">सप्तमोऽध्यायः — विष्णुब्रह्मविवादवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Viṣṇu and Brahmā dispute; the fiery liṅga appears</span><span class="bl-mr lang-mr">विष्णू आणि ब्रह्मा यांचा वाद; अग्निमय लिंग प्रकट होते</span> &middot; <span class="bl-en lang-en">69 verses</span><span class="bl-mr lang-mr">69 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Brahmā tells how he was born from the lotus in Viṣṇu’s navel, searched a hundred years along its stalk for its root, and at last met Viṣṇu. Each claimed to be the creator, and their quarrel became a terrible battle in the waters of dissolution. Then a boundless pillar of fire, the liṅga, rose between them. Viṣṇu took the form of a boar and dug downward for a thousand years, Brahmā became a swan and flew upward — neither found its end, and both bowed before it in prayer.</span><span class="bl-mr lang-mr">विष्णूंच्या नाभिकमलातून आपण कसे जन्मलो, त्याच्या मुळाचा शंभर वर्षे दांड्यावर शोध कसा घेतला आणि शेवटी विष्णू कसे भेटले हे ब्रह्मदेव सांगतात. प्रत्येकाने आपणच स्रष्टा असल्याचा दावा केला आणि त्यांचा वाद प्रलयजलात भयंकर युद्ध बनला. तेव्हा त्यांच्यामध्ये अमर्याद अग्निस्तंभ, लिंग, उभे राहिले. विष्णूंनी वराहाचे रूप घेऊन हजार वर्षे खाली खोदले, ब्रह्मदेव हंस बनून वर उडाले — दोघांनाही त्याचा अंत सापडला नाही आणि दोघेही त्यापुढे प्रार्थनेत नतमस्तक झाले.</span></p></a><a class="ch-card" href="adhyaya-08/index.html">
+  <h3>Adhyāya 8 — Śabdabrahmatanuvarṇana</h3>
+  <div class="deva">अष्टमोऽध्यायः — शब्दब्रह्मतनुवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The liṅga reveals itself as the body of sound, Oṁ</span><span class="bl-mr lang-mr">लिंग शब्दाचे शरीर म्हणून, ॐ म्हणून प्रकट होते</span> &middot; <span class="bl-en lang-en">53 verses</span><span class="bl-mr lang-mr">53 श्लोक</span></p>
+  <p><span class="bl-en lang-en">As Brahmā and Viṣṇu bow before the fiery liṅga, the sound Oṁ is heard, and the letters A, U and M appear upon it — A to the south bright as the sun, U to the north bright as fire, M in the middle bright as the moon — with the nāda above them. From the syllables comes the golden egg, and from the egg the heaven and the earth and Brahmā himself. The Vedas acclaim the Lord, and Śiva is seen in a form made of sound, every letter of the alphabet a limb of his body; then the five great mantras are received.</span><span class="bl-mr lang-mr">ब्रह्मा आणि विष्णू अग्निमय लिंगापुढे नतमस्तक होत असताना ॐ ध्वनी ऐकू येतो आणि त्यावर अ, उ, म ही अक्षरे दिसतात — दक्षिणेस सूर्याप्रमाणे तेजस्वी अ, उत्तरेस अग्नीप्रमाणे उ, मध्ये चंद्राप्रमाणे म — आणि त्यांच्या वर नाद. अक्षरांपासून सुवर्ण अंडे येते आणि अंड्यातून स्वर्ग, पृथ्वी आणि स्वतः ब्रह्मदेव. वेद प्रभूचा जयजयकार करतात आणि शिव शब्दमय रूपात दिसतात — वर्णमालेतील प्रत्येक अक्षर त्यांच्या शरीराचा अवयव; मग पाच महान मंत्र प्राप्त होतात.</span></p></a><a class="ch-card" href="adhyaya-09/index.html">
+  <h3>Adhyāya 9 — Śivatattvavarṇana</h3>
+  <div class="deva">नवमोऽध्यायः — शिवतत्त्ववर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Śiva appears before Brahmā and Viṣṇu and reveals His own nature</span><span class="bl-mr lang-mr">शिव ब्रह्मा व विष्णू यांसमोर प्रकट होतात आणि आपले तत्त्व प्रकट करतात</span> &middot; <span class="bl-en lang-en">65 verses</span><span class="bl-mr lang-mr">65 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Pleased by Viṣṇu&#x27;s praise, Maheśvara appears in His five-faced, three-eyed form with Umā at His side, and grants the Veda and secret knowledge to Viṣṇu, who passes it to Brahmā. Viṣṇu asks how Śiva is to be pleased, worshipped and meditated upon, and what the two gods must do. Śiva answers: His liṅga is ever to be worshipped, He is the one reality appearing as Brahmā, Viṣṇu and Rudra, and the three goddesses — Vāgdevī, Lakṣmī and Kālī — arise from Prakṛti to serve creation, preservation and dissolution.</span><span class="bl-mr lang-mr">विष्णूच्या स्तुतीने प्रसन्न होऊन महेश्वर पंचमुख, त्रिनेत्र रूपात उमेसह प्रकट होतात आणि विष्णूला वेद व गुप्त ज्ञान देतात; विष्णू ते ब्रह्माला देतो. विष्णू विचारतो — शिव कसा प्रसन्न होतो, त्याची पूजा व ध्यान कसे करावे, आणि दोघांनी काय करावे. शिव उत्तर देतात: त्यांचे लिंग नेहमी पूजावे, ब्रह्मा, विष्णू व रुद्र रूपाने प्रकट होणारे एकच तत्त्व ते आहेत, आणि वाग्देवी, लक्ष्मी व काली या तीन शक्ती प्रकृतीपासून उत्पन्न होऊन सृष्टी, पालन व लय यांची सेवा करतात.</span></p></a><a class="ch-card" href="adhyaya-10/index.html">
+  <h3>Adhyāya 10 — Paramaśivatattvavarṇana</h3>
+  <div class="deva">दशमोऽध्यायः — परमशिवतत्त्ववर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Śiva&#x27;s commands to Viṣṇu; the measures of the gods&#x27; lives</span><span class="bl-mr lang-mr">विष्णूला शिवाच्या आज्ञा; देवांच्या आयुष्याची मापे</span> &middot; <span class="bl-en lang-en">40 verses</span><span class="bl-mr lang-mr">40 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Maheśa, having taught His own nature, now commands Viṣṇu: to be honoured in all worlds, to help in every sorrow, to take avatāras, and to meditate on Rudra as Rudra meditates on Him. Whoever slanders Viṣṇu loses all merit and falls to hell; Viṣṇu is the giver of enjoyment and liberation. Śiva then teaches the measures of the gods&#x27; lives — Brahmā&#x27;s day of four thousand yugas, the 21,600 breaths of a day and night, the pala and the ghaṭī — and charges Viṣṇu with preservation. Viṣṇu bows and prays that his meditation on Śiva never leave his mind, and that Śiva&#x27;s devotees be dearest to him. Pleased, Śiva touches them both, gives boons, and vanishes; from that day the rite of liṅga-worship is established in the world.</span><span class="bl-mr lang-mr">महेश आपले तत्त्व शिकवून आता विष्णूला आज्ञा करतात: सर्व लोकांत मान्य व पूज्य होणे, प्रत्येक दुःखात साहाय्य करणे, अवतार घेणे, आणि रुद्राचे ध्यान करणे जसे रुद्र त्याचे ध्यान करतो. जो विष्णूची निंदा करतो तो सर्व पुण्य गमावतो व नरकात पडतो; विष्णू भुक्ती व मुक्ती देणारा आहे. मग शिव देवांच्या आयुष्याची मापे शिकवतात — चार हजार युगांचा ब्रह्माचा दिवस, दिवस-रात्रीचे २१,६०० श्वास, पल व घटी — आणि विष्णूवर पालनाची जबाबदारी सोपवतात. विष्णू नमन करून प्रार्थना करतो की शिवाचे ध्यान त्याच्या मनातून कधीही जाऊ नये, आणि शिवाचे भक्त त्याला सर्वांत प्रिय असावेत. प्रसन्न होऊन शिव दोघांनाही स्पर्श करतात, वर देतात व अंतर्धान पावतात; त्या दिवसापासून जगात लिङ्गपूजेचा विधी प्रस्थापित होतो.</span></p></a><a class="ch-card" href="adhyaya-11/index.html">
+  <h3>Adhyāya 11 — Śivapūjāvidhivarṇana</h3>
+  <div class="deva">एकादशोऽध्यायः — शिवपूजाविधिवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Brahmā tells Nārada the rite of Śiva worship</span><span class="bl-mr lang-mr">ब्रह्मा नारदाला शिवपूजेचा विधी सांगतात</span> &middot; <span class="bl-en lang-en">85 verses</span><span class="bl-mr lang-mr">85 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The sages ask Sūta how Śiva is to be worshipped by all four varṇas, and Sūta recalls that Brahmā once told Nārada the whole rite in brief: the morning routine, purification, the worship of the liṅga with mantras, flowers and offerings, and the prayer and fruit of the worship.</span><span class="bl-mr lang-mr">चारही वर्णांनी शिवाची पूजा कशी करावी, असे ऋषी सूतांना विचारतात. सूत आठवतात की ब्रह्माने एकदा नारदाला संक्षेपाने संपूर्ण विधी सांगितला होता: प्रातःकाळची दिनचर्या, शुद्धीकरण, मंत्र, पुष्पे व नैवेद्य यांनी लिंगपूजा, आणि पूजेची प्रार्थना व फल.</span></p></a><a class="ch-card" href="adhyaya-12/index.html">
+  <h3>Adhyāya 12 — Pūjāvidhivarṇane Sārāsāravicāravarṇana</h3>
+  <div class="deva">द्वादशोऽध्यायः — पूजाविधिवर्णने सारासारविचारवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The gods ask Viṣṇu whose worship removes sorrow; Brahmā teaches the outer and inner liṅga</span><span class="bl-mr lang-mr">दुःख दूर करणारी पूजा कोणाची, असे देव विष्णूंना विचारतात; ब्रह्मा बाह्य व आंतरिक लिंग शिकवतात</span> &middot; <span class="bl-en lang-en">86 verses</span><span class="bl-mr lang-mr">86 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Nārada asks Brahmā to tell the rite again at length. Brahmā recalls how the gods once came to him, and together they went to Viṣṇu on the shore of the milk-ocean; the gods asked whose service ever removes sorrow, and Viṣṇu told them to worship the liṅga of Śiva, recalling how Tāra&#x27;s sons perished for abandoning it. Viśvakarmā then made liṅgas of fitting materials for each god. Brahmā, returned to his own abode, tells the sages the teaching on the outer and inner liṅga, the ladder of karma, japa, dhyāna and jñāna, and the chain from good company to liberation.</span><span class="bl-mr lang-mr">नारद ब्रह्माला विधी पुन्हा विस्ताराने सांगायला सांगतात. ब्रह्मा आठवतात की एकदा देव त्यांच्याकडे आले, आणि ते सर्वजण क्षीरसागराच्या किनारी विष्णूंकडे गेले; देवांनी विचारले की कोणाची सेवा नेहमी दुःख दूर करते, आणि विष्णूंनी शिवलिंगाची पूजा करायला सांगितली, तारपुत्रांचा त्याग केल्याने कसा नाश झाला हे आठवून. मग विश्वकर्म्याने प्रत्येक देवासाठी योग्य पदार्थांची लिंगे बनवली. ब्रह्मा आपल्या धामी परतून ऋषींना बाह्य व आंतरिक लिंग, कर्म, जप, ध्यान व ज्ञान यांची पायरी, आणि सत्संगापासून मुक्तीपर्यंतची साखळी शिकवतात.</span></p></a><a class="ch-card" href="adhyaya-13/index.html">
+  <h3>Adhyāya 13</h3>
+  <div class="deva">अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">x</span><span class="bl-mr lang-mr">x</span> &middot; <span class="bl-en lang-en">83 verses</span><span class="bl-mr lang-mr">83 श्लोक</span></p>
+  <p><span class="bl-en lang-en">x</span><span class="bl-mr lang-mr">x</span></p></a><a class="ch-card" href="adhyaya-14/index.html">
+  <h3>Adhyāya 14</h3>
+  <div class="deva">अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">x</span><span class="bl-mr lang-mr">x</span> &middot; <span class="bl-en lang-en">87 verses</span><span class="bl-mr lang-mr">87 श्लोक</span></p>
+  <p><span class="bl-en lang-en">x</span><span class="bl-mr lang-mr">x</span></p></a><a class="ch-card" href="adhyaya-15/index.html">
+  <h3>Adhyāya 15</h3>
+  <div class="deva">अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">x</span><span class="bl-mr lang-mr">x</span> &middot; <span class="bl-en lang-en">65 verses</span><span class="bl-mr lang-mr">65 श्लोक</span></p>
+  <p><span class="bl-en lang-en">x</span><span class="bl-mr lang-mr">x</span></p></a><a class="ch-card" href="adhyaya-16/index.html">
+  <h3>Adhyāya 16</h3>
+  <div class="deva">अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">x</span><span class="bl-mr lang-mr">x</span> &middot; <span class="bl-en lang-en">50 verses</span><span class="bl-mr lang-mr">50 श्लोक</span></p>
+  <p><span class="bl-en lang-en">x</span><span class="bl-mr lang-mr">x</span></p></a><a class="ch-card" href="adhyaya-17/index.html">
+  <h3>Adhyāya 17 — Guṇanidhicaritravarṇana</h3>
+  <div class="deva">सप्तदशोऽध्यायः — गुणनिधिचरित्रवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The story of Guṇanidhi</span><span class="bl-mr lang-mr">गुणनिधीची कथा</span> &middot; <span class="bl-en lang-en">61 verses</span><span class="bl-mr lang-mr">61 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Brahmā tells Nārada how Śiva came to Kailāsa, beginning with the story of Guṇanidhi — the learned brāhmaṇa Yajñadatta’s only son, who fell into gambling and vice. His mother covers for him for years, until the theft of his father’s jewelled ring exposes him and Yajñadatta disowns him.</span><span class="bl-mr lang-mr">ब्रह्मा नारदांना शिव कैलासाला कसे आले ते सांगू लागतात आणि गुणनिधीची कथा सांगतात — विद्वान ब्राह्मण यज्ञदत्ताचा एकुलता एक मुलगा, जो जुगार आणि व्यसनांत पडला. त्याची आई वर्षानुवर्षे त्याला लपवते, पण वडिलांची रत्नजडित अंगठी चोरल्यावर तो उघड होतो आणि यज्ञदत्त त्याचा त्याग करतो.</span></p></a><a class="ch-card" href="adhyaya-18/index.html">
+  <h3>Adhyāya 18 — Guṇanidhisadgativarṇana</h3>
+  <div class="deva">अष्टादशोऽध्यायः — गुणनिधिसद्गतिवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The liberation of Guṇanidhi</span><span class="bl-mr lang-mr">गुणनिधीची सद्गती</span> &middot; <span class="bl-en lang-en">67 verses</span><span class="bl-mr lang-mr">67 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Cast out by his father, Guṇanidhi wanders hungry until, on Śivarātri night, he follows a devotee to the temple, brightens Śiva’s lamp with his own cloth, and steals the offering. Caught and killed, he is claimed by Yama’s men — but Śiva’s gaṇas intervene, and by the merit of the lamp, the fast and the hearing of Śiva’s names he is carried to Śivaloka, reborn as King Dama of Kaliṅga, and at last becomes Kubera.</span><span class="bl-mr lang-mr">वडिलांनी हाकललेला गुणनिधी भुकेला भटकत असताना शिवरात्रीच्या रात्री एका भक्ताच्या मागोमाग मंदिरात जातो, स्वतःच्या वस्त्राने शिवाचा दीप उजळवतो आणि नैवेद्य चोरतो. पकडला जाऊन मारला गेल्यावर यमाचे गण त्याला न्यायला येतात — पण शिवगण मध्यस्थी करतात, आणि दीप, उपवास व शिवनामश्रवण यांच्या पुण्याने तो शिवलोकात नेला जातो, कलिंगाचा राजा दम म्हणून पुनर्जन्म घेतो आणि शेवटी कुबेर होतो.</span></p></a><a class="ch-card" href="adhyaya-19/index.html">
+  <h3>Adhyāya 19 — Kuberasya Śivamitratvavarṇana</h3>
+  <div class="deva">एकोनविंशोऽध्यायः — कुबेरस्य शिवमित्रत्ववर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Kubera’s friendship with Śiva</span><span class="bl-mr lang-mr">कुबेराची शिवाशी मैत्री</span> &middot; <span class="bl-en lang-en">33 verses</span><span class="bl-mr lang-mr">33 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Brahmā tells how the son of Yajñadatta — Guṇanidhi, reborn as Dama, now Kubera — performed a hundred thousand years of penance at Kāśī. Śiva appears with Umā; Kubera, dazzled, gazes at the goddess and his left eye bursts. Devī names him Kubera, the one-eyed, and Śiva grants him lordship over treasures and the Guhyakas, and his own friendship for ever.</span><span class="bl-mr lang-mr">ब्रह्मा सांगतात की यज्ञदत्ताचा मुलगा — गुणनिधी, दम म्हणून पुनर्जन्मलेला, आता कुबेर — याने काशीत एक लाख वर्षे तप केले. उमा सहित शिव प्रकट होतात; कुबेर, दिपून, देवीकडे पाहतो आणि त्याचा डावा डोळा फुटतो. देवी त्याला कुबेर, एकाक्ष, असे नाव देते आणि शिव त्याला निधी आणि गुह्यकांचे स्वामित्व आणि स्वतःची शाश्वत मैत्री देतात.</span></p></a><a class="ch-card" href="adhyaya-20/index.html">
+  <h3>Adhyāya 20 — Śivasya Kailāsagamana</h3>
+  <div class="deva">विंशोऽध्यायः — शिवस्य कैलासगमनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Śiva’s coming to Kailāsa</span><span class="bl-mr lang-mr">शिवांचे कैलासागमन</span> &middot; <span class="bl-en lang-en">62 verses</span><span class="bl-mr lang-mr">62 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Having made Kubera his friend, Śiva resolves to dwell on Kailāsa in his Rudra form. At the sound of his drum the gods, sages and innumerable gaṇa-chiefs assemble; Kubera welcomes him, Viśvakarman builds on the mountain, and Śiva takes his seat amid praise, flowers and song. He dwells there in yoga and play, and in time takes Satī, Dakṣa’s daughter, as his wife.</span><span class="bl-mr lang-mr">कुबेराला मित्र बनवून शिव रुद्र रूपात कैलासावर राहण्याचा निश्चय करतात. त्यांच्या ढक्क्याच्या आवाजाने देव, ऋषी आणि असंख्य गणप्रमुख जमतात; कुबेर त्यांचे स्वागत करतो, विश्वकर्मा पर्वतावर बांधकाम करतो आणि शिव स्तुती, फुले आणि गीत यांमध्ये आसनस्थ होतात. ते तेथे योग आणि लीलामध्ये राहतात आणि काळाने दक्षकन्या सती यांना पत्नी म्हणून घेतात.</span></p></a>
+<div class="pagenav"><a href="../index.html"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div>Rudra Saṁhitā</div></a><a class="next" href="../khanda-02-sati/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Satī Khaṇḍa</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

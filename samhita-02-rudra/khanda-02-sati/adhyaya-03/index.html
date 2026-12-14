@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 3 — Kāmaśāpānugraha — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Rudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Satī Khaṇḍa</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 3 — Kāmaśāpānugraha</a><span>&rsaquo;</span><span class="here">Adhyāya 3 — Kāmaśāpānugraha</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 3 — Kāmaśāpānugraha</span><span class="bl-mr lang-mr">तृतीयोऽध्यायः — कामशापानुग्रहः</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">तृतीयोऽध्यायः — कामशापानुग्रहः</div>
+<p class="meta"><span class="bl-en lang-en">The curse on Kāma and its grace</span><span class="bl-mr lang-mr">कामावरील शाप आणि अनुग्रह</span> &middot; <span class="bl-en lang-en">78 verses</span><span class="bl-mr lang-mr">78 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The naming chapter turns to the curse. The sages give the newborn his names and his wife, and Kāma, testing his new power, fires his flower-arrows at the very assembly that made him. Brahmā and the sages are deluded as they gaze at Sandhyā — until Dharma, the youngest son, remembers Śiva. Śiva’s rebuke is the moral centre of the khaṇḍa: a daughter is never to be looked upon with desire. Brahmā’s shame turns to anger against Kāma, but the curse carries its own grace: the burning will be undone when Hara marries.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>नामकरणाचा अध्याय शापाकडे वळतो. ऋषी नवजाताला नावे आणि पत्नी देतात आणि काम आपली नवीन शक्ती आजमावून तिला निर्माण करणाऱ्याच सभेवर पुष्पबाण सोडतो. सन्ध्येकडे पाहताना ब्रह्मा आणि ऋषी मोहित होतात — जोपर्यंत सर्वांत धाकटा पुत्र धर्म शिवांचे स्मरण करत नाही. शिवांची निर्भर्त्सना हे खण्डाचे नैतिक केंद्र आहे: कन्येकडे कधीही कामदृष्टीने पाहू नये. ब्रह्मांची लाज कामावरील रागात बदलते, पण शापातच अनुग्रह असतो: हराने विवाह केला की दहन उलटले जाईल.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident OCR corruptions are corrected per verse and recorded in each verse’s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">The naming of Kāma: Manmatha, Kāma, Madana, Kandarpa</span><span class="bl-mr lang-mr">कामाचे नामकरण: मन्मथ, काम, मदन, कंदर्प</span></li><li><span class="bl-en lang-en">The five flower-arrows</span><span class="bl-mr lang-mr">पाच पुष्पबाण</span></li><li><span class="bl-en lang-en">Kāma deludes the assembly</span><span class="bl-mr lang-mr">काम सभेला मोहित करतो</span></li><li><span class="bl-en lang-en">Dharma remembers Śiva</span><span class="bl-mr lang-mr">धर्म शिवांचे स्मरण करतो</span></li><li><span class="bl-en lang-en">Śiva’s rebuke: a daughter is never an object of desire</span><span class="bl-mr lang-mr">शिवांची निर्भर्त्सना: कन्या कधीही कामाचे लक्ष्य नसते</span></li><li><span class="bl-en lang-en">The Pitṛs born from sweat and seed</span><span class="bl-mr lang-mr">घर्म आणि बीज यांपासून पितरांचा जन्म</span></li><li><span class="bl-en lang-en">Sandhyā, mother of the Pitṛs</span><span class="bl-mr lang-mr">सन्ध्या, पितरांची माता</span></li><li><span class="bl-en lang-en">The curse: burnt by Śiva’s eye</span><span class="bl-mr lang-mr">शाप: शिवांच्या नेत्राग्नीने दहन</span></li><li><span class="bl-en lang-en">The grace: the body restored at Hara’s marriage</span><span class="bl-mr lang-mr">अनुग्रह: हराच्या विवाहात शरीर परत</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 78 verses</a></li></ul><p class="meta"><a href="../../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">2.2.3.1</span>
+  <span><span class="deva verse-first">ततस्ते मुनयः सर्वे मदभिप्रायवेदिनः । चक्रुस्तदुचितं नाम मरीचिप्रमुखाः सुताः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">2.2.3.2</span>
+  <span><span class="deva verse-first">मुखावलोकनादेव ज्ञात्वा वृत्तान्तमन्यतः । दक्षादयश्च स्रष्टारः स्थानं पत्नीं च ते ददुः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">2.2.3.3</span>
+  <span><span class="deva verse-first">ततो निश्चित्य नामानि मरीचिप्रमुखा द्विजाः । ऊचुः सङ्गतमेतस्मै पुरुषाय ममात्मजाः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">2.2.3.4</span>
+  <span><span class="deva verse-first">यस्मात्प्रमथसे तत्त्वं जातोऽस्माकं यथा विधेः । तस्मान्मन्मथनामा त्वं लोके ख्यातो भविष्यसि ॥</span><span class="verse-spk">ऋषयः &rarr; कामः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">2.2.3.5</span>
+  <span><span class="deva verse-first">जगत्सु कामरूपस्त्वं त्वत्समो न हि विद्यते । अतस्त्वं कामनामापि ख्यातो भव मनोभव ॥</span><span class="verse-spk">ऋषयः &rarr; कामः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">2.2.3.6</span>
+  <span><span class="deva verse-first">मदनान्मदनाख्यस्त्वं जातो दर्पात्सदर्पकः । तस्मात्कन्दर्पनामापि लोके ख्यातो भविष्यसि ॥</span><span class="verse-spk">ऋषयः &rarr; कामः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">2.2.3.7</span>
+  <span><span class="deva verse-first">त्वत्समं सर्वदेवानां यद्वीर्यं न भविष्यति । ततः स्थानानि सर्वाणि सर्वव्यापी भवांस्ततः ॥</span><span class="verse-spk">ऋषयः &rarr; कामः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">2.2.3.8</span>
+  <span><span class="deva verse-first">दक्षोऽयं भवतः पत्नीं स्वयं दास्यति कामिनीम् । आद्यः प्रजापतिर्यो हि यथेष्टं पुरुषोत्तमः ॥</span><span class="verse-spk">ऋषयः &rarr; कामः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">2.2.3.9</span>
+  <span><span class="deva verse-first">एषा च कन्यका चारुरूपा ब्रह्ममनोभवा । सन्ध्या नाम्नेति विख्याता सर्वलोके भविष्यति ॥</span><span class="verse-spk">ऋषयः &rarr; कामः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">2.2.3.10</span>
+  <span><span class="deva verse-first">ब्रह्मणो ध्यायतो यस्मात्सम्यग्जाता वराङ्गना । अतः सन्ध्येति विख्याता क्रान्ताभा तुल्यमल्लिका ॥</span><span class="verse-spk">ऋषयः &rarr; कामः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">2.2.3.11</span>
+  <span><span class="deva verse-first">कौसुमानि तथास्त्राणि पञ्चादाय मनोभवः । प्रच्छन्नरूपी तत्रैव चिन्तयामास निश्चयम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">2.2.3.12</span>
+  <span><span class="deva verse-first">हर्षणं रोचनाख्यं च मोहनं शोषणं तथा । मारणं चेति प्रोक्तानि मुनेर्मोहकराण्यपि ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">2.2.3.13</span>
+  <span><span class="deva verse-first">ब्रह्मणा मम यत्कर्म समुद्दिष्टं सनातनम् । तदिहैव करिष्यामि मुनीनां सन्निधौ विधेः ॥</span><span class="verse-spk">कामः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">2.2.3.14</span>
+  <span><span class="deva verse-first">तिष्ठन्ति मुनयश्चात्र स्वयं चापि प्रजापतिः । एतेषां साक्षिभूतं मे भविष्यत्यद्य निश्चयम् ॥</span><span class="verse-spk">कामः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">2.2.3.15</span>
+  <span><span class="deva verse-first">सन्ध्यापि ब्रह्मणा प्रोक्ता चेदानीं प्रेषयेद्वचः । इह कर्म परीक्ष्यैव प्रयोगान्मोहयाम्यहम् ॥</span><span class="verse-spk">कामः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">2.2.3.16</span>
+  <span><span class="deva verse-first">इति सञ्चिन्त्य मनसा निश्चित्य च मनोभवः । पुष्पजं पुष्पजातैश्च योजयामास मार्गणैः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">2.2.3.17</span>
+  <span><span class="deva verse-first">आलीढस्थानमासाद्य धनुराकृष्य यत्नतः । चकार वलयाकारं कामो धन्विवरस्तदा ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">2.2.3.18</span>
+  <span><span class="deva verse-first">संहिते तेन कोदण्डे मारुताश्च सुगन्धयः । ववुस्तत्र मुनिश्रेष्ठ सम्यगाह्लादकारिणः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">2.2.3.19</span>
+  <span><span class="deva verse-first">ततस्तानपि धात्रादीन् सर्वानेव च मानसान् । पृथक् पुष्पशरैस्तीक्ष्णैर्मोहयामास मोहनः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">2.2.3.20</span>
+  <span><span class="deva verse-first">ततस्ते मुनयः सर्वे मोहिताश्चाप्यहं मुने । संहितो मनसा किञ्चिद्विकारं प्रापुरादितः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">2.2.3.21</span>
+  <span><span class="deva verse-first">सन्ध्यां सर्वे निरीक्षन्तः सविकारं मुहुर्मुहुः । आसन् प्रवृद्धमदनाः स्त्री यस्मान्मदनैधिनी ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">2.2.3.22</span>
+  <span><span class="deva verse-first">ततः सर्वान्स मदनो मोहयित्वा पुनः पुनः । यथेन्द्रियविकारं ते प्रापुस्तानकरोत्तथा ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">2.2.3.23</span>
+  <span><span class="deva verse-first">उदीरितेन्द्रियो धाता वीक्ष्याहं स यदा च ताम् । तदैव चोनपञ्चाशद्भावा जाताः शरीरतः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">2.2.3.24</span>
+  <span><span class="deva verse-first">सापि तैर्वीक्ष्यमाणाथ कन्दर्पशरपातनात् । चक्रे मुहुर्मुहुर्भावान् कटाक्षावरणादिकान् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">2.2.3.25</span>
+  <span><span class="deva verse-first">निसर्गसुन्दरी सन्ध्या तान्भावान् मानसोद्भवान् । कुर्वन्त्यतितरां रेजे स्वर्णदीव तनूर्मिभिः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">2.2.3.26</span>
+  <span><span class="deva verse-first">अथ भावयुतां सन्ध्यां वीक्ष्याकार्षं प्रजापतिः । धर्माभिपूरिततनुरभिलाषमहं मुने ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">2.2.3.27</span>
+  <span><span class="deva verse-first">ततस्ते मुनयः सर्वे मरीच्यत्रिमुखा अपि । दक्षाद्याश्च द्विजश्रेष्ठ प्रापुर्वैकारिकेन्द्रियम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">2.2.3.28</span>
+  <span><span class="deva verse-first">दृष्ट्वा तथाविधान् दक्षमरीचिप्रमुखांश्च माम् । सन्ध्यां च कर्मणि निजे श्रद्दधे मदनस्तदा ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">2.2.3.29</span>
+  <span><span class="deva verse-first">यदिदं ब्रह्मणा कर्म ममोद्दिष्टं मयापि तत् । कर्तुं शक्यमिति ह्यद्धा भावितं स्वभुवा तदा ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">2.2.3.30</span>
+  <span><span class="deva verse-first">इत्थं पापगतिं वीक्ष्य भ्रातृणां च पितुस्तथा । धर्मः सस्मार शम्भुं वै तदा धर्मावनं प्रभुम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">2.2.3.31</span>
+  <span><span class="deva verse-first">संस्मरन्मनसा धर्मः शङ्करं धर्मपालकम् । तुष्टाव विविधैर्वाक्यैर्दीनो भूत्वाजसम्भवः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">2.2.3.32</span>
+  <span><span class="deva verse-first">देवदेव महादेव धर्मपाल नमोऽस्तु ते । सृष्टिस्थितिविनाशानां कर्ता शम्भो त्वमेव हि ॥</span><span class="verse-spk">धर्मः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">2.2.3.33</span>
+  <span><span class="deva verse-first">सृष्टौ ब्रह्मा स्थितौ विष्णुः प्रलये हररूपधृक् । रजःसत्त्वतमोभिश्च त्रिगुणैरगुणः प्रभो ॥</span><span class="verse-spk">धर्मः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">2.2.3.34</span>
+  <span><span class="deva verse-first">निस्त्रैगुण्यः शिवः साक्षात्तुर्यश्च प्रकृतेः परः । निर्गुणो निर्विकारी त्वं नानालीलाविशारदः ॥</span><span class="verse-spk">धर्मः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">2.2.3.35</span>
+  <span><span class="deva verse-first">रक्ष रक्ष महादेव पापान्मां दुस्तरादितः । मत्पितायं तथा चेमे भ्रातरः पापबुद्धयः ॥</span><span class="verse-spk">धर्मः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">2.2.3.36</span>
+  <span><span class="deva verse-first">इति स्तुतो महेशानो धर्मेणैव परः प्रभुः । तत्राजगाम शीघ्रं वै रक्षितुं धर्ममात्मभूः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">2.2.3.37</span>
+  <span><span class="deva verse-first">जातो वियद्गतः शम्भुर्विधिं दृष्ट्वा तथाविधम् । मां दक्षाद्यांश्च मनसा जहासोपजहास च ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">2.2.3.38</span>
+  <span><span class="deva verse-first">स साधुवादं तान् सर्वान् विहस्य च पुनः पुनः । उवाचेदं मुनिश्रेष्ठ लज्जयन् वृषभध्वजः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">2.2.3.39</span>
+  <span><span class="deva verse-first">अहो ब्रह्मंस्तव कथं कामभावः समुद्गतः । दृष्ट्वा च तनयां नैव योग्यं वेदानुसारिणाम् ॥</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">2.2.3.40</span>
+  <span><span class="deva verse-first">यथा माता च भगिनी भ्रातृपत्नी तथा सुता । एताः कुदृष्ट्या द्रष्टव्या न कदापि विपश्चिता ॥</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">2.2.3.41</span>
+  <span><span class="deva verse-first">एष वै वेदमार्गस्य निश्चयस्त्वन्मुखे स्थितः । कथं तु काममात्रेण स ते विस्मारितो विधे ॥</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">2.2.3.42</span>
+  <span><span class="deva verse-first">धैर्यं जागरितं चित्ते न कथं चतुरानन । येन क्षुद्रेण कामेन रन्तुं विघटितं विधे ॥</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">2.2.3.43</span>
+  <span><span class="deva verse-first">एकान्तयोगिनस्तस्मात्सर्वदादित्यदर्शिनः । कथं दक्षमरीच्याद्या लोलुपाः स्त्रीषु मानसाः ॥</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">2.2.3.44</span>
+  <span><span class="deva verse-first">कथं कामोऽपि मन्दात्मा प्राबल्यात्सोऽधुनैव हि । विकृतान् कृतवान् बाणैरकालज्ञोऽल्पचेतनः ॥</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">2.2.3.45</span>
+  <span><span class="deva verse-first">धिक् तं श्रुतं सदा तस्य यस्य कान्ता मनोऽहरत् । धैर्यादाकृष्य लौल्येषु मज्जयत्यपि मानसम् ॥</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">2.2.3.46</span>
+  <span><span class="deva verse-first">इति तस्य वचः श्रुत्वा लोके सोऽहं शिवस्य च । व्रीडया द्विगुणीभूतः स्वेदार्द्रस्त्वभवं क्षणात् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">2.2.3.47</span>
+  <span><span class="deva verse-first">ततः कामविकारं हि निगृह्य चात्यजं मुने । जिघृक्षुरपि तद्भीत्या तां सन्ध्यां कामरूपिणीम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">2.2.3.48</span>
+  <span><span class="deva verse-first">मच्छरीरात्तु घर्माम्भो यत्पपात द्विजोत्तम । अग्निष्वात्ताः पितृगणा जाताः पितृगणास्ततः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">2.2.3.49</span>
+  <span><span class="deva verse-first">भिन्नाञ्जननिभाः सर्वे फुल्लराजीवलोचनाः । नितान्तयतयः पुण्याः संसारविमुखाः परे ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">2.2.3.50</span>
+  <span><span class="deva verse-first">सहस्राणां चतुःषष्टिरग्निष्वात्ताः प्रकीर्तिताः । षडशीतिसहस्राणि तथा बर्हिषदो मुने ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">2.2.3.51</span>
+  <span><span class="deva verse-first">घर्माम्भः पतितं भूमौ तदा दक्षशरीरतः । समस्तगुणसम्पन्ना तस्माज्जाता वराङ्गना ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">2.2.3.52</span>
+  <span><span class="deva verse-first">तन्वङ्गी सममध्या च तनुरोमावली श्रुता । मृद्वङ्गी चारुदशना नवकाञ्चनसुप्रभा ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">2.2.3.53</span>
+  <span><span class="deva verse-first">सर्वावयवरम्या च पूर्णचन्द्राननाम्बुजा । नाम्ना रतिरिति ख्याता मुनीनामपि मोहिनी ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">2.2.3.54</span>
+  <span><span class="deva verse-first">मरीचिप्रमुखाः षड् वै निगृहीतेन्द्रियक्रियाः । ऋते क्रतुं वसिष्ठं च पुलस्त्याङ्गिरसौ तथा ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">2.2.3.55</span>
+  <span><span class="deva verse-first">क्रत्वादीनां चतुर्णां च बीजं भूमौ पपात च । तेभ्यः पितृगणा जाता अपरे मुनिसत्तम ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">2.2.3.56</span>
+  <span><span class="deva verse-first">सोमपा आज्यपा नाम्ना तथैवान्ये सुकालिनः । हविष्मन्तः सुताः सर्वे कव्यवाहाः प्रकीर्तिताः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">2.2.3.57</span>
+  <span><span class="deva verse-first">क्रतोस्तु सोमपाः पुत्रा वसिष्ठात्कालिनस्तथा । आज्यपाख्याः पुलस्त्यस्य हविष्मन्तोऽङ्गिरः सुताः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">2.2.3.58</span>
+  <span><span class="deva verse-first">जातेषु तेषु विप्रेन्द्र अग्निष्वात्तादिकेष्वथ । लोकानां पितृवर्गेषु कव्यवाट् स समन्ततः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">2.2.3.59</span>
+  <span><span class="deva verse-first">सन्ध्या पितृप्रसूर्भूत्वा तदुद्देशयुताभवत् । निर्दोषा शम्भुसन्दृष्टा धर्मकर्मपरायणा ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num">2.2.3.60</span>
+  <span><span class="deva verse-first">एतस्मिन्नन्तरे शम्भुरनुगृह्याखिलान्द्विजान् । धर्मं संरक्ष्य विधिवदन्तर्धानं गतो द्रुतम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num">2.2.3.61</span>
+  <span><span class="deva verse-first">अथ शङ्करवाक्येन लज्जितोऽहं पितामहः । कन्दर्पायाकोपिषं हि भ्रुकुटीकुटिलाननः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num">2.2.3.62</span>
+  <span><span class="deva verse-first">दृष्ट्वा मुखमभिप्रायं विदित्वा सोऽपि मन्मथः । स्वबाणान्सञ्जहाराशु भीतः पशुपतेर्मुने ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num">2.2.3.63</span>
+  <span><span class="deva verse-first">ततः कोपसमायुक्तः पद्मयोनिरहं मुने । अज्वलं चातिबलवान् दिधक्षुरिव पावकः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-64.html">
+  <span class="verse-num">2.2.3.64</span>
+  <span><span class="deva verse-first">भवनेत्राग्निनिर्दग्धः कन्दर्पो दर्पमोहितः । भविष्यति महादेवे कृत्वा कर्म सुदुष्करम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-65.html">
+  <span class="verse-num">2.2.3.65</span>
+  <span><span class="deva verse-first">इति वेधास्त्वहं काममक्षयं द्विजसत्तम । समक्षं पितृसङ्घस्य मुनीनां च यतात्मनाम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-66.html">
+  <span class="verse-num">2.2.3.66</span>
+  <span><span class="deva verse-first">इति भीतो रतिपतिस्तत्क्षणात्त्यक्तमार्गणः । प्रादुर्बभूव प्रत्यक्षं शापं श्रुत्वातिदारुणम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-67.html">
+  <span class="verse-num">2.2.3.67</span>
+  <span><span class="deva verse-first">ब्रह्माणं मामुवाचेदं सदक्षादिसुतं मुने । शृण्वतां पितृसङ्घानां सन्ध्यायाश्च विगर्वधीः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-68.html">
+  <span class="verse-num">2.2.3.68</span>
+  <span><span class="deva verse-first">किमर्थं भवता ब्रह्मन् शप्तोऽहमिति दारुणम् । अनागास्तव लोकेश न्याय्यमार्गानुसारिणः ॥</span><span class="verse-spk">कामः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-69.html">
+  <span class="verse-num">2.2.3.69</span>
+  <span><span class="deva verse-first">त्वया चोक्तं नु मत्कर्म यत्तद् ब्रह्मन् कृतं मया । तत्र योग्यो न शापो मे यतो नान्यत्कृतं मया ॥</span><span class="verse-spk">कामः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-70.html">
+  <span class="verse-num">2.2.3.70</span>
+  <span><span class="deva verse-first">अहं विष्णुस्तथा शम्भुः सर्वे त्वच्छरगोचराः । इति यद्भवता प्रोक्तं तन्मयापि परीक्षितम् ॥</span><span class="verse-spk">कामः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-71.html">
+  <span class="verse-num">2.2.3.71</span>
+  <span><span class="deva verse-first">नापराधो ममाप्यत्र ब्रह्मन् मयि निरागसि । दारुणः समयश्चैष शापो देव जगत्पते ॥</span><span class="verse-spk">कामः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-72.html">
+  <span class="verse-num">2.2.3.72</span>
+  <span><span class="deva verse-first">इति तस्य वचः श्रुत्वा ब्रह्माहं जगतां पतिः । प्रत्यवोचं यतात्मानं मदनं दमयन्मुहुः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-73.html">
+  <span class="verse-num">2.2.3.73</span>
+  <span><span class="deva verse-first">आत्मजा मम सन्ध्येयं यस्मादेतत्सकामतः । लक्ष्यीकृतोऽहं भवता ततः शापो मया कृतः ॥</span><span class="verse-spk">ब्रह्मा &rarr; कामः</span></span>
+</a>
+<a class="verse-link" href="verse-74.html">
+  <span class="verse-num">2.2.3.74</span>
+  <span><span class="deva verse-first">अधुना शान्तरोषोऽहं त्वां वदामि मनोभव । शृणुष्व गतसन्देहः सुखी भव भयं त्यज ॥</span><span class="verse-spk">ब्रह्मा &rarr; कामः</span></span>
+</a>
+<a class="verse-link" href="verse-75.html">
+  <span class="verse-num">2.2.3.75</span>
+  <span><span class="deva verse-first">त्वं भस्म भूत्वा मदन भर्गलोचनवह्निना । तथैवाशु समं पश्चाच्छरीरं प्रापयिष्यसि ॥</span><span class="verse-spk">ब्रह्मा &rarr; कामः</span></span>
+</a>
+<a class="verse-link" href="verse-76.html">
+  <span class="verse-num">2.2.3.76</span>
+  <span><span class="deva verse-first">यदा करिष्यति हरोऽञ्जसा दारपरिग्रहम् । तदा स एव भवतः शरीरं प्रापयिष्यति ॥</span><span class="verse-spk">ब्रह्मा &rarr; कामः</span></span>
+</a>
+<a class="verse-link" href="verse-77.html">
+  <span class="verse-num">2.2.3.77</span>
+  <span><span class="deva verse-first">एवमुक्त्वाथ मदनमहं लोकपितामहः । अन्तर्गतो मुनीन्द्राणां मानसानां प्रपश्यताम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-78.html">
+  <span class="verse-num">2.2.3.78</span>
+  <span><span class="deva verse-first">इत्येवं मे वचः श्रुत्वा मदनस्तेऽपि मानसाः । सम्बभूवुः सुताः सर्वे सुखिनोऽरं गृहं गताः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-02/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 2 — Kāmaprādurbhāva</div></a><a class="next" href="../adhyaya-04/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 4 — Kāmavivāha</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
