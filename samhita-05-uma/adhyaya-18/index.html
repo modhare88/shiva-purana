@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 18 — Bhārata and the Seven Continents — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Umā Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 18 — Bhārata and the Seven Continents</a><span>&rsaquo;</span><span class="here">Adhyāya 18 — Bhārata and the Seven Continents</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 18 — Bhārata and the Seven Continents</span><span class="bl-mr lang-mr">अष्टादशोऽध्यायः — ब्रह्माण्डकथने सप्तद्वीपवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">अष्टादशोऽध्यायः — ब्रह्माण्डकथने सप्तद्वीपवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Bhārata south of Himādri as the land of action where heaven and liberation are won, its nine divisions, peoples, kula-mountains and sin-removing rivers, the gods’ song of Bhārata’s blessedness, then Plakṣa, Śālmali, Kuśa, Krauñca, Śāka and Puṣkara ringed by their oceans, tides, Lokāloka and the fifty-crore earth</span><span class="bl-mr lang-mr">हिमाद्रीच्या दक्षिणेला भारत कर्मभूमी म्हणून जेथे स्वर्ग व मुक्ती मिळतात, त्याचे नऊ विभाग, लोक, कुलपर्वत व पापहर नद्या, भारताच्या धन्यतेचे देवांचे गीत, मग प्लक्ष, शाल्मली, कुश, क्रौंच, शाक व पुष्कर त्यांच्या समुद्रांनी वेढलेले, भरती, लोकालोक व पन्नास कोटी पृथ्वी</span> &middot; <span class="bl-en lang-en">77 verses</span><span class="bl-mr lang-mr">77 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>This long chapter completes the earth-disc. It begins with Bhārata, the land of action where alone the four yugas turn and heaven and liberation are won — so prized that gods sing of it and hope for birth there — with its divisions, peoples, kula-mountains and sin-removing rivers. It then moves outward ring by ring through Plakṣa, Śālmali, Kuśa, Krauñca, Śāka and Puṣkara, each double the last, each with seven mountains, seven rivers, four varṇas and its presiding worship — Śaṅkara, Śambhu, Īśāna, Yogarudra, Sūrya, Brahmā — and each more easeful and long-lived than Bhārata, until Puṣkara beyond truth and untruth. Tides, the uninhabited golden land, Lokāloka and the fifty-crore earth enclosed by darkness and shell close the description.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा दीर्घ अध्याय भूमंडळ पूर्ण करतो. तो भारताने सुरू होतो, कर्मभूमी जेथेच चार युगे फिरतात व स्वर्ग व मुक्ती मिळतात — इतकी प्रिय की देव तिचे गान करतात व तेथे जन्म इच्छितात — त्याचे विभाग, लोक, कुलपर्वत व पापहर नद्यांसह. मग तो वलयागणिक बाहेर प्लक्ष, शाल्मली, कुश, क्रौंच, शाक व पुष्कर यांतून जातो, प्रत्येक मागील दुप्पट, प्रत्येक सात पर्वत, सात नद्या, चार वर्ण व अधिष्ठाता पूजेसह — शंकर, शंभू, ईशान, योगरुद्र, सूर्य, ब्रह्मा — आणि प्रत्येक भारतापेक्षा सुखकर व दीर्घायू, सत्य व अनृत यापलीकडच्या पुष्करापर्यंत. भरती, निर्जन सोनेरी भूमी, लोकालोक व तम व कटाह यांनी वेढलेली पन्नास कोटी पृथ्वी वर्णन बंद करतात.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident print/OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Bhārata, land of action for heaven and liberation, nine thousand yojanas</span><span class="bl-mr lang-mr">भारत, स्वर्ग व अपवर्ग यांची कर्मभूमी, नऊ हजार योजन</span></li><li><span class="bl-en lang-en">Nine divisions, peoples by direction, four varṇas in the middle</span><span class="bl-mr lang-mr">नऊ विभाग, दिशांप्रमाणे लोक, मध्यभागी चार वर्ण</span></li><li><span class="bl-en lang-en">Seven kula-mountains and sin-removing rivers from each</span><span class="bl-mr lang-mr">सात कुलपर्वत व प्रत्येकापासून पापहर नद्या</span></li><li><span class="bl-en lang-en">Four yugas in Bhārata alone; giving, sacrifice, austerity</span><span class="bl-mr lang-mr">भारतामध्येच चार युगे; दान, यज्ञ, तप</span></li><li><span class="bl-en lang-en">Gods’ song: blessed are those born in Bhārata</span><span class="bl-mr lang-mr">देवांचे गीत: भारतात जन्मलेले धन्य</span></li><li><span class="bl-en lang-en">Plakṣa: wish-tree, Śaṅkara worshipped, perpetual Tretā</span><span class="bl-mr lang-mr">प्लक्ष: कल्पवृक्ष, शंकरपूजा, कायम त्रेता</span></li><li><span class="bl-en lang-en">Śālmali, Kuśa, Krauñca: Śambhu, Īśāna, Yogarudra worshipped</span><span class="bl-mr lang-mr">शाल्मली, कुश, क्रौंच: शंभू, ईशान, योगरुद्र पूजा</span></li><li><span class="bl-en lang-en">Śāka: Sun worshipped, no decline of dharma</span><span class="bl-mr lang-mr">शाक: सूर्यपूजा, धर्महानी नाही</span></li><li><span class="bl-en lang-en">Puṣkara: beyond truth and untruth, Brahmā under the nyagrodha</span><span class="bl-mr lang-mr">पुष्कर: सत्य व अनृत यापलीकडे, न्यग्रोधाखाली ब्रह्मा</span></li><li><span class="bl-en lang-en">Seven continents, seven oceans, each double; tides by the moon</span><span class="bl-mr lang-mr">सात द्वीपे, सात समुद्र, प्रत्येक दुप्पट; चंद्राने भरती</span></li><li><span class="bl-en lang-en">Lokāloka and the fifty-crore earth, supporter of all worlds</span><span class="bl-mr lang-mr">लोकालोक व पन्नास कोटी पृथ्वी, सर्व जगतांची आधारभूत</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 74 verses</a></li><li><a href="verse-19.html"><span class="deva">त्रिष्टुभ्</span> &middot; Triṣṭubh &mdash; 11 × 4 &middot; 2 verses</a></li><li>Held &mdash; no pill yet &middot; 1 verse</li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">5.18.1</span>
+  <span><span class="deva verse-first">वक्ष्येऽहं भारतं वर्षं हिमाद्रेश्चैव दक्षिणे । उत्तरे तु समुद्रस्य भारती यत्र संसृतिः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">5.18.2</span>
+  <span><span class="deva verse-first">नवयोजनसाहस्रो विस्तारोऽस्य महामुने । स्वर्गापवर्गयोः कर्मभूमिरेषा स्मृता बुधैः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">5.18.3</span>
+  <span><span class="deva verse-first">अतः सम्प्राप्यते पुम्भिः स्वर्गो नरक एव च । भारतस्यापि वर्षस्य नव भेदान् ब्रवीमि ते</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">5.18.4</span>
+  <span><span class="deva verse-first">इन्द्रद्युम्नः कसेरुश्च ताम्रवर्णो गभस्तिमान् । नागद्वीपस्तथा सौम्यो गन्धर्वस्त्वथ वारुणः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">5.18.5</span>
+  <span><span class="deva verse-first">अयं तु नवमस्तेषां द्वीपः सागरसम्भृतः । योजनानां सहस्रं तु द्वीपोऽयं दक्षिणोत्तरः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">5.18.6</span>
+  <span><span class="deva verse-first">पूर्वे किराता यस्य स्युर्दक्षिणे यवनाः स्थिताः । पश्चिमे च तथा ज्ञेया उत्तरे हि तपस्विनः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">5.18.7</span>
+  <span><span class="deva verse-first">ब्राह्मणाः क्षत्रिया वैश्या मध्ये शूद्राश्च भूयशः । इज्यायुद्धपणासेवा वर्तयन्तो व्यवस्थिताः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">5.18.8</span>
+  <span><span class="deva verse-first">महेन्द्रो मलयः सह्यः सुदामा चर्क्षपर्वतः । विन्ध्यश्च पारियात्रश्च सप्तात्र कुलपर्वताः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">5.18.9</span>
+  <span><span class="deva verse-first">वेदस्मृतिपुराणाद्याः पारियात्रोद्भवा मुने । सर्वपापहरा ज्ञेया दर्शनात्स्पर्शनादपि</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">5.18.10</span>
+  <span><span class="deva verse-first">नर्मदा सुरसाद्याश्च सप्तान्याश्च सहस्रशः । विन्ध्योद्भवा महानद्यः सर्वपापहराः शुभाः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">5.18.11</span>
+  <span><span class="deva verse-first">गोदावरीभीमरथीतापीप्रमुखनिम्नगाः । गिरेर्विनिर्गता ऋक्षात्सद्यः पापभयापहाः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">5.18.12</span>
+  <span><span class="deva verse-first">सह्यपादोद्भवा नद्यः कृष्णावेण्यादिकास्तथा । कृतमालाताम्रपर्णीप्रमुखा मलयोद्भवाः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">5.18.13</span>
+  <span><span class="deva verse-first">त्रियामा चर्षिकुल्याद्या महेन्द्रप्रभवाः स्मृताः । ऋषिकुल्या कुमार्याद्याः शुक्तिमत्पादसम्भवाः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">5.18.14</span>
+  <span><span class="deva verse-first">नानाजनपदास्तेषु मण्डलेषु वसन्ति वै । आसां पिबन्ति पानीयं सरःसु विविधेषु च</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">5.18.15</span>
+  <span><span class="deva verse-first">चत्वारि भारते वर्षे युगान्यासन् महामुने । कृतादीनि न चान्येषु द्वीपेषु प्रभवन्ति हि</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">5.18.16</span>
+  <span><span class="deva verse-first">दानानि चात्र दीयन्ते सुकृतैश्चात्र याज्ञिकैः । तपस्तपन्ति यतयः परलोकार्थमादरात्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">5.18.17</span>
+  <span><span class="deva verse-first">यतो हि कर्मभूरेषा जम्बूद्वीपे महामुने । अत्रापि भारतं श्रेष्ठमतोऽन्या भोगभूमयः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">5.18.18</span>
+  <span><span class="deva verse-first">कदाचिल्लभते मर्त्यः सहस्रैर्मुनिसत्तम । अत्र जन्मसहस्राणां मानुष्यं पुण्यसञ्चयैः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">5.18.19</span>
+  <span><span class="deva verse-first">स्वर्गापवर्गास्पदमार्गभूते धन्यास्तु ते भारतभूमिभागे । गायन्ति देवाः किल गीतकानि भवन्ति भूयः पुरुषाः सुरास्ते</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">5.18.20</span>
+  <span><span class="deva verse-first">विहृत्य शम्भोः परमात्मरूपे । फलानि सर्वाणि तु कर्मजानि यास्याम्यहं तत्तनुतां हि तस्य</span><span class="verse-spk">देवाः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">5.18.21</span>
+  <span><span class="deva verse-first">आप्स्यन्ति धन्याः खलु ते मनुष्याः सुखैर्युताः कर्मणि सन्निविष्टाः । जनुर्हि येषां खलु भारतेऽस्ति ते स्वर्गमोक्षोभयलाभवन्तः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">5.18.22</span>
+  <span><span class="deva verse-first">लक्षयोजनविस्तारः समस्तपरिमण्डलः । जम्बूद्वीपो मया ख्यातः क्षारोदधिसुसंवृतः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">5.18.23</span>
+  <span><span class="deva verse-first">संवेष्ट्य क्षारमुदधिं शतसाहस्रसम्मितम् । ततो हि द्विगुणो ब्रह्मन् प्लक्षद्वीपः प्रकीर्तितः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">5.18.24</span>
+  <span><span class="deva verse-first">गोमन्तश्चैव चन्द्रश्च नारदो दर्दुरस्तथा । सोमकः सुमनाः शैलो वैभ्राजश्चैव सत्तमः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">5.18.25</span>
+  <span><span class="deva verse-first">वर्षाचलेषु रम्येषु सहिताः सततं प्रजाः । वसन्ति देवगन्धर्वा वर्षेष्वेतेषु नित्यशः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">5.18.26</span>
+  <span><span class="deva verse-first">नाधयो व्याधयो वापि जनानां तत्र कुत्रचित् । दश वर्षसहस्राणि तत्र जीवन्ति मानवाः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">5.18.27</span>
+  <span><span class="deva verse-first">अनुतप्ता शिखी चैव पापघ्नी त्रिदिवा कृपा । अमृता सुकृता चैव सप्तैवात्र च निम्नगाः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">5.18.28</span>
+  <span><span class="deva verse-first">क्षुद्रनद्यस्तथा शैलास्तत्र सन्ति सहस्रशः । ताः पिबन्ति सुसंहृष्टा नदीर्जनपदास्तु ते</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">5.18.29</span>
+  <span><span class="deva verse-first">न तत्रापि युगावस्था यथा स्थानेषु सप्तसु । त्रेतायुगसमः कालः सर्वदैव महामुने</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">5.18.30</span>
+  <span><span class="deva verse-first">विप्रक्षत्रियवैश्यास्ते शूद्राश्च मुनिसत्तम । कल्पवृक्षसमानस्तु तन्मध्ये सुमहातरुः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">5.18.31</span>
+  <span><span class="deva verse-first">प्लक्षस्तन्नामसञ्ज्ञो वै प्लक्षद्वीपो द्विजोत्तम । इज्यते तत्र भगवान् शङ्करो लोकशङ्करः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">5.18.32</span>
+  <span><span class="deva verse-first">हरिश्च भगवान् ब्रह्मा यन्त्रैर्मन्त्रैश्च वैदिकैः । सङ्क्षेपेण तथा भूयः शाल्मलिं त्वं निशामय</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">5.18.33</span>
+  <span><span class="deva verse-first">सप्तवर्षाणि तत्रैव तेषां नामानि मे शृणु । श्वेतोऽथ हरितश्चैव जीमूतो रोहितस्तथा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">5.18.34</span>
+  <span><span class="deva verse-first">वैकलो मानसश्चैव सुप्रभः सप्तमो मुने । शाल्मलेन तु वृक्षेण द्वीपः शाल्मलिसञ्ज्ञकः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">5.18.35</span>
+  <span><span class="deva verse-first">द्विगुणेन समुद्रेण सततं संवृतः स्थितः । वर्षाभिव्यञ्जका नद्यस्तासां नामानि मे शृणु</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">5.18.36</span>
+  <span><span class="deva verse-first">शुक्ला रक्ता हिरण्या च चन्द्रा शुभ्रा विमोचना । निवृत्तिः सप्तमी तासां पुण्यतोयाः सुशीतलाः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">5.18.37</span>
+  <span><span class="deva verse-first">सप्तैव तानि वर्षाणि चतुर्वर्णैर्युतानि च । भगवन्तं सदा शम्भुं यजन्ते विविधैर्मखैः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">5.18.38</span>
+  <span><span class="deva verse-first">देवानां तत्र सान्निध्यमतीव सुमनोरमे । एष द्वीपः समुद्रेण सुरोदेन समावृतः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">5.18.39</span>
+  <span><span class="deva verse-first">द्विगुणेन कुशद्वीपः समन्ताद् बाह्यतः स्थितः । वसन्ति तत्र दैतेया मनुजैः सह दानवाः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">5.18.40</span>
+  <span><span class="deva verse-first">तथैव देवगन्धर्वा यक्षाः किम्पुरुषादयः । वर्णास्तत्रैव चत्वारो निजानुष्ठानतत्पराः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">5.18.41</span>
+  <span><span class="deva verse-first">तत्रैव च कुशद्वीपे ब्रह्माणं च जनार्दनम् । यजन्ति च तथेशानं सर्वकामफलप्रदम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">5.18.42</span>
+  <span><span class="deva verse-first">कुशेशयो हरिश्चैव द्युतिमान् पुष्पवांस्तथा । मणिद्रुमो हेमशैलः सप्तमो मन्दराचलः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">5.18.43</span>
+  <span><span class="deva verse-first">नद्यश्च सप्त तासां तु नामानि शृणु तत्त्वतः । धूतपापा शिवा चैव पवित्रा सम्मितिस्तथा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">5.18.44</span>
+  <span><span class="deva verse-first">विद्या दम्भा मही चान्या सर्वपापहरास्त्विमाः । अन्याः सहस्रशः सन्ति शुभापो हेमवालुकाः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">5.18.45</span>
+  <span><span class="deva verse-first">कुशद्वीपे कुशस्तम्बो घृतोदेन समावृतः । क्रौञ्चद्वीपो महाभाग श्रूयतां चापरो महान्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">5.18.46</span>
+  <span><span class="deva verse-first">द्विगुणेन समुद्रेण दधिमण्डेन चावृतः । वर्षाचला महाबुद्धे तेषां नामानि मे शृणु</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">5.18.47</span>
+  <span><span class="deva verse-first">क्रौञ्चश्च वामनश्चैव तृतीयश्चान्धकारकः । दिवावृतिर्मनश्चैव पुण्डरीकश्च दुन्दुभिः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">5.18.48</span>
+  <span><span class="deva verse-first">निवसन्ति निरातङ्का वर्षशैलेषु तेषु वै । सर्वसौवर्णरम्येषु सुहृद्देवगणैः प्रजाः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">5.18.49</span>
+  <span><span class="deva verse-first">ब्राह्मणाः क्षत्रिया वैश्याः शूद्राश्चानुक्रमोदिताः । सन्ति तत्र महानद्यः सप्तान्यास्तु सहस्रशः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">5.18.50</span>
+  <span><span class="deva verse-first">गौरी कुमुद्वती चैव सन्ध्या रात्रिर्मनोजवा । शान्तिश्च पुण्डरीका च याः पिबन्ति पयः शुभम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">5.18.51</span>
+  <span><span class="deva verse-first">भगवान् पूज्यते तत्र योगरुद्रस्वरूपवान् । दधिमण्डोदकश्चापि शाकद्वीपेन संवृतः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">5.18.52</span>
+  <span><span class="deva verse-first">द्विगुणेनाद्रयः सप्त तेषां नामानि मे शृणु । पूर्वे तत्रोदयगिरिर्जलधारः परे यतः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">5.18.53</span>
+  <span><span class="deva verse-first">पृष्ठतोऽस्तगिरिश्चैव ह्यविकेशश्च केसरी । शाकस्तत्र महावृक्षः सिद्धगन्धर्वसेवितः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">5.18.54</span>
+  <span><span class="deva verse-first">तत्र पुण्या जनपदाश्चातुर्वर्ण्यसमन्विताः । नद्यश्चात्र महापुण्याः सर्वपापभयापहाः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">5.18.55</span>
+  <span><span class="deva verse-first">सुकुमारी कुमारी च नलिनी वेणुका तथा । इक्षुश्च रेणुका चैव गभस्तिः सप्तमी तथा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">5.18.56</span>
+  <span><span class="deva verse-first">अन्याः सहस्रशस्तत्र क्षुद्रनद्यो महामुने । महीधरास्तथा सन्ति शतशोऽथ सहस्रशः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">5.18.57</span>
+  <span><span class="deva verse-first">धर्महानिर्न तेष्वस्ति स्वर्गादागत्य मानवाः । वर्षेषु तेषु पृथिवीं विहरन्ति परस्परम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">5.18.58</span>
+  <span><span class="deva verse-first">शाकद्वीपे तु वै सूर्यः प्रीत्या जनपदैः सदा । यथोक्तैरिज्यते सम्यक्कर्मभिर्नियतात्मभिः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">5.18.59</span>
+  <span><span class="deva verse-first">क्षीरोदेनावृतः सोऽपि द्विगुणेन समन्ततः । क्षीराब्धिः सर्वतो व्यास पुष्कराख्येन संवृतः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num">5.18.60</span>
+  <span><span class="deva verse-first">द्विगुणेन महावर्षस्तत्र ख्यातोऽत्र मानसः । योजनानां सहस्राणि ऊर्ध्वं पञ्चाशदुच्छ्रितः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num">5.18.61</span>
+  <span><span class="deva verse-first">तानि चैव तु लक्षाणि सर्वतो वलयाकृतिः । पुष्करद्वीपवलयं मध्येन विभजन्निव</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num">5.18.62</span>
+  <span><span class="deva verse-first">तेनैव वलयाकारा द्वीपवर्षसमाकृतिः । दशवर्षसहस्राणि तत्र जीवन्ति मानवाः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num">5.18.63</span>
+  <span><span class="deva verse-first">निरामया वीतशोका रागद्वेषविवर्जिताः । अधर्मो न मतस्तेषां न बन्धवधकौ मुने</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-64.html">
+  <span class="verse-num">5.18.64</span>
+  <span><span class="deva verse-first">सत्यानृते न तस्यास्तां सदैव वसतिः सदा । तुल्यवेषास्तु मनुजा हेमवर्णैकरूपिणः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-65.html">
+  <span class="verse-num">5.18.65</span>
+  <span><span class="deva verse-first">वर्षश्चायं तु कालेय भौमः स्वर्गोपमोपमः । सर्वस्य सुखदः कालो जरारोगविवर्जितः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-66.html">
+  <span class="verse-num">5.18.66</span>
+  <span><span class="deva verse-first">पुष्करे धातकीखण्डे महावीते महामुने । न्यग्रोधं पुष्करद्वीपे ब्रह्मणः स्थानमुत्तमम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-67.html">
+  <span class="verse-num">5.18.67</span>
+  <span><span class="deva verse-first">तस्मिन्निवसते ब्रह्मा पूज्यमानः सुरासुरैः । स्वादूदकेनाम्बुधिना पुष्करः परिवेष्टितः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-68.html">
+  <span class="verse-num">5.18.68</span>
+  <span><span class="deva verse-first">एवं द्वीपाः समुद्रैस्तु सप्त सप्तभिरावृताः । द्वीपाश्चैव समुद्राश्च समाना द्विगुणैः परैः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-69.html">
+  <span class="verse-num">5.18.69</span>
+  <span><span class="deva verse-first">उक्तातिरिक्तता तेषां समुद्रेषु समानि वै । पयांसि सर्वदाल्पत्वं जायन्ते न कदाचन</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-70.html">
+  <span class="verse-num">5.18.70</span>
+  <span><span class="deva verse-first">स्थालीस्थमग्निसंयोगादधःस्थं मुनिसत्तम । तथेन्दुवृद्धौ सलिलमूर्ध्वगं भवति ध्रुवम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-71.html">
+  <span class="verse-num">5.18.71</span>
+  <span><span class="deva verse-first">उदयास्तमने त्विन्दोर्वर्धन्त्यापो ह्रसन्ति च । अतो न्यूनातिरिक्ताश्च पक्षयोः शुक्लकृष्णयोः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-72.html">
+  <span class="verse-num">5.18.72</span>
+  <span><span class="deva verse-first">अपां वृद्धिक्षयौ दृष्टौ शतशस्तु दशोत्तरम् । समुद्राणां मुनिश्रेष्ठ सर्वेषां कथितं तव</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-73.html">
+  <span class="verse-num">5.18.73</span>
+  <span><span class="deva verse-first">भोजनं पुष्करद्वीपे प्रजाः सर्वाः सदैव हि । खण्डस्य कुर्वते विप्र तत्र स्वयमुपस्थितम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-74.html">
+  <span class="verse-num">5.18.74</span>
+  <span><span class="deva verse-first">स्वादूदकस्य पुरतो नास्ति लोकस्य संस्थितिः । सौवर्णी द्विगुणा भूमिः सर्वजन्तुविवर्जिता</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-75.html">
+  <span class="verse-num">5.18.75</span>
+  <span><span class="deva verse-first">लोकालोकस्ततः शैलः सहस्राण्यचलो हि सः । उच्छ्रयेण हि तावन्ति योजनायुतविस्तृतः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-76.html">
+  <span class="verse-num">5.18.76</span>
+  <span><span class="deva verse-first">तमश्चाण्डकटाहेन सेयमुर्वी महामुने । पञ्चाशत्कोटिविस्तारा सद्वीपा समहीधरा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-77.html">
+  <span class="verse-num">5.18.77</span>
+  <span><span class="deva verse-first">आधारभूता सर्वेषां सर्वभूतगुणाधिका । सेयं धात्री च कालेय सर्वेषां जगतामिला</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-17/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 17 — Jambūdvīpa and Its Varṣas</div></a><a class="next" href="../adhyaya-19/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 19 — The Worlds (Loka-varṇana)</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
