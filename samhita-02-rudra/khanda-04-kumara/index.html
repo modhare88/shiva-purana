@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kumāra Khaṇḍa — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span>
+  <a class="crumb" href="../index.html">Rudra Saṁhitā</a><span>&rsaquo;</span>
+  <span class="here">Kumāra Khaṇḍa</span>
+</div>
+<h1><span class="bl-en lang-en">Kumāra Khaṇḍa</span><span class="bl-mr lang-mr">कुमारखण्ड</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">कुमारखण्ड</div>
+<p class="meta"><span class="bl-en lang-en">Khaṇḍa 4 of Rudra Saṁhitā</span><span class="bl-mr lang-mr">रुद्रसंहितेचा खण्ड ४</span> &middot; <span class="bl-en lang-en">20 adhyāyas</span><span class="bl-mr lang-mr">20 अध्याय</span> &middot; <span class="bl-en lang-en">1080 verses</span><span class="bl-mr lang-mr">1080 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The fourth khaṇḍa of Rudra Saṁhitā, 20 adhyāyas.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रुद्रसंहितेचा चौथा खण्ड, २० अध्याय.</p></div>
+<h2><span class="bl-en lang-en">Adhyāyas</span><span class="bl-mr lang-mr">अध्याय</span></h2>
+<a class="ch-card" href="adhyaya-01/index.html">
+  <h3>Adhyāya 1 — Śivavihāravarṇana</h3>
+  <div class="deva">प्रथमोऽध्यायः — शिवविहारवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The gods, afflicted by Tāraka, lay their grief before Śaṅkara</span><span class="bl-mr lang-mr">तारकाने पीडलेले देव शंकरांजवळ आपले दुःख मांडतात</span> &middot; <span class="bl-en lang-en">63 verses</span><span class="bl-mr lang-mr">63 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Nārada asks Brahmā what Śiva did after wedding Girijā and returning to his mountain, and how his son was born and Tāraka slain. Brahmā promises the divine tale of Guha&#x27;s birth and Tāraka&#x27;s death, then tells how Śiva sported with Pārvatī for a thousand divine years, how the gods grew anxious at the delay, how Viṣṇu counselled patience and warned against breaking the lovers&#x27; union, and how the trembling of the earth drove the gods to Viṣṇu and then to Śiva&#x27;s door, where they praised him and wept for deliverance from Tāraka.</span><span class="bl-mr lang-mr">शिवाने गिरिजेशी विवाह करून स्वपर्वतावर परतल्यावर काय केले, त्यांचा पुत्र कसा जन्मला आणि तारकाचा वध कसा झाला, हे नारद ब्रह्माला विचारतात. ब्रह्मा गुहाच्या जन्माची आणि तारकाच्या वधाची दिव्य कथा सांगण्याचे वचन देतात; मग ते सांगतात की शिव पार्वतीबरोबर हजार दिव्य वर्षे कसे रमले, विलंबामुळे देव कसे चिंतित झाले, विष्णूने धीर धरण्याचा सल्ला देऊन प्रेमींचा संयोग तोडण्याबद्दल कसे सावध केले, आणि पृथ्वीच्या कंपाने देव विष्णूकडे आणि मग शिवाच्या द्वारापाशी कसे गेले, जेथे त्यांनी त्यांची स्तुती केली आणि तारकापासून मुक्तीसाठी रडले.</span></p></a><a class="ch-card" href="adhyaya-02/index.html">
+  <h3>Adhyāya 2 — Śivaputrajananavarṇana</h3>
+  <div class="deva">द्वितीयोऽध्यायः — शिवपुत्रजननवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The birth of Śiva&#x27;s son in the reed-bed</span><span class="bl-mr lang-mr">शरवनात शिवपुत्राचा जन्म</span> &middot; <span class="bl-en lang-en">73 verses</span><span class="bl-mr lang-mr">73 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Śiva comes out to the gods, lets his seed fall, and Agni, in the form of a dove, swallows it; Pārvatī, learning of it, curses the gods with childless wives and curses Agni to devour everything. The gods, made pregnant by the seed, beg Śiva&#x27;s help; at his word they vomit it out, and the golden seed falls to earth. Agni, still burning, is told to place it in a woman&#x27;s womb; at Nārada&#x27;s counsel he gives it to the six wives of the sages who had come to bathe. They cast it out on the Himālaya, the mountain casts it into the Gaṅgā, the Gaṅgā casts it into the reed-bed, and there a beautiful boy is born on the sixth day of the bright fortnight of Mārgaśīrṣa.</span><span class="bl-mr lang-mr">शिव देवांसमोर येतात, आपले वीर्य पाडतात, आणि कपोताच्या रूपातील अग्नी ते गिळतो; पार्वतीला हे कळल्यावर ती देवांना वंध्य भार्यांचा शाप देते आणि अग्नीला सर्व भक्षण करण्याचा शाप देते. वीर्याने गर्भवती झालेले देव शिवाची मदत मागतात; त्यांच्या आज्ञेने ते ते वमन करतात, आणि सुवर्ण वीर्य पृथ्वीवर पडते. अजूनही जळणाऱ्या अग्नीला ते स्त्रीच्या गर्भात ठेवण्यास सांगितले जाते; नारदाच्या सल्ल्याने तो ते स्नानासाठी आलेल्या सहा ऋषिपत्न्यांना देतो. त्या ते हिमालयावर टाकतात, पर्वत ते गंगेत टाकतो, गंगा ते शरवनात टाकते, आणि तेथे मार्गशीर्ष शुक्ल षष्ठीला एक सुंदर बालक जन्माला येतो.</span></p></a><a class="ch-card" href="adhyaya-03/index.html">
+  <h3>Adhyāya 3 — Kārtikeyalīlāvarṇana</h3>
+  <div class="deva">तृतीयोऽध्यायः — कार्त्तिकेयलीलावर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The sports of Kārttikeya</span><span class="bl-mr lang-mr">कार्त्तिकेयाच्या लीला</span> &middot; <span class="bl-en lang-en">40 verses</span><span class="bl-mr lang-mr">40 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Nārada asks what happened next. Viśvāmitra, sent by destiny, comes to the child, praises him, and is made his purohita; the boy grants him divine knowledge and the rank of brahmarṣi. Agni comes, embraces the boy as his son, and gives him the śakti; with it the boy strikes down a mountain peak and the demons who come to kill him. Indra strikes the boy&#x27;s right side, left side and heart with his bolt, and from the blows are born Śākha, Viśākha and Naigama. The six Kṛttikās find the boy, quarrel over him, and take him home when he grows six faces and drinks the milk of them all. Grown, the boy visits the divine assembly, shows his wonder to the gods, and, asked who he is, says nothing and goes home to hide as before.</span><span class="bl-mr lang-mr">पुढे काय झाले, हे नारद विचारतात. दैवाने पाठवलेले विश्वामित्र बालकाकडे येतात, त्याची स्तुती करतात, आणि त्यांचे पुरोहित बनतात; बालक त्यांना दिव्य ज्ञान आणि ब्रह्मर्षिपद देतो. अग्नी येतो, बालकाला पुत्र म्हणून आलिंगन देतो, आणि त्याला शक्ती देतो; तिच्याने बालक पर्वतशिखर पाडतो आणि त्याला मारायला आलेल्या राक्षसांना मारतो. इंद्र बालकाच्या उजव्या बाजूला, डाव्या बाजूला आणि हृदयाला वज्राने मारतो, आणि त्या आघातांतून शाख, विशाख आणि नैगम जन्माला येतात. सहा कृत्तिका बालकाला शोधतात, त्याच्यावरून भांडतात, आणि तो सहा मुखे धारण करून सर्वांचे दूध पितो तेव्हा त्याला घरी घेऊन जातात.</span></p></a><a class="ch-card" href="adhyaya-04/index.html">
+  <h3>Adhyāya 4 — Kārttikeyānveṣaṇanandisaṁvādavarṇana</h3>
+  <div class="deva">चतुर्थोऽध्यायः — कार्त्तिकेयान्वेषणनन्दिसंवादवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The search for Kārttikeya and the dialogue with Nandī</span><span class="bl-mr lang-mr">कार्त्तिकेयाचा शोध आणि नन्दीशी संवाद</span> &middot; <span class="bl-en lang-en">67 verses</span><span class="bl-mr lang-mr">67 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Pārvatī, not knowing where Śiva&#x27;s seed went, asks him; Śiva summons the gods and the witnesses of deeds, and each in turn confesses the path of the seed — Earth to Fire, Fire to the mountain, the mountain to the Gaṅgā, the Gaṅgā to the reeds — and the witnesses, Earth, Fire, the mountain, Gaṅgā, the Sun and the Kṛttikās themselves, tell how the boy was born in the reeds and how the Kṛttikās found and reared him and named him Kārttika. Śiva sends Nandī with a great host to fetch him; Nandī tells the boy of his true birth and begs him to come to Kailāsa for his consecration. The boy, who calls the Kṛttikās his mothers by dharma and Pārvatī his mother by dharma, agrees and sets out with the gaṇas.</span><span class="bl-mr lang-mr">शिवाचे वीर्य कोठे गेले हे न जाणणारी पार्वती त्याला विचारते; शिव देवांना आणि कर्मसाक्षींना बोलावतो, आणि प्रत्येकजण वीर्याचा मार्ग कबूल करतो — पृथ्वीकडून अग्नीकडे, अग्नीकडून पर्वताकडे, पर्वताकडून गंगेकडे, गंगेकडून शरवनाकडे — आणि सूर्य, चंद्र, जल, संध्या, रात्रि आणि दिन हे साक्षी सांगतात की कृत्तिकांनी बालकाला कसे शोधले, वाढवले आणि त्याचे कार्त्तिक असे नाव ठेवले. शिव मोठ्या सैन्यासह नन्दीला त्याला आणायला पाठवतो; नन्दी बालकाला त्याच्या खऱ्या जन्माबद्दल सांगतो आणि अभिषेकासाठी कैलासाला येण्याची विनंती करतो. कृत्तिकांना धर्माने माता आणि पार्वतीला धर्माने माता म्हणणारा बालक संमती देतो आणि गणांसह निघतो.</span></p></a><a class="ch-card" href="adhyaya-05/index.html">
+  <h3>Adhyāya 5 — Kumārabhiṣekavarṇana</h3>
+  <div class="deva">पञ्चमोऽध्यायः — कुमाराभिषेकवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The consecration of Kumāra by the gods</span><span class="bl-mr lang-mr">देवांनी केलेला कुमाराचा अभिषेक</span> &middot; <span class="bl-en lang-en">67 verses</span><span class="bl-mr lang-mr">67 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Kārttika mounts the chariot sent by Pārvatī, consoles the grieving Kṛttikās with words of the Self, and comes to Kailāsa, where the gods, sages and Śiva himself come out to meet him. Pārvatī adorns the royal road, the goddesses and nymphs attend, and Śiva and Pārvatī embrace their son, who plays in his father&#x27;s lap and squeezes the serpent Vāsuki round Śiva&#x27;s neck. Seated on a jewel throne, the boy is bathed with the waters of all the holy places and given every weapon and gift — the crown and discus from Viṣṇu, the trident and Pāśupata from Śiva, the sacred thread and the Vedas from Brahmā, and gifts from every god and goddess. Then Śiva offers the gods a boon, they ask that Kumāra be sent to kill Tāraka, and the boy is consecrated lord of the universe in a city built by Tvaṣṭā near Kailāsa.</span><span class="bl-mr lang-mr">कार्त्तिक पार्वतीने पाठवलेल्या रथावर चढतो, आत्म्याच्या वचनांनी शोक करणाऱ्या कृत्तिकांचे सांत्वन करतो, आणि कैलासाला येतो, जेथे देव, ऋषी आणि स्वतः शिव त्याला भेटायला येतात. पार्वती राजमार्ग सजवते, देव्या आणि अप्सरा उपस्थित राहतात, आणि शिव व पार्वती आपल्या पुत्राला आलिंगन देतात, जो पित्याच्या मांडीवर खेळतो आणि शिवाच्या गळ्यातील वासुकी सर्पाला दाबतो. रत्नसिंहासनावर बसलेल्या बालकाला सर्व तीर्थांच्या जलाने स्नान घातले जाते आणि प्रत्येक शस्त्र व देणगी दिली जाते — विष्णूकडून मुकुट आणि चक्र, शिवाकडून त्रिशूल आणि पाशुपत, ब्रह्माकडून यज्ञोपवीत आणि वेद, आणि प्रत्येक देव व देवीकडून देणग्या. मग शिव देवांना वर देतात, ते कुमाराला तारकाला मारायला पाठवण्यास सांगतात, आणि कैलासाजवळ त्वष्ट्याने बांधलेल्या नगरीत बालकाचा विश्वाधिपती म्हणून अभिषेक होतो.</span></p></a><a class="ch-card" href="adhyaya-06/index.html">
+  <h3>Adhyāya 6 — Kumāradbhutacaritavarṇanam</h3>
+  <div class="deva">षष्ठोऽध्यायः — कुमाराद्भुतचरितवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The wonderful deeds of Kumāra</span><span class="bl-mr lang-mr">कुमाराची अद्भुत चरित्रे</span> &middot; <span class="bl-en lang-en">33 verses</span><span class="bl-mr lang-mr">33 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Brahmā tells Nārada of Kumāra’s wonderful deeds. A brāhmaṇa — Nārada himself in the tale — comes to Kārttika because the goat for his sacrifice has escaped, and praises him at length. Kārttika sends Vīrabāhu to find the goat; it is found causing trouble in Vaikuṇṭha, brought back, and ridden by the Lord around the whole universe in a moment. The goat is returned unharmed, the sacrifice is declared complete by grace, and the brāhmaṇa departs blessing Kārttika.</span><span class="bl-mr lang-mr">ब्रह्मा नारदाला कुमाराची अद्भुत चरित्रे सांगतात. एक ब्राह्मण — कथेतील नारद स्वतः — यज्ञाचा बकरा पळून गेल्यामुळे कार्त्तिकाकडे येतो आणि त्याची दीर्घ स्तुती करतो. कार्त्तिक वीरबाहूला बकरा शोधायला पाठवतो; तो वैकुंठात उपद्रव करताना सापडतो, परत आणला जातो, आणि प्रभू त्यावर बसून क्षणात संपूर्ण ब्रह्मांड फिरतात. बकरा सुखरूप परत मिळतो, यज्ञ कृपेने पूर्ण झाल्याचे घोषित केले जाते, आणि ब्राह्मण कार्त्तिकाला आशीर्वाद देऊन निघून जातो.</span></p></a><a class="ch-card" href="adhyaya-07/index.html">
+  <h3>Adhyāya 7 — Yuddhaprārambhavarṇanam</h3>
+  <div class="deva">सप्तमोऽध्यायः — युद्धप्रारम्भवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The beginning of the war</span><span class="bl-mr lang-mr">युद्धाची सुरुवात</span> &middot; <span class="bl-en lang-en">41 verses</span><span class="bl-mr lang-mr">41 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The gods, heartened by Kumāra’s marvel, set out with him at their head to kill Tāraka, and a voice from the sky promises them victory. The two armies array on the shore where earth meets ocean, and the battle opens in slaughter: limbs severed, headless trunks dancing, rivers of blood, and the carrion birds feasting. The chapter closes with single combats — Tāraka against Indra, and god matched against demon — while the earth itself shakes under the fallen.</span><span class="bl-mr lang-mr">कुमाराच्या चमत्काराने धीर आलेले देव त्याला अग्रभागी ठेवून तारकाला मारायला निघतात, आणि आकाशवाणी त्यांना विजयाचे वचन देते. पृथ्वी आणि समुद्र यांच्या संगमावर दोन्ही सैन्ये रचली जातात, आणि युद्ध कत्तलीने सुरू होते: तुटलेली अंगे, नाचणारी कबंधे, रक्ताच्या नद्या, आणि मांस खाणारे पक्षी. अध्याय एकेरी लढतींनी संपतो — तारकाविरुद्ध इंद्र, आणि देव विरुद्ध दैत्य — आणि पृथ्वी पडलेल्यांच्या भाराने हादरते.</span></p></a><a class="ch-card" href="adhyaya-08/index.html">
+  <h3>Adhyāya 8 — Devadaityayuddhavarṇanam</h3>
+  <div class="deva">अष्टमोऽध्यायः — देवदैत्ययुद्धवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The battle of gods and demons</span><span class="bl-mr lang-mr">देवदैत्य युद्ध</span> &middot; <span class="bl-en lang-en">52 verses</span><span class="bl-mr lang-mr">52 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Indra is struck down by Tāraka’s śakti, and the Lokapālas and gods are routed. Vīrabhadra enters, duels Tāraka, and is advised by Nārada to withdraw — but refuses, declaring the warrior’s dharma. Kumāra holds him back, and Tāraka routs the gods. Then Viṣṇu takes up the fight: discus, bow, mace and sword against Tāraka’s śakti and trident, in a long duel in which neither is wounded.</span><span class="bl-mr lang-mr">इंद्र तारकाच्या शक्तीने पाडला जातो, आणि लोकपाल व देव पळून जातात. वीरभद्र येतो, तारकाशी द्वंद्व करतो, आणि नारदाने माघार घेण्याचा सल्ला दिल्यावर नकार देतो, योद्ध्याचा धर्म सांगतो. कुमार त्याला थांबवतो, आणि तारक देवांना पळवून लावतो. मग विष्णू लढाई हाती घेतात: तारकाच्या शक्ती आणि त्रिशूलाविरुद्ध चक्र, धनुष्य, गदा आणि तलवार, दीर्घ द्वंद्वात ज्यात कोणीही जखमी होत नाही.</span></p></a><a class="ch-card" href="adhyaya-09/index.html">
+  <h3>Adhyāya 9 — Tārakavākyaśakraviṣṇuvīrabhadrayuddhavarṇanam</h3>
+  <div class="deva">नवमोऽध्यायः — तारकवाक्यशक्रविष्णुवीरभद्रयुद्धवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Tāraka’s speech, and the battles of Indra, Viṣṇu and Vīrabhadra</span><span class="bl-mr lang-mr">तारकाचे भाषण, आणि इंद्र, विष्णू व वीरभद्र यांची युद्धे</span> &middot; <span class="bl-en lang-en">54 verses</span><span class="bl-mr lang-mr">54 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Brahmā urges Kumāra to fight, for only Śiva’s son can kill Tāraka, bound by Brahmā’s boon. Kumāra laughs, agrees, and descends on foot with his śakti. Tāraka answers with a long indictment of Viṣṇu and Indra, recounting their past sins against the Vedic path — Bali, Madhu and Kaiṭabha, Mohinī, Rāma and Vālin, Paraśurāma, Kṛṣṇa, the Buddha — and of Indra’s sins against Diti, Gautama’s wife, Vṛtra and Viśvarūpa. The fighting resumes: Indra is struck down, Viṣṇu is struck down, Vīrabhadra is struck down, yet Vīrabhadra rises again blazing with his trident — until Kumāra restrains him.</span><span class="bl-mr lang-mr">ब्रह्मा कुमाराला लढण्यास प्रवृत्त करतात, कारण केवळ शिवपुत्रच तारकाला मारू शकतो, ब्रह्मांच्या वराने बांधलेला. कुमार हसतो, मान्य करतो, आणि शक्ती घेऊन पायी उतरतो. तारक विष्णू आणि इंद्र यांच्याविरुद्ध दीर्घ आरोपपत्र सादर करतो, वेदमार्गाविरुद्ध त्यांची भूतकाळातील पापे सांगतो — बली, मधु आणि कैटभ, मोहिनी, राम आणि वाली, परशुराम, कृष्ण, बुद्ध — आणि दिती, गौतमपत्नी, वृत्र आणि विश्वरूप यांच्याविरुद्ध इंद्राची पापे. लढाई पुन्हा सुरू होते: इंद्र पाडला जातो, विष्णू पाडला जातो, वीरभद्र पाडला जातो, तरी वीरभद्र त्रिशूल घेऊन ज्वलित होऊन पुन्हा उठतो — जोपर्यंत कुमार त्याला थांबवत नाही.</span></p></a><a class="ch-card" href="adhyaya-10/index.html">
+  <h3>Adhyāya 10 — Tārakāsuravadhadevotsavavarṇanam</h3>
+  <div class="deva">दशमोऽध्यायः — तारकासुरवधदेवोत्सववर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The slaying of the Tāraka asura and the festival of the gods</span><span class="bl-mr lang-mr">तारकासुरवध आणि देवोत्सव</span> &middot; <span class="bl-en lang-en">52 verses</span><span class="bl-mr lang-mr">52 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Kumāra fights Tāraka in a duel of śaktis and mantras that shakes the cosmos — wind still, sun dimmed, earth trembling. The frightened mountains come to him; he reassures them and kills Tāraka with the śakti. The demon army routs — slain, fled, or surrendered — and the three worlds rejoice. Śiva and Pārvatī come, embrace their son, and the gods celebrate with flowers, song, dance and the waving of lights before Śiva returns to his mountain.</span><span class="bl-mr lang-mr">कुमार तारकाशी शक्ती आणि मंत्रांच्या द्वंद्वात लढतो जे ब्रह्मांड हलवते — वारा थांबतो, सूर्य निस्तेज होतो, पृथ्वी थरथरते. घाबरलेले पर्वत त्याच्याकडे येतात; तो त्यांना धीर देतो आणि शक्तीने तारकाला मारतो. दैत्यसैन्य पळून जाते — मारलेले, पळालेले, किंवा शरण आलेले — आणि त्रैलोक्य आनंदित होते. शिव आणि पार्वती येतात, आपल्या पुत्राला आलिंगन देतात, आणि देव फुले, गीत, नृत्य आणि नीराजनाने उत्सव साजरा करतात, शिव आपल्या पर्वतावर परत जाण्यापूर्वी.</span></p></a><a class="ch-card" href="adhyaya-11/index.html">
+  <h3>Adhyāya 11 — Bāṇapralambavadhapūrvaka Kumāravijayavarṇanaṁ Liṅgasthāpanañca</h3>
+  <div class="deva">एकादशोऽध्यायः — बाणप्रलम्बवधपूर्वक कुमारविजयवर्णनं लिङ्गस्थापनञ्च</div>
+  <p class="meta"><span class="bl-en lang-en">The slaying of Bāṇa and Pralamba, Kumāra’s victory, and the founding of the liṅgas</span><span class="bl-mr lang-mr">बाण आणि प्रलम्ब यांचा वध, कुमाराचा विजय आणि लिंगांची स्थापना</span> &middot; <span class="bl-en lang-en">33 verses</span><span class="bl-mr lang-mr">33 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The mountain Krauñca, tormented by the demon Bāṇa who fled the battle with Tāraka, takes refuge with Kumāra and praises him. Kumāra hurls his spear and burns Bāṇa with his army to ash, then sends Krauñca home fearless and installs three liṅgas — Pratijñeśvara, Kapāleśvara and Kumāreśvara — with Stambheśvara by the pillar of victory, while the gods led by Viṣṇu install liṅgas of their own. Then Kumuda, son of Śeṣa, comes likewise tormented by Pralamba, another fugitive of Tāraka’s army; Kumāra’s spear burns him too, and Kumuda returns joyfully to Pātāla. Brahmā closes with the fruit of hearing Kumāra’s wondrous tale.</span><span class="bl-mr lang-mr">तारकाशी झालेल्या युद्धातून पळालेल्या बाणासुराने पीडलेला क्रौञ्च पर्वत कुमाराचे शरण येतो आणि त्याची स्तुती करतो. कुमार आपली शक्ती फेकून बाणाला सैन्यासह क्षणात भस्म करतो, क्रौञ्चाला निर्भयपणे घरी पाठवतो आणि प्रतिज्ञेश्वर, कपालेश्वर व कुमारेश्वर ही तीन लिंगे स्थापन करतो; जयस्तंभाजवळ स्तंभेश्वरही स्थापतो, तर विष्णूंसह देवही आपापली लिंगे स्थापन करतात. त्यानंतर शेषाचा पुत्र कुमुद हाही तारकाच्या सैन्यातील पळपुट्या प्रलम्बाने पीडलेला येतो; कुमाराची शक्ती त्यालाही भस्म करते आणि कुमुद आनंदाने पाताळात परततो. ब्रह्मा कुमाराच्या अद्भुत कथेचे श्रवणफल सांगून अध्याय संपवतात.</span></p></a><a class="ch-card" href="adhyaya-12/index.html">
+  <h3>Adhyāya 12 — Tārakavadhānantaraṁ Devaiḥ Kṛtāstutiḥ</h3>
+  <div class="deva">द्वादशोऽध्यायः — तारकवधानन्तरं देवैः कृतास्तुतिः</div>
+  <p class="meta"><span class="bl-en lang-en">After Tāraka’s slaying, the gods praise Kumāra and Śiva</span><span class="bl-mr lang-mr">तारकवधानंतर देवांनी केलेली कुमाराची व शिवाची स्तुती</span> &middot; <span class="bl-en lang-en">56 verses</span><span class="bl-mr lang-mr">56 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Seeing Tāraka slain, the gods led by Viṣṇu praise Kumāra in a long hymn — maker, supporter and destroyer of the worlds, friend of the poor, mine of compassion. Pleased, Kumāra grants boons to all in due order and blesses the mountains: they shall be worshipped by ascetics and become the liṅga-forms of Śambhu, with Himavat foremost among them. The gods then escort Kumāra to Kailāsa, where Śiva and Śivā receive their son with embraces and kisses, and all the gods praise Śiva in a second great hymn — formless and formed, past, future and to come, the Oṁkāra of all the Vedas. Śiva laughs with compassion, promises his protection whenever sorrow comes, and the gods return to their abodes in bliss.</span><span class="bl-mr lang-mr">तारक वधलेला पाहून विष्णूंच्या नेतृत्वाखाली देव कुमाराची दीर्घ स्तुती करतात — तो जगाचा कर्ता, भर्ता व हर्ता, दीनांचा मित्र, करुणेची खाण आहे. प्रसन्न होऊन कुमार सर्वांना क्रमाने नवीन वर देतो आणि पर्वतांना आशीर्वाद देतो: तपस्वी त्यांची पूजा करतील आणि ते शंभूची लिंगरूपे होतील; त्यांत हिमवान अग्रणी असेल. मग देव कुमाराला कैलासावर घेऊन जातात, जेथे शिव व शिवा आपल्या पुत्राला आलिंगन-चुंबनांनी भेटतात आणि सर्व देव शिवाची दुसरी महास्तुती करतात — निराकार व साकार, भूत, भविष्य व भावी, सर्व वेदांचा ओंकार. शिव करुणेने हसतात, दुःख आल्यावर नेहमी रक्षणाचे वचन देतात आणि देव आनंदाने आपापल्या धामांना परततात.</span></p></a><a class="ch-card" href="adhyaya-13/index.html">
+  <h3>Adhyāya 13 — Gaṇeśotpattiḥ</h3>
+  <div class="deva">त्रयोदशोऽध्यायः — गणेशोत्पत्तिः</div>
+  <p class="meta"><span class="bl-en lang-en">The birth of Gaṇeśa</span><span class="bl-mr lang-mr">गणेशाची उत्पत्ती</span> &middot; <span class="bl-en lang-en">39 verses</span><span class="bl-mr lang-mr">39 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Nārada asks to hear the birth of Gaṇeśa, and Brahmā tells it as it happened in the Śveta kalpa: after her marriage, Pārvatī found that all Śiva’s gaṇas obeyed Śiva alone, and her friends Jayā and Vijayā urged her to fashion a servant of her own. While she bathed, Śiva entered unannounced, and Pārvatī resolved to make a son from the grime of her body — a man perfect in every limb, whom she named her son and set as doorkeeper with a staff, forbidding anyone to enter without her command. When Śiva himself came to the door, the boy, not knowing his father, barred him with the staff; Śiva, struck and angered, called his gaṇas and stood outside the house.</span><span class="bl-mr lang-mr">नारद गणेशाच्या जन्माची कथा ऐकायला मागतात आणि ब्रह्मा श्वेतकल्पातील कथा सांगतात: लग्नानंतर पार्वतीला दिसले की शिवाचे सर्व गण केवळ शिवाचीच आज्ञा पाळतात, तेव्हा तिच्या सख्या जया आणि विजया यांनी तिला स्वतःचा सेवक निर्माण करण्याचा सल्ला दिला. ती स्नान करत असताना शिव अनाहूतपणे आत आले आणि पार्वतीने आपल्या शरीराच्या मळापासून पुत्र निर्माण करण्याचा निश्चय केला — सर्व लक्षणांनी युक्त पुरुष, ज्याला तिने आपला पुत्र म्हटले आणि काठी देऊन द्वारपाल नेमले; तिच्या आज्ञेशिवाय कोणी आत येऊ नये अशी मनाई केली. जेव्हा शिव स्वतः दाराशी आले, तेव्हा वडिलांना न ओळखणाऱ्या बालकाने काठीने त्यांना अडवले; काठीचा मार खाऊन क्रुद्ध झालेले शिव आपल्या गणांना बोलावून घराबाहेर उभे राहिले.</span></p></a><a class="ch-card" href="adhyaya-14/index.html">
+  <h3>Adhyāya 14 — Gaṇeśena saha Śivagaṇānāṁ Vivādavarṇanam</h3>
+  <div class="deva">चतुर्दशोऽध्यायः — गणेशेन सह शिवगणानां विवादवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The quarrel of Gaṇeśa with Śiva’s gaṇas</span><span class="bl-mr lang-mr">गणेशाचा शिवगणांशी विवाद</span> &middot; <span class="bl-en lang-en">63 verses</span><span class="bl-mr lang-mr">63 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Śiva’s gaṇas come to the door in anger and question the boy — who he is, where he came from — and threaten him with death; Gaṇeśa, fearless, staff in hand, answers in kind and will not yield the door. The gaṇas report to Śiva, who sends them back with fresh taunts; Gaṇeśa beats them with his staff and declares himself the equal of Śiva’s gaṇas, holding the door by his mother’s command. Pārvatī, hearing the quarrel, sends a friend to learn the matter; the friend reports that the gaṇas revile her son, and Pārvatī deliberates — by force or by humility? — and sends word that Gaṇeśa has done rightly and must not yield. Gaṇeśa, strengthened, declares the terms of the door to the gaṇas; they report to Śiva, who, keeping worldly custom, decides that war must be fought.</span><span class="bl-mr lang-mr">शिवाचे गण क्रोधाने दाराशी येतात आणि बालकाला प्रश्न विचारतात — तो कोण आहे, कोठून आला — आणि त्याला मृत्यूची धमकी देतात; गणेश निर्भयपणे, हातात काठी घेऊन, तसेच उत्तर देतो आणि दार सोडत नाही. गण शिवाकडे जाऊन सांगतात; शिव त्यांना नव्या उपहासाने परत पाठवतात; गणेश त्यांना काठीने मारतो आणि स्वतःला शिवगणांच्या बरोबरीचा घोषित करून आईच्या आज्ञेने दार धरून राहतो. पार्वती भांडण ऐकून एका सखीला माहिती काढायला पाठवते; सखी सांगते की गण तिच्या पुत्राची निर्भर्त्सना करतात; पार्वती विचार करते — बळाने की विनयाने? — आणि गणेशाने योग्यच केले आहे व त्याने माघार घेऊ नये असा निरोप पाठवते. गणेश बळावून गणांना दाराच्या अटी सांगतो; ते शिवाकडे जाऊन सांगतात; लौकिक आचार पाळणारे शंकर युद्ध करण्याचा निर्णय घेतात.</span></p></a><a class="ch-card" href="adhyaya-15/index.html">
+  <h3>Adhyāya 15 — Śivagaṇaiḥ saha Gaṇeśayuddhavarṇanam</h3>
+  <div class="deva">पञ्चदशोऽध्यायः — शिवगणैः सह गणेशयुद्धवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The battle of Gaṇeśa with Śiva’s gaṇas</span><span class="bl-mr lang-mr">गणेशाचे शिवगणांशी युद्ध</span> &middot; <span class="bl-en lang-en">72 verses</span><span class="bl-mr lang-mr">72 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Armed by Śiva’s order, the gaṇas march on the temple; Gaṇeśa, alone, a boy, takes his stand with his staff and dares them to come — let Pārvatī see her son’s strength and Śiva his gaṇas’ strength. Nandī seizes one foot and Bhṛṅgī the other, and Gaṇeśa strikes them with his hands and lifts both his feet free; seizing his great staff he smashes the whole host — hands broken, backs broken, heads and skulls split, knees and shoulders crushed, the foremost pierced through the heart. The gaṇas flee in all directions; Brahmā comes with the sages to plead and is himself struck and flees; the gods’ weapons fall useless; Pārvatī creates two śaktis who swallow the weapons; Gaṇeśa alone routs the whole army. The gods and gaṇas, bewildered, report to Śiva, and Nārada pleads with the lord to end the sport.</span><span class="bl-mr lang-mr">शिवाच्या आज्ञेने शस्त्रसज्ज झालेले गण मंदिरावर चालून येतात; गणेश, एकटा, बालक, काठी घेऊन उभा राहतो आणि त्यांना येण्याचे आव्हान देतो — पार्वतीने आपल्या पुत्राचे बळ पाहावे आणि शिवाने आपल्या गणांचे बळ पाहावे. नंदी एक पाय पकडतो आणि भृंगी दुसरा; गणेश त्यांना हातांनी मारतो आणि दोन्ही पाय मोकळे करतो; मोठी काठी उचलून तो संपूर्ण सैन्य चिरडतो — हात मोडले, पाठी मोडल्या, शिरे आणि मस्तके फुटली, गुडघे आणि खांदे चिरडले, अग्रभागीचे हृदयातून भेदले गेले. गण सर्व दिशांनी पळतात; ब्रह्मा ऋषींसह विनवणी करायला येतो आणि स्वतःच मार खाऊन पळतो; देवांची शस्त्रे निरुपयोगी पडतात; पार्वती दोन शक्ती निर्माण करते ज्या शस्त्रे गिळतात; गणेश एकटाच संपूर्ण सैन्याला पराभूत करतो. देव आणि गण गोंधळून शिवाकडे अहवाल देतात आणि नारद स्वामीला ही लीला संपवण्याची विनवणी करतात.</span></p></a><a class="ch-card" href="adhyaya-16/index.html">
+  <h3>Adhyāya 16 — Gaṇeśaśiraśchedanavarṇanam</h3>
+  <div class="deva">षोडशोऽध्यायः — गणेशशिरश्छेदनवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The battle with Gaṇeśa and the cutting off of his head</span><span class="bl-mr lang-mr">गणेशाशी युद्ध आणि त्याचे शिरच्छेदन</span> &middot; <span class="bl-en lang-en">37 verses</span><span class="bl-mr lang-mr">37 श्लोक</span></p>
+  <p><span class="bl-en lang-en">At Nārada’s word Maheśāna himself comes to fight the boy at the gate. The gods, Viṣṇu and Śiva in turn, are all beaten back by Gaṇeśa’s staff and club, until Viṣṇu and Śiva agree that only a trick can kill him. Viṣṇu sets himself to delusion, Gaṇeśa strikes the trident from Śiva’s hand, and in a moment’s opening Śiva cuts off his head with the trident. The armies fall still, and Nārada carries the news to the goddess.</span><span class="bl-mr lang-mr">नारदाच्या सांगण्यावरून महेशान स्वतः दारावरच्या बालकाशी लढायला येतात. देव, विष्णू आणि शिव एकामागोमाग एक गणेशाच्या यष्टीने आणि परिघाने पराभूत होतात, अखेर विष्णू आणि शिव ठरवतात की केवळ कपटानेच त्याला मारता येईल. विष्णू मोहाचे काम हाती घेतात, गणेश शिवांच्या हातातून त्रिशूळ पाडतात आणि एका क्षणाच्या संधीत शिव त्रिशूळाने त्यांचे मस्तक छेदतात. दोन्ही सैन्ये स्तब्ध होतात आणि नारद ही बातमी देवीकडे नेतात.</span></p></a><a class="ch-card" href="adhyaya-17/index.html">
+  <h3>Adhyāya 17 — Gaṇeśadehe Gajamukhayojanavarṇanam</h3>
+  <div class="deva">सप्तदशोऽध्यायः — गणेशदेहे गजमुखयोजनवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The elephant head joined to Gaṇeśa’s body</span><span class="bl-mr lang-mr">गणेशाच्या देहाला गजमुख जोडणे</span> &middot; <span class="bl-en lang-en">59 verses</span><span class="bl-mr lang-mr">59 श्लोक</span></p>
+  <p><span class="bl-en lang-en">When the goddess learns that her son is slain, her grief turns to wrath: she creates hundreds of thousands of śaktis who begin to destroy gods, sages and all beings without pause. No one — not Viṣṇu, Brahmā or Śaṅkara himself — can stand before her. At Nārada’s counsel the sages plead with folded hands, and the goddess sets her terms: her son must live again and be worshipped first among all. The gods fetch the head of the first creature met in the north — a one-tusked elephant — join it to the body, and by Śiva’s splendour and Vedic mantras the boy rises as if from sleep, elephant-faced and beautiful.</span><span class="bl-mr lang-mr">आपला पुत्र मारला गेला हे देवीला कळताच तिचे दुःख क्रोधात बदलते: ती लाखो शक्ती निर्माण करते, ज्या देव, ऋषी आणि सर्व प्राण्यांचा अखंड संहार करू लागतात. विष्णू, ब्रह्मा किंवा स्वतः शंकरही तिच्यासमोर उभे राहू शकत नाहीत. नारदाच्या सल्ल्याने ऋषी हात जोडून विनवणी करतात आणि देवी आपली अट घालते: तिचा पुत्र पुन्हा जिवंत झाला पाहिजे आणि सर्वांमध्ये तो प्रथम पूज्य झाला पाहिजे. देव उत्तरेकडे प्रथम भेटलेल्या प्राण्याचे — एकदंती हत्तीचे — मस्तक आणून देहाला जोडतात आणि शिवांच्या तेजाने व वैदिक मंत्रांनी बालक झोपेतून उठल्याप्रमाणे उठतो, गजमुख आणि सुंदर.</span></p></a><a class="ch-card" href="adhyaya-18/index.html">
+  <h3>Adhyāya 18 — Gaṇeśagaṇādhipapadavīprāptiḥ</h3>
+  <div class="deva">अष्टादशोऽध्यायः — गणेशगणाधिपपदवीप्राप्तिः</div>
+  <p class="meta"><span class="bl-en lang-en">Gaṇeśa receives the rank of lord of the gaṇas</span><span class="bl-mr lang-mr">गणेशाला गणाधिप पदाची प्राप्ती</span> &middot; <span class="bl-en lang-en">79 verses</span><span class="bl-mr lang-mr">79 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The boy lives again, elephant-faced, and his mother embraces him, covers him with gifts and gives him his first boons: vermilion on his face, and worship before all others. Śiva takes him on his lap and calls him another son of his. Gaṇeśa bows to them all and asks forgiveness, and the three great gods together declare that he shall be worshipped first, and that worship without him bears no fruit. Śiva then gives the long Caturthī vrata — its day, its image, its dūrvā grass, its food and its conclusion — and the chapter closes in festival, with the world restored and the phalaśruti of the tale.</span><span class="bl-mr lang-mr">बालक पुन्हा जिवंत होतो, गजमुख होऊन, आणि आई त्याला मिठी मारते, भेटवस्तूंनी झाकते आणि पहिली वरदाने देते: मुखावर सिंदूर आणि सर्वांपूर्वी पूजा. शिव त्याला मांडीवर घेतात आणि त्याला आपला दुसरा पुत्र म्हणतात. गणेश त्या सर्वांना नमस्कार करतो आणि क्षमा मागतो आणि तीन महान देव एकत्र घोषित करतात की तो प्रथम पूज्य होईल आणि त्याच्याशिवाय पूजा फळ देणार नाही. मग शिव दीर्घ चतुर्थी व्रत देतात — त्याचा दिवस, त्याची मूर्ती, त्याचे दूर्वा गवत, त्याचे भोजन आणि त्याची समाप्ती — आणि अध्याय उत्सवात संपतो, जग पुनर्स्थापित होऊन आणि कथेची फलश्रुती सांगून.</span></p></a><a class="ch-card" href="adhyaya-19/index.html">
+  <h3>Adhyāya 19 — Vivāhopakrame Gaṇeśasya Prathamapūjyatvavarṇanam</h3>
+  <div class="deva">एकोनविंशोऽध्यायः — विवाहोपक्रमे गणेशस्य प्रथमपूज्यत्ववर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">At the outset of the weddings: Gaṇeśa’s first-worship explained</span><span class="bl-mr lang-mr">विवाहाच्या प्रारंभी: गणेशाचे प्रथमपूज्यत्व</span> &middot; <span class="bl-en lang-en">55 verses</span><span class="bl-mr lang-mr">55 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The two sons grow up in their parents’ love and service, and when they are fit for marriage they quarrel over who shall marry first. The parents set a wager: whoever circumambulates the whole earth and returns first shall be married first. Skanda sets out at once on his peacock, but Gaṇeśa stays, thinks, worships his parents, circles them seven times, and claims the prize by śāstra: the parents’ feet are the greatest sacred place, and whoever circles them has circled the earth. The parents, wondering, praise his wisdom, declare his reasoning true, and set their minds on his wedding.</span><span class="bl-mr lang-mr">दोन्ही पुत्र आई-वडिलांच्या प्रेमात आणि सेवेत मोठे होतात आणि विवाहयोग्य झाल्यावर कोण प्रथम लग्न करेल यावरून भांडतात. आई-वडील अट घालतात: जो संपूर्ण पृथ्वीला प्रदक्षिणा करून प्रथम परतेल त्याचे लग्न प्रथम होईल. स्कंद मोरावर बसून लगेच निघतो, पण गणेश थांबतो, विचार करतो, आई-वडिलांची पूजा करतो, त्यांना सात प्रदक्षिणा घालतो आणि शास्त्राने बक्षीस मागतो: आई-वडिलांचे चरण हेच सर्वांत मोठे तीर्थ आहे आणि जो त्यांना प्रदक्षिणा घालतो त्याने पृथ्वीला प्रदक्षिणा घातली आहे. आई-वडील आश्चर्यचकित होऊन त्याच्या बुद्धीची स्तुती करतात, त्याचा युक्तिवाद खरा ठरवतात आणि त्याच्या विवाहाचा निश्चय करतात.</span></p></a><a class="ch-card" href="adhyaya-20/index.html">
+  <h3>Adhyāya 20 — Gaṇeśavivāhavarṇanam</h3>
+  <div class="deva">विंशोऽध्यायः — गणेशविवाहवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The marriage of Gaṇeśa</span><span class="bl-mr lang-mr">गणेशाचा विवाह</span> &middot; <span class="bl-en lang-en">45 verses</span><span class="bl-mr lang-mr">45 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Viśvarūpa Prajāpati’s two daughters, Siddhi and Buddhi, are married to Gaṇeśa in a great festival, and two sons are born to them — Kṣema from Siddhi and Lābha from Buddhi. Then Skanda returns from circling the earth, and Nārada meets him at home and tells him, truthfully and without envy, that his parents tricked him: Gaṇeśa is married, with sons, while Skanda’s labour has borne another’s fruit. Burning with anger, Skanda bows to his father and departs for the Krauñca mountain, though his parents forbid him; there he remains to this day, and his name Kumāra becomes the mark of celibacy. Umā, grieving his absence, asks Śiva to go with her, and he abides there as Mallikārjuna, the jyotirliṅga, visiting his son on the new moon while Pārvatī visits on the full moon. The khaṇḍa closes with the phalaśruti of hearing the tale.</span><span class="bl-mr lang-mr">विश्वरूप प्रजापतीच्या दोन कन्या सिद्धी आणि बुद्धी यांचा गणेशाशी महोत्सवात विवाह होतो आणि त्यांना दोन पुत्र होतात — सिद्धीपासून क्षेम आणि बुद्धीपासून लाभ. मग पृथ्वीला प्रदक्षिणा करून स्कंद परत येतो आणि नारद त्याला घरी भेटून, सत्याने आणि मत्सराशिवाय, सांगतात की आई-वडिलांनी त्याला फसवले: गणेश विवाहित आहे, पुत्रवान आहे, तर स्कंदाच्या श्रमाचे फळ दुसऱ्याला मिळाले आहे. क्रोधाने जळत स्कंद वडिलांना नमस्कार करून क्रौंच पर्वतावर जातो, आई-वडिलांनी मनाई केली तरी; तिथे तो आजही राहतो आणि त्याचे कुमार हे नाव ब्रह्मचर्याचे चिन्ह बनते. त्याच्या वियोगाने दुःखी उमा शिवांना सोबत येण्यास सांगते आणि ते तिथे मल्लिकार्जुन ज्योतिर्लिंग म्हणून राहतात, अमावास्येला पुत्राला भेटतात तर पार्वती पौर्णिमेला भेटतात. खण्ड कथेच्या फलश्रुतीने संपतो.</span></p></a>
+<div class="pagenav"><a href="../khanda-03-parvati/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Pārvatī Khaṇḍa</div></a><a class="next" href="../khanda-05-yuddha/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Yuddha Khaṇḍa</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

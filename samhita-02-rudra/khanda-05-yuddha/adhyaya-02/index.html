@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 2 — Devastuti — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Rudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Yuddha Khaṇḍa</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Devastuti</a><span>&rsaquo;</span><span class="here">Adhyāya 2 — Devastuti</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 2 — Devastuti</span><span class="bl-mr lang-mr">द्वितीयोऽध्यायः — देवस्तुतिः</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">द्वितीयोऽध्यायः — देवस्तुतिः</div>
+<p class="meta"><span class="bl-en lang-en">The gods, tormented by the lords of Tripura, take refuge with Brahmā and then praise Śiva with a hundred names</span><span class="bl-mr lang-mr">त्रिपुराच्या स्वामींनी पीडलेले देव ब्रह्माकडे शरण जातात आणि मग शंभर नावांनी शिवाची स्तुती करतात</span> &middot; <span class="bl-en lang-en">63 verses</span><span class="bl-mr lang-mr">63 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The second chapter is a hymn before it is a story: the gods, driven from their homes, do not first ask for weapons but for refuge, and their praise of Śiva — naming him the best of everything, from Indra among gods to the lotus among flowers — is itself the argument, that the one who is all things can undo the three cities.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दुसरा अध्याय कथेआधी स्तोत्र आहे: घरांतून हाकललेले देव प्रथम शस्त्रे नाही, तर शरण मागतात, आणि शिवाची त्यांची स्तुती — देवांमध्ये इंद्रापासून फुलांमध्ये कमळापर्यंत, प्रत्येक गोष्टीत श्रेष्ठ म्हणून — हाच युक्तिवाद आहे की जो सर्व काही आहे तोच तीन पुरे नष्ट करू शकतो.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Vyāsa&#x27;s question: what happened to the gods</span><span class="bl-mr lang-mr">व्यासाचा प्रश्न: देवांचे काय झाले</span></li><li><span class="bl-en lang-en">The gods take refuge with Brahmā</span><span class="bl-mr lang-mr">देव ब्रह्माकडे शरण जातात</span></li><li><span class="bl-en lang-en">Brahmā sends them to Śiva</span><span class="bl-mr lang-mr">ब्रह्मा त्यांना शिवाकडे पाठवतात</span></li><li><span class="bl-en lang-en">The great hymn: Śiva as Hara, Viṣṇu and Nārāyaṇa</span><span class="bl-mr lang-mr">महान स्तोत्र: शिव सृष्टिकर्ता, पालनकर्ता, संहारकर्ता</span></li><li><span class="bl-en lang-en">Śiva as the best of every kind of being and thing</span><span class="bl-mr lang-mr">प्रत्येक प्रकारात श्रेष्ठ असलेले शिव</span></li><li><span class="bl-en lang-en">The gods lay their defeat before Śiva</span><span class="bl-mr lang-mr">देव आपला पराभव शिवासमोर मांडतात</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 62 verses</a></li><li>Held &mdash; no pill yet &middot; 1 verse</li></ul><p class="meta"><a href="../../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">2.5.2.1</span>
+  <span><span class="deva verse-first">ब्रह्मपुत्र महाप्राज्ञ वद मे वदतां वर । ततः किमभवद्देवाः कथं च सुखिनोऽभवन्</span><span class="verse-spk">व्यासः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">2.5.2.2</span>
+  <span><span class="deva verse-first">इत्याकर्ण्य वचस्तस्य व्यासस्यामितधीमतः । सनत्कुमारः प्रोवाच स्मृत्वा शिवपदाम्बुजम्</span><span class="verse-spk">ब्रह्मा &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">2.5.2.3</span>
+  <span><span class="deva verse-first">अथ तत्प्रभया दग्धा देवा हीन्द्रादयस्तथा । सम्मन्त्र्य दुःखिताः सर्वे ब्रह्माणं शरणं ययुः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">2.5.2.4</span>
+  <span><span class="deva verse-first">नत्वा पितामहं प्रीत्या परिक्षिप्याखिलाः सुराः । दुःखं विज्ञापयामासुर्विलोक्यावसरं ततः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">2.5.2.5</span>
+  <span><span class="deva verse-first">धातस्त्रिपुरनाथेन सतारकसुतेन हि । सर्वे प्रतापिता नूनं मयेन त्रिदिवौकसः</span><span class="verse-spk">देवाः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">2.5.2.6</span>
+  <span><span class="deva verse-first">अतस्ते शरणं याता दुःखिता हि विधे वयम् । कुरु त्वं तद्वधोपायं सुखिनः स्याम तद्यथा</span><span class="verse-spk">देवाः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">2.5.2.7</span>
+  <span><span class="deva verse-first">इति विज्ञापितो देवैर्विहस्य भवकृद्विधिः । प्रत्युवाचाथ तान्सर्वान्मयतो भीतमानसान्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">2.5.2.8</span>
+  <span><span class="deva verse-first">न भेतव्यं सुरास्तेभ्यो दानवेभ्यो विशेषतः । आचक्षे तद्वधोपायं शिवं शर्वः करिष्यति</span><span class="verse-spk">ब्रह्मा &rarr; देवाः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">2.5.2.9</span>
+  <span><span class="deva verse-first">मत्तो विवर्धितो दैत्यो वधं मत्तो न चार्हति । तथापि पुण्यं वर्द्धेत नगरे त्रिपुरे पुनः</span><span class="verse-spk">ब्रह्मा &rarr; देवाः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">2.5.2.10</span>
+  <span><span class="deva verse-first">शिवं च प्रार्थयध्वं वै सर्वे देवाः सवासवाः । सर्वाधीशः प्रसन्नश्चेत्स वः कार्यं करिष्यति</span><span class="verse-spk">ब्रह्मा &rarr; देवाः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">2.5.2.11</span>
+  <span><span class="deva verse-first">इत्याकर्ण्य विधेर्वाणीं सर्वे देवाः सवासवाः । दुःखितास्ते ययुस्तत्र यत्रास्ते वृषभध्वजः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">2.5.2.12</span>
+  <span><span class="deva verse-first">प्रणम्य भक्त्या देवेशं सर्वे प्राञ्जलयस्तदा । तुष्टुवुर्विनतस्कन्धाः शङ्करं लोकशङ्करम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">2.5.2.13</span>
+  <span><span class="deva verse-first">नमो हिरण्यगर्भाय सर्वसृष्टिविधायिने । नमः स्थितिकृते तुभ्यं विष्णवे प्रभविष्णवे</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">2.5.2.14</span>
+  <span><span class="deva verse-first">नमो हरस्वरूपाय भूतसंहारकारिणे । निर्गुणाय नमस्तुभ्यं शिवायामिततेजसे</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">2.5.2.15</span>
+  <span><span class="deva verse-first">अवस्थारहितायाथ निर्विकाराय वर्चसे । महाभूतात्मभूताय निर्लिप्ताय महात्मने</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">2.5.2.16</span>
+  <span><span class="deva verse-first">नमस्ते भूतपतये महाभारसहिष्णवे । तृष्णाहराय निर्वैराकृतये भूरितेजसे</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">2.5.2.17</span>
+  <span><span class="deva verse-first">महादैत्यमहारण्यनाशिने दाववह्नये । दैत्यद्रुमकुठाराय नमस्ते शूलपाणये</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">2.5.2.18</span>
+  <span><span class="deva verse-first">महादनुजनाशाय नमस्ते परमेश्वर । अम्बिकापतये तुभ्यं नमः सर्वास्त्रधारक</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">2.5.2.19</span>
+  <span><span class="deva verse-first">नमस्ते पार्वतीनाथ परमात्मन्महेश्वर । नीलकण्ठाय रुद्राय नमस्ते रुद्ररूपिणे</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">2.5.2.20</span>
+  <span><span class="deva verse-first">नमो वेदान्तवेद्याय मार्गातीताय ते नमः । नमो गुणस्वरूपाय गुणिने गुणवर्जिते</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">2.5.2.21</span>
+  <span><span class="deva verse-first">महादेव नमस्तुभ्यं त्रिलोकीनन्दनाय च । प्रद्युम्नायानिरुद्धाय वासुदेवाय ते नमः</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">2.5.2.22</span>
+  <span><span class="deva verse-first">सङ्कर्षणाय देवाय नमस्ते कंसनाशिने । चाणूरमर्दिने तुभ्यं दामोदर विषादिने</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">2.5.2.23</span>
+  <span><span class="deva verse-first">हृषीकेशाच्युत विभो मृड शङ्कर ते नमः । अधोक्षज गजाराते कामारे विषभक्षण</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">2.5.2.24</span>
+  <span><span class="deva verse-first">नारायणाय देवाय नारायणपराय च । नारायणस्वरूपाय नारायणतनूद्भव</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">2.5.2.25</span>
+  <span><span class="deva verse-first">नमस्ते सर्वरूपाय महानरकहारिणे । पापापहारिणे तुभ्यं नमो वृषभवाहन</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">2.5.2.26</span>
+  <span><span class="deva verse-first">क्षणादिकालरूपाय स्वभक्तबलदायिने । नानारूपाय रूपाय दैत्यचक्रविमर्दिने</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">2.5.2.27</span>
+  <span><span class="deva verse-first">नमो ब्रह्मण्यदेवाय गोब्राह्मणहिताय च । सहस्रमूर्त्तये तुभ्यं सहस्रावयवाय च</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">2.5.2.28</span>
+  <span><span class="deva verse-first">धर्मरूपाय सत्त्वाय नमः सत्त्वात्मने हर । वेदवेद्यस्वरूपाय नमो वेदप्रियाय च</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">2.5.2.29</span>
+  <span><span class="deva verse-first">नमो वेदस्वरूपाय वेदवक्त्रे नमो नमः । सदाचाराध्वगम्याय सदाचाराध्वगामिने</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">2.5.2.30</span>
+  <span><span class="deva verse-first">विष्टरश्रवसे तुभ्यं नमः सत्यमयाय च । सत्यप्रियाय सत्याय सत्यगम्याय ते नमः</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">2.5.2.31</span>
+  <span><span class="deva verse-first">नमस्ते मायिने तुभ्यं मायाधीशाय वै नमः । ब्रह्मगाय नमस्तुभ्यं ब्रह्मणे ब्रह्मजाय च</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">2.5.2.32</span>
+  <span><span class="deva verse-first">तपसे ते नमस्त्वीश तपसा फलदायिने । स्तुत्याय स्तुतये नित्यं स्तुतिसम्प्रीतचेतसे</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">2.5.2.33</span>
+  <span><span class="deva verse-first">श्रुत्याचारप्रसन्नाय स्तुत्याचारप्रियाय च । चतुर्विधस्वरूपाय जलस्थलजरूपिणे</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">2.5.2.34</span>
+  <span><span class="deva verse-first">सर्वे देवादयो नाथ श्रेष्ठत्वेन विभूतयः । देवानामिन्द्ररूपोऽसि ग्रहाणां त्वं रविर्मतः</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">2.5.2.35</span>
+  <span><span class="deva verse-first">सत्यलोकोऽसि लोकानां सरितां द्युसरिद्भवान् । श्वेतवर्णोऽसि वर्णानां सरसां मानसं सरः</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">2.5.2.36</span>
+  <span><span class="deva verse-first">शैलानां गिरिजातातः कामधुक्त्वं च गोषु ह । क्षीरोदधिस्तु सिन्धूनां धातूनां हाटको भवान्</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">2.5.2.37</span>
+  <span><span class="deva verse-first">वर्णानां ब्राह्मणोऽसि त्वं नृणां राजासि शङ्कर । मुक्तिक्षेत्रेषु काशी त्वं तीर्थानां तीर्थराड् भवान्</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">2.5.2.38</span>
+  <span><span class="deva verse-first">उपलेषु समस्तेषु स्फटिकस्त्वं महेश्वर । कमलस्त्वं प्रसूनेषु शैलेषु हिमवांस्तथा</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">2.5.2.39</span>
+  <span><span class="deva verse-first">भवान्वाग्व्यवहारेषु भार्गवस्त्वं कविष्वपि । पक्षिष्वेवासि शरभः सिंहो हिंस्रेषु सम्मतः</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">2.5.2.40</span>
+  <span><span class="deva verse-first">शालग्रामशिला च त्वं शिलासु वृषभध्वज । पूज्यरूपेषु सर्वेषु नर्मदालिङ्गमेव हि</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">2.5.2.41</span>
+  <span><span class="deva verse-first">नन्दीश्वरोऽसि पशुषु वृषभः परमेश्वर । वेदेषूपनिषद्रूपी यज्वनां शीतभानुमान्</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">2.5.2.42</span>
+  <span><span class="deva verse-first">प्रतापिनां पावकस्त्वं शैवानामच्युतो भवान् । भारतं त्वं पुराणानां मकारोऽस्यक्षरेषु च</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">2.5.2.43</span>
+  <span><span class="deva verse-first">प्रणवो बीजमन्त्राणां दारुणानां विषं भवान् । व्योमव्याप्तिमतां त्वं वै परमात्मासि चात्मनाम्</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">2.5.2.44</span>
+  <span><span class="deva verse-first">इन्द्रियाणां मनश्च त्वं दानानामभयं भवान् । पावनानां जलं चासि जीवनानां तथामृतम्</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">2.5.2.45</span>
+  <span><span class="deva verse-first">लाभानां पुत्रलाभोऽसि वायुर्वेगवतामसि । नित्यकर्मसु सर्वेषु सन्ध्योपास्तिर्भवान्मतः</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">2.5.2.46</span>
+  <span><span class="deva verse-first">क्रतूनामश्वमेधोऽसि युगानां प्रथमो युगः । पुष्यस्त्वं सर्वधिष्ण्यानाममावास्या तिथिष्वसि</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">2.5.2.47</span>
+  <span><span class="deva verse-first">सर्वर्तुषु वसन्तस्त्वं सर्वपर्वसु सङ्क्रमः । कुशोऽसि तृणजातीनां स्थूलवृक्षेषु वै वटः</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">2.5.2.48</span>
+  <span><span class="deva verse-first">योगेषु च व्यतीपातःसोमवल्ली लतासु च । बुद्धीनां धर्मबुद्धिस्त्वं कलत्रं सुहृदां भवान्</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">2.5.2.49</span>
+  <span><span class="deva verse-first">साधकानां शुचीनां त्वं प्राणायामो महेश्वर । ज्योतिर्लिङ्गेषु सर्वेषु भवान् विश्वेश्वरो मतः</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">2.5.2.50</span>
+  <span><span class="deva verse-first">धर्मस्त्वं सर्वबन्धूनामाश्रमाणां परो भवान् । मोक्षस्त्वं सर्ववर्गेषु रुद्राणां नीललोहितः</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">2.5.2.51</span>
+  <span><span class="deva verse-first">आदित्यानां वासुदेवो हनूमान्वानरेषु च । यज्ञानां जपयज्ञोऽसि रामः शस्त्रभृतां भवान्</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">2.5.2.52</span>
+  <span><span class="deva verse-first">गन्धर्वाणां चित्ररथो वसूनां पावको ध्रुवम् । मासानामधिमासस्त्वं व्रतानां त्वं चतुर्दशी</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">2.5.2.53</span>
+  <span><span class="deva verse-first">ऐरावतो गजेन्द्राणां सिद्धानां कपिलो मतः । अनन्तस्त्वं हि नागानां पितॄणामर्यमा भवान्</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">2.5.2.54</span>
+  <span><span class="deva verse-first">कालः कलयतां च त्वं दैत्यानां बलिरेव च । किं बहूक्तेन देवेश सर्वं विष्टभ्य वै जगत्</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">2.5.2.55</span>
+  <span><span class="deva verse-first">एकांशेन स्थितस्त्वं हि बहिःस्थोऽन्वित एव च</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">2.5.2.56</span>
+  <span><span class="deva verse-first">इति स्तुत्वा सुराः सर्वे महादेवं वृषध्वजम् । स्तोत्रैर्नानाविधैर्दिव्यैः शूलिनं परमेश्वरम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">2.5.2.57</span>
+  <span><span class="deva verse-first">प्रत्यूचुः प्रस्तुतं दीनाः स्वार्थं स्वार्थविचक्षणाः । वासवाद्या नतस्कन्धाः कृताञ्जलिपुटा मुने</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">2.5.2.58</span>
+  <span><span class="deva verse-first">पराजिता महादेव भ्रातृभ्यां सहितेन तु । भगवंस्तारकोत्पन्नैः सर्वे देवाः सवासवाः</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">2.5.2.59</span>
+  <span><span class="deva verse-first">त्रैलोक्यं स्ववशं नीतं तथा च मुनिसत्तमाः । विध्वस्ताः सर्वसंसिद्धाः सर्वमुत्सादितं जगत्</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num">2.5.2.60</span>
+  <span><span class="deva verse-first">यज्ञभागान्समग्राँस्तु स्वयं गृह्णाति दारुणः । प्रवर्तितो ह्यधर्मस्तैरृषीणां च निवारितः</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num">2.5.2.61</span>
+  <span><span class="deva verse-first">अवध्याः सर्वभूतानां नियतं तारकात्मजाः । तदिच्छया प्रकुर्वन्ति सर्वे कर्माणि शङ्कर</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num">2.5.2.62</span>
+  <span><span class="deva verse-first">यावन्न क्षीयते दैत्यैर्घोरैस्त्रिपुरवासिभिः । तावद्विधीयतां नीतिर्यया संरक्ष्यते जगत्</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num">2.5.2.63</span>
+  <span><span class="deva verse-first">इत्याकर्ण्य वचस्तेषामिन्द्रादीनां दिवौकसाम् । शिवः सम्भाषमाणानां प्रतिवाक्यमुवाच सः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-01/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 1 — Tripuravarṇana</div></a><a class="next" href="../adhyaya-03/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 3 — Tripuradharmavarṇana</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
