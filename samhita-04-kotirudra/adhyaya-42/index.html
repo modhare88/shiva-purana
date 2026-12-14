@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 42 — Śiva, Hari, Rudra and Vidhi — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Koṭirudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 42 — Śiva, Hari, Rudra and Vidhi</a><span>&rsaquo;</span><span class="here">Adhyāya 42 — Śiva, Hari, Rudra and Vidhi</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 42 — Śiva, Hari, Rudra and Vidhi</span><span class="bl-mr lang-mr">द्विचत्वारिंशोऽध्यायः — शिवहरिरुद्रविधिनिरूपणम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">द्विचत्वारिंशोऽध्यायः — शिवहरिरुद्रविधिनिरूपणम्</div>
+<p class="meta"><span class="bl-en lang-en">The Ṛṣis ask who Śiva, Hari, Rudra and Vidhi are and which of them is attributeless; Sūta traces them all back to the one Śiva</span><span class="bl-mr lang-mr">ऋषी शिव, हरी, रुद्र व विधी कोण आणि त्यांच्यात निर्गुण कोण हे विचारतात; सूत त्या सर्वांना एका शिवाकडे परत नेतात</span> &middot; <span class="bl-en lang-en">32 verses</span><span class="bl-mr lang-mr">32 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>This chapter answers the sectarian question directly: who are Śiva, Hari, Rudra and Brahmā, and which of them is the attributeless reality? Sūta&#x27;s answer is a genealogy that dissolves rivalry — Śiva arises from the attributeless supreme Self, prakṛti and puruṣa from him, Hari sleeps on the waters as Nārāyaṇa, Brahmā is born from his navel, Mahādeva appears to calm their dispute, and Rudra is Śiva&#x27;s own resolve to take form for devotees&#x27; meditation and work. Gold and ornament, seed and tree, the long road of other worship and the instant road of Rudra-devotion: the images all argue that difference is of form and speed, never of substance. The chapter ends with the munis asking the next question — tell the knowledge with its marks, and how Śiva is all and all is Śiva — which the final chapter answers.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा अध्याय सांप्रदायिक प्रश्नाला थेट उत्तर देतो: शिव, हरी, रुद्र व ब्रह्मदेव कोण, आणि त्यांच्यात निर्गुण तत्त्व कोण? सूतांचे उत्तर स्पर्धा विरघळवणारी वंशावळ आहे — शिव निर्गुण परमात्म्यापासून उत्पन्न होतात, त्यांच्यापासून प्रकृती व पुरुष, हरी पाण्यावर नारायण म्हणून झोपतात, त्यांच्या नाभीतून ब्रह्मदेव जन्मतात, त्यांचा वाद शांत करण्यासाठी महादेव प्रकट होतात, आणि रुद्र म्हणजे भक्तांच्या ध्यान व कार्यासाठी रूप घेण्याचा शिवांचा स्वतःचा संकल्प. सोने व अलंकार, बीज व झाड, इतर पूजेचा दीर्घ मार्ग व रुद्रभक्तीचा तत्क्षण मार्ग: सर्व प्रतिमा भेद रूपाचा व वेगाचा आहे, पदार्थाचा कधीच नाही असा युक्तिवाद करतात. अध्याय मुनींच्या पुढच्या प्रश्नाने संपतो — सलक्षण ज्ञान सांगा, आणि शिव सर्व व सर्व शिव कसे — ज्याचे उत्तर अंतिम अध्याय देतो.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident OCR/print corruptions are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Who is Śiva, Hari, Rudra, Vidhi — and who is attributeless?</span><span class="bl-mr lang-mr">शिव, हरी, रुद्र, विधी कोण — आणि निर्गुण कोण?</span></li><li><span class="bl-en lang-en">Śiva arises from the attributeless supreme Self</span><span class="bl-mr lang-mr">शिव निर्गुण परमात्म्यापासून उत्पन्न होतात</span></li><li><span class="bl-en lang-en">Prakṛti and puruṣa; the root-water; Kāśī Pañcakrośī</span><span class="bl-mr lang-mr">प्रकृती व पुरुष; मुळाशीचे पाणी; काशी पंचक्रोशी</span></li><li><span class="bl-en lang-en">Hari as Nārāyaṇa; Brahmā from the navel-lotus</span><span class="bl-mr lang-mr">हरी नारायण म्हणून; नाभिकमळातून ब्रह्मदेव</span></li><li><span class="bl-en lang-en">Mahādeva calms the dispute; Rudra from Brahmā&#x27;s forehead</span><span class="bl-mr lang-mr">महादेव वाद शांत करतात; ब्रह्मकपाळापासून रुद्र</span></li><li><span class="bl-en lang-en">Gold and ornament: no difference between Śiva and Rudra</span><span class="bl-mr lang-mr">सोने व अलंकार: शिव व रुद्र यांच्यात भेद नाही</span></li><li><span class="bl-en lang-en">The long road and the instant road to Śiva-hood</span><span class="bl-mr lang-mr">शिवतेकडे दीर्घ मार्ग व तत्क्षण मार्ग</span></li><li><span class="bl-en lang-en">All from Brahmā to grass is Śiva; multiplicity is false imagining</span><span class="bl-mr lang-mr">ब्रह्मदेवांपासून गवतापर्यंत सर्व शिव; नानात्व मिथ्या कल्पना</span></li><li><span class="bl-en lang-en">Mahākāla beyond time; Rudra and Kālī; cause of all, effect of none</span><span class="bl-mr lang-mr">काळापलीकडचे महाकाल; रुद्र व काली; सर्वांचे कारण, कोणाचे कार्य नाही</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 32 verses</a></li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">4.42.1</span>
+  <span><span class="deva verse-first">शिवः को वा हरिः को वा रुद्रः को वा विधिश्च कः । एतेषु निर्गुणः को वा ह्येतं नश्छिन्धि संशयम्</span><span class="verse-spk">ऋषयः &rarr; सूतः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">4.42.2</span>
+  <span><span class="deva verse-first">यच्चादौ हि समुत्पन्नं निर्गुणात्परमात्मनः । तदेव शिवसञ्ज्ञं हि वेदवेदान्तिनो विदुः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">4.42.3</span>
+  <span><span class="deva verse-first">तस्मात्प्रकृतिरुत्पन्ना पुरुषेण समन्विता । ताभ्यां तपः कृतं तत्र मूलस्थे च जले सुधीः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">4.42.4</span>
+  <span><span class="deva verse-first">पञ्चक्रोशीति विख्याता काशी सर्वातिवल्लभा । व्याप्तं च सकलं ह्येतत्तज्जलं विश्वतो गतम्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">4.42.5</span>
+  <span><span class="deva verse-first">सम्भाव्य मायया युक्तस्तत्र सुप्तो हरिः स वै । नारायणेति विख्यातो माया नारायणी मता</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">4.42.6</span>
+  <span><span class="deva verse-first">तन्नाभिकमले यो वै जातः स च पितामहः । तेनैव तपसा दृष्टः स वै विष्णुरुदाहृतः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">4.42.7</span>
+  <span><span class="deva verse-first">उभयोर्वादशमने यद्रूपं दर्शितं बुधाः । महादेवेति विख्यातं निर्गुणेन शिवेन हि</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">4.42.8</span>
+  <span><span class="deva verse-first">तेन प्रोक्तमहं शम्भुर्भविष्यामि कभालतः । रुद्रो नाम स विख्यातो लोकानुग्रहकारकः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">4.42.9</span>
+  <span><span class="deva verse-first">ध्यानार्थं चैव सर्वेषामरूपो रूपवानभूत् । स एव च शिवः साक्षाद्भक्तवात्सल्यकारकः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">4.42.10</span>
+  <span><span class="deva verse-first">शिवे त्रिगुणसम्भिन्ने रुद्रे तु गुणधामनि । वस्तुतो न हि भेदोऽस्ति स्वर्णे तद्भूषणे यथा</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">4.42.11</span>
+  <span><span class="deva verse-first">समानरूपकर्माणौ समभक्तगतिप्रदौ । समानाखिलसंसेव्यौ नानालीलाविहारिणौ</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">4.42.12</span>
+  <span><span class="deva verse-first">सर्वथा शिवरूपो हि रुद्रो रौद्रपराक्रमः । उत्पन्नो भक्तकार्यार्थं हरिब्रह्मसहायकृत्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">4.42.13</span>
+  <span><span class="deva verse-first">अन्ये च ये समुत्पन्ना यथानुक्रमतो लयम् । यान्ति नैव तथा रुद्रः शिवे रुद्रो विलीयते</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">4.42.14</span>
+  <span><span class="deva verse-first">ते वै रुद्रं मिलित्वा तु प्रयान्ति प्रकृता इमे । इमान् रुद्रो मिलित्वा तु न याति श्रुतिशासनम्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">4.42.15</span>
+  <span><span class="deva verse-first">सर्वे रुद्रं भजन्त्येव रुद्रः कञ्चिद्भजेन्न हि । स्वात्मना भक्तवात्सल्याद्भजत्येव कदाचन</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">4.42.16</span>
+  <span><span class="deva verse-first">अन्यं भजन्ति ये नित्यं तस्मिंस्ते लीनतां गताः । तेनैव रुद्रं ते प्राप्ताः कालेन महता बुधाः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">4.42.17</span>
+  <span><span class="deva verse-first">रुद्रभक्तास्तु ये केचित्तत्क्षणं शिवतां गताः । अन्यापेक्षा न वै तेषां श्रुतिरेषा सनातनी</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">4.42.18</span>
+  <span><span class="deva verse-first">अज्ञानं विविधं ह्येतद्विज्ञानं विविधं न हि । तत्प्रकारमहं वक्ष्ये शृणुतादरतो द्विजाः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">4.42.19</span>
+  <span><span class="deva verse-first">ब्रह्मादितृणपर्यन्तं यत्किञ्चिद् दृश्यते त्विह । तत्सर्वं शिव एवास्ति मिथ्या नानात्वकल्पना</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">4.42.20</span>
+  <span><span class="deva verse-first">सृष्टेः पूर्वं शिवः प्रोक्तः सृष्टेर्मध्ये शिवस्तथा । सृष्टेरन्ते शिवः प्रोक्तः सर्वशून्ये सदाशिवः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">4.42.21</span>
+  <span><span class="deva verse-first">तस्माच्चतुर्गुणः प्रोक्तः शिव एव मुनीश्वराः । स एव सगुणो ज्ञेयः शक्तिमत्त्वाद् द्विधापि सः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">4.42.22</span>
+  <span><span class="deva verse-first">येनैव विष्णवे दत्ताः सर्वे वेदाः सनातनाः । वर्णा मात्रा ह्यनेकाश्च ध्यानं स्वस्य च पूजनम्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">4.42.23</span>
+  <span><span class="deva verse-first">ईशानः सर्वविद्यानां श्रुतिरेषा सनातनी । वेदकर्ता वेदपतिस्तस्माच्छम्भुरुदाहृतः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">4.42.24</span>
+  <span><span class="deva verse-first">स एव शङ्करः साक्षात्सर्वानुग्रहकारकः । कर्ता भर्ता च हर्ता च साक्षी निर्गुण एव सः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">4.42.25</span>
+  <span><span class="deva verse-first">अन्येषां कालमानं च कालस्य कलना न हि । महाकालः स्वयं साक्षान्महाकालीसमाश्रितः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">4.42.26</span>
+  <span><span class="deva verse-first">तथा च ब्राह्मणा रुद्रं तथा कालीं प्रचक्षते । सर्वं ताभ्यां ततः प्राप्तमिच्छया सत्यलीलया</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">4.42.27</span>
+  <span><span class="deva verse-first">न तस्योत्पादकः कश्चिद्भर्ता हर्ता न तस्य हि । स्वयं सर्वस्य हेतुस्ते कार्यभूताच्युतादयः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">4.42.28</span>
+  <span><span class="deva verse-first">स्वयं च कारणं कार्यं स्वस्य नैव कदाचन । एकोऽप्यनेकतां यातोऽप्यनेकोऽप्येकतां व्रजेत्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">4.42.29</span>
+  <span><span class="deva verse-first">एकं बीजं बहिर्भूत्वा पुनर्बीजं च जायते । बहुत्वे च स्वयं सर्वं शिवरूपी महेश्वरः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">4.42.30</span>
+  <span><span class="deva verse-first">एतत्परं शिवज्ञानं तत्त्वतस्तदुदाहृतम् । जानाति ज्ञानवानेव नान्यः कश्चिदृषीश्वराः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">4.42.31</span>
+  <span><span class="deva verse-first">ज्ञानं सलक्षणं ब्रूहि यज्ज्ञात्वा शिवतां व्रजेत् । कथं शिवश्च तत्सर्वं सर्वं वा शिव एव च</span><span class="verse-spk">मुनयः &rarr; सूतः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">4.42.32</span>
+  <span><span class="deva verse-first">एतदाकर्ण्य वचनं सूतः पौराणिकोत्तमः । स्मृत्वा शिवपदाम्भोजं मुनींस्तानब्रवीद्वचः</span><span class="verse-spk">व्यासः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-41/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 41 — The Kinds of Liberation</div></a><a class="next" href="../adhyaya-43/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 43 — The Knowledge of Śiva: All Is Made of Śiva</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
