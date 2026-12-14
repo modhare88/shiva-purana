@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 21 — Viśeṣayuddhavarṇana — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Rudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Yuddha Khaṇḍa</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 21 — Viśeṣayuddhavarṇana</a><span>&rsaquo;</span><span class="here">Adhyāya 21 — Viśeṣayuddhavarṇana</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 21 — Viśeṣayuddhavarṇana</span><span class="bl-mr lang-mr">एकविंशोऽध्यायः — विशेषयुद्धवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">एकविंशोऽध्यायः — विशेषयुद्धवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">The gaṇa chiefs fight Jālandhara&#x27;s generals in single combat, and the demons are routed until Jālandhara himself enters the field</span><span class="bl-mr lang-mr">गणांचे अधिपती जलंधराच्या सेनापतींशी द्वंद्वयुद्ध करतात, आणि दानवांचा पराभव होतो — जोपर्यंत जलंधर स्वतः रणात उतरत नाही</span> &middot; <span class="bl-en lang-en">56 verses</span><span class="bl-mr lang-mr">56 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>This chapter is the war in miniature: matched pairs, single combats, mounts struck down, heroes falling and rising. The gaṇas win every duel until the demon king himself enters the field, and then the whole order collapses in a few verses. The chapter&#x27;s arc is a lesson in how a host that fights as separate champions is broken by one will, and why the gaṇas must at last run to Śiva himself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा अध्याय युद्धाचे लघुरूप आहे: जोड्या जमवलेल्या, द्वंद्वयुद्धे, वाहने पाडलेली, वीर पडून पुन्हा उठलेले. दानवराज स्वतः रणात येईपर्यंत गण प्रत्येक द्वंद्व जिंकतात, आणि मग काही श्लोकांत संपूर्ण व्यवस्था कोसळते. स्वतंत्र वीर म्हणून लढणारी सेना एका इच्छाशक्तीने कशी मोडते, आणि गणांना शेवटी शिवाकडेच का धावावे लागते, हे या अध्यायाची कमान शिकवते.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted. The colophon names this chapter viśeṣayuddhavarṇana, &#x27;the description of the special war&#x27;, while the section heading calls it hiraṇyanetrahiraṇyakaśipuvadhvarṇana; the census title follows the colophon. Verse 56 is a genuine numbered closing verse (census 55).</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">The demons challenge the gaṇa chiefs to single combat</span><span class="bl-mr lang-mr">दानव गणाधिपतींना द्वंद्वयुद्धाचे आव्हान देतात</span></li><li><span class="bl-en lang-en">Kārttikeya and Niśumbha: peacock and chariot struck down</span><span class="bl-mr lang-mr">कार्तिकेय आणि निशुंभ: मोर आणि रथ पाडले जातात</span></li><li><span class="bl-en lang-en">Nandī and Kālanemi: the spear through the breast</span><span class="bl-mr lang-mr">नंदी आणि कालनेमि: छातीत भाला</span></li><li><span class="bl-en lang-en">Gaṇeśa and Śumbha: the mouse falls, the axe prevails</span><span class="bl-mr lang-mr">गणेश आणि शुंभ: उंदीर पडतो, परशू जिंकतो</span></li><li><span class="bl-en lang-en">Vīrabhadra arrives with the bhūta hosts</span><span class="bl-mr lang-mr">वीरभद्र भूतसेनेसह येतो</span></li><li><span class="bl-en lang-en">Jālandhara enters the field and routs the gaṇas</span><span class="bl-mr lang-mr">जलंधर रणात उतरतो आणि गणांना पळवतो</span></li><li><span class="bl-en lang-en">The fleeing gaṇas reach Śiva</span><span class="bl-mr lang-mr">पळणारे गण शिवापाशी पोहोचतात</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 56 verses</a></li></ul><p class="meta"><a href="../../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">2.5.21.1</span>
+  <span><span class="deva verse-first">ते गणाधिपतीन्दृष्ट्वा नन्दीभमुखषण्मुखान् । अमर्षादभ्यधावन्त द्वन्द्वयुद्धाय दानवाः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">2.5.21.2</span>
+  <span><span class="deva verse-first">नन्दिनं कालनेमिश्च शुम्भो लम्बोदरं तथा । निशुम्भः षण्मुखं देवमभ्यधावत शङ्कितः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">2.5.21.3</span>
+  <span><span class="deva verse-first">निशुम्भः कार्तिकेयस्य मयूरं पञ्चभिः शरैः । हृदि विव्याध वेगेन मूर्छितः स पपात ह</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">2.5.21.4</span>
+  <span><span class="deva verse-first">ततः शक्तिधरः क्रुद्धो बाणैः पञ्चभिरेव च । विव्याध स्यन्दने तस्य हयान्यन्तारमेव च</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">2.5.21.5</span>
+  <span><span class="deva verse-first">शरेणान्येन तीक्ष्णेन निशुम्भं देववैरिणम् । जघान तरसा वीरो जगर्ज रणदुर्मदः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">2.5.21.6</span>
+  <span><span class="deva verse-first">असुरोऽपि निशुम्भाख्यो महावीरोऽतिवीर्यवान् । जघान कार्तिकेयं तं गर्जन्तं स्वेषुणा रणे</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">2.5.21.7</span>
+  <span><span class="deva verse-first">ततः शक्तिं कार्तिकेयो यावज्जग्राह रोषतः । तावन्निशुम्भो वेगेन स्वशक्त्या तमपातयत्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">2.5.21.8</span>
+  <span><span class="deva verse-first">एवं बभूव तत्रैव कार्तिकेयनिशुम्भयोः । आहवो हि महान्व्यास वीरशब्दं प्रगर्जतोः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">2.5.21.9</span>
+  <span><span class="deva verse-first">ततो नन्दीश्वरो बाणैः कालनेमिमविध्यत । सप्तभिश्च हयान्केतुं रथं सारथिमाच्छिनत्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">2.5.21.10</span>
+  <span><span class="deva verse-first">कालनेमिश्च सङ्क्रुद्धो धनुश्चिच्छेद नन्दिनः । स्वशरासननिर्मुक्तैर्महातीक्ष्णैः शिलीमुखैः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">2.5.21.11</span>
+  <span><span class="deva verse-first">अथ नन्दीश्वरो वीरः कालनेमिं महासुरम् । तमपास्य च शूलेन वक्षस्यभ्यहनद् दृढम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">2.5.21.12</span>
+  <span><span class="deva verse-first">स शूलभिन्नहृदयो हताश्वो हतसारथिः । अद्रेः शिखरमुत्पाट्य नन्दिनं समताडयत्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">2.5.21.13</span>
+  <span><span class="deva verse-first">अथ शुम्भो गणेशश्च रथमूषक वाहनौ । युध्यमानौ शरव्रातैः परस्परमविध्यताम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">2.5.21.14</span>
+  <span><span class="deva verse-first">गणेशस्तु तदा शुम्भं हृदि विव्याध पत्रिणा । सारथिं च त्रिभिर्बाणैः पातयामास भूतले</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">2.5.21.15</span>
+  <span><span class="deva verse-first">ततोऽतिक्रुद्धः शुम्भोऽपि बाणवृष्ट्या गणाधिपम् । मूषकं च त्रिभिर्विध्वा ननाद जलदस्वनः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">2.5.21.16</span>
+  <span><span class="deva verse-first">मूषकः शरभिन्नाङ्गश्चचाल दृढवेदनः । लम्बोदरश्च पतितः पदातिरभवत्स हि</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">2.5.21.17</span>
+  <span><span class="deva verse-first">ततो लम्बोदरः शुम्भं हत्वा परशुना हृदि । अपातयत्तदा भूमौ मूषकं चारुरोह सः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">2.5.21.18</span>
+  <span><span class="deva verse-first">समरायोद्यतश्चाभूत्पुनर्गजमुखो विभुः । प्रहस्य जघ्नतुः क्रोधात्तोत्रेणैव महाद्विपम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">2.5.21.19</span>
+  <span><span class="deva verse-first">कालनेमिर्निशुम्भश्च ह्युभौ लम्बोदरं शरैः । युगपच्चख्नतुः क्रोधादाशीविषसमैर्द्रुतम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">2.5.21.20</span>
+  <span><span class="deva verse-first">तं पीड्यमानमालोक्य वीरभद्रो महाबलः । अभ्यधावत वेगेन कोटिभूतयुतस्तथा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">2.5.21.21</span>
+  <span><span class="deva verse-first">कूष्माण्डा भैरवाश्चापि वेताला योगिनीगणाः । पिशाचा डाकिनी सङ्घा गणाश्चापि समं ययुः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">2.5.21.22</span>
+  <span><span class="deva verse-first">ततः किलकिला शब्दैः सिंहनादैः सघर्घरैः । विनादिता डमरुकैः पृथिवी समकम्पत</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">2.5.21.23</span>
+  <span><span class="deva verse-first">ततो भूताः प्रधावन्तो भक्षयन्ति स्म दानवान् । उत्पत्य पातयन्ति स्म ननृतुश्च रणाङ्गणे</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">2.5.21.24</span>
+  <span><span class="deva verse-first">एतस्मिन्नन्तरे व्यासाभूतां नन्दी गुहश्च तौ । उत्थितावाप्तसञ्ज्ञौ हि जगर्जतुरलं रणे</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">2.5.21.25</span>
+  <span><span class="deva verse-first">स नन्दी कार्तिकेयश्च समायातौ त्वरान्वितौ । जघ्नतुश्च रणे दैत्यान्निरन्तरशरव्रजैः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">2.5.21.26</span>
+  <span><span class="deva verse-first">छिन्नैर्भिन्नैर्हतैर्दैत्यैः पातितैर्भक्षितैस्तथा । व्याकुला साभवत्सेना विषण्णवदना तदा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">2.5.21.27</span>
+  <span><span class="deva verse-first">एवं नन्दी कार्तिकेयो विकटश्च प्रतापवान् । वीरभद्रो गणाश्चान्ये जगर्जुःसमरेऽधिकम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">2.5.21.28</span>
+  <span><span class="deva verse-first">निशुम्भशुम्भौ सेनान्यौ सिन्धुपुत्रस्य तौ तथा । कालनेमिर्महादैत्योऽसुराश्चान्ये पराजिताः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">2.5.21.29</span>
+  <span><span class="deva verse-first">प्रविध्वस्तां ततस्सेनां दृष्ट्वा सागरनन्दनः । रथेनातिपताकेन गणानभिययौ बली</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">2.5.21.30</span>
+  <span><span class="deva verse-first">ततः पराजिता दैत्या अप्यभूवन्महोत्सवाः । जगर्जुरधिकं व्यास समरायोद्यतास्तदा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">2.5.21.31</span>
+  <span><span class="deva verse-first">सर्वे रुद्रगणाश्चापि जगर्जुर्जयशालिनः । नन्दिकार्तिकदन्त्यास्यवीरभद्रादिका मुने</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">2.5.21.32</span>
+  <span><span class="deva verse-first">हस्त्यश्वरथसंह्रादः शङ्खभेरीरवस्तथा । अभवत्सिंहनादश्च सेनयोरुभयोस्तथा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">2.5.21.33</span>
+  <span><span class="deva verse-first">जलन्धरशरव्रातैर्नीहारपटलैरिव । द्यावापृथिव्योराच्छन्नमन्तरं समपद्यत</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">2.5.21.34</span>
+  <span><span class="deva verse-first">शैलादिं पञ्चभिर्विध्वा गणेशं पञ्चभिश्शरैः । वीरभद्रं च विंशत्या ननाद जलदस्वनः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">2.5.21.35</span>
+  <span><span class="deva verse-first">कार्तिकेयस्ततो दैत्यं शक्त्या विव्याध सत्वरम् । जलन्धरं महावीरो रुद्रपुत्रो ननाद च</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">2.5.21.36</span>
+  <span><span class="deva verse-first">स घूर्णनयनो दैत्यः शक्तिनिर्भिन्नदेहकः । पपात भूमौ त्वरितमुदतिष्ठन्महाबलः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">2.5.21.37</span>
+  <span><span class="deva verse-first">ततः क्रोधपरीतात्मा कार्तिकेयं जलन्धरः । गदया ताडयामास हृदये दैत्यपुङ्गवः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">2.5.21.38</span>
+  <span><span class="deva verse-first">गदाप्रभावं सफलं दर्शयन् शङ्करात्मजः । विधिदत्तवराद् व्यास स तूर्णं भूतलेऽपतत्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">2.5.21.39</span>
+  <span><span class="deva verse-first">तथैव नन्दी ह्यपतद्भूतले गदया हतः । महावीरोऽपि रिपुहा किञ्चिद्व्याकुलमानसः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">2.5.21.40</span>
+  <span><span class="deva verse-first">ततो गणेश्वरः क्रुद्धः स्मृत्वा शिवपदाम्बुजम् । सम्प्राप्यातिबलो दैत्यगदां परशुनाच्छिनत्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">2.5.21.41</span>
+  <span><span class="deva verse-first">वीरभद्रस्त्रिभिर्बाणैर्हृदि विव्याध दानवम् । सप्तभिश्च हयान्केतुं धनुश्छत्रं च चिच्छिदे</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">2.5.21.42</span>
+  <span><span class="deva verse-first">ततोऽतिक्रुद्धो दैत्येन्द्रः शक्तिमुद्यम्य दारुणाम् । गणेशं पातयामास रथमन्यं समारुहत्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">2.5.21.43</span>
+  <span><span class="deva verse-first">अभ्यगादथ वेगेन स दैत्येन्द्रो महाबलः । विगणय्य हृदा तं वै वीरभद्रं रुषान्वितः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">2.5.21.44</span>
+  <span><span class="deva verse-first">वीरभद्रं जघानाशु तीक्ष्णेनाशीविषेण तम् । ननाद च महावीरो दैत्यराजो जलन्धरः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">2.5.21.45</span>
+  <span><span class="deva verse-first">वीरभद्रोऽपि सङ्क्रुद्धस्सितधारेण चेषुणा । चिच्छेद तच्छरं चैव तं विव्याध महेषुणा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">2.5.21.46</span>
+  <span><span class="deva verse-first">ततस्तौ सूर्यसङ्काशौ युयुधाते परस्परम् । नानाशस्त्रैस्तथास्त्रैश्च चिरं वीरवरोत्तमौ</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">2.5.21.47</span>
+  <span><span class="deva verse-first">वीरभद्रस्ततस्तस्य हयान्बाणैरपातयत् । धनुश्चिच्छेद रथिनः पताकां चापि वेगतः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">2.5.21.48</span>
+  <span><span class="deva verse-first">अथो स दैत्यराजो हि पुप्लुवे परिघायुधः । वीरभद्रोपकण्ठं स द्रुतमाप महाबलः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">2.5.21.49</span>
+  <span><span class="deva verse-first">परिघेनातिमहता वीरभद्रं जघान ह । महाबलोऽब्धितनयो मूर्ध्नि वीरो जगर्ज च</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">2.5.21.50</span>
+  <span><span class="deva verse-first">परिघेनातिमहता भिन्नमूर्द्धा गणाधिपः । वीरभद्रः पपातोर्व्यां मुमोच रुधिरं बहु</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">2.5.21.51</span>
+  <span><span class="deva verse-first">पतितं वीरभद्रं तु दृष्ट्वा रुद्रगणा भयात् । अपागच्छन् रणं हित्वा क्रोशमाना महेश्वरम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">2.5.21.52</span>
+  <span><span class="deva verse-first">अथ कोलाहलं श्रुत्वा गणानां चन्द्रशेखरः । निजपार्श्वस्थितान् वीरानपृच्छद् गणसत्तमान्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">2.5.21.53</span>
+  <span><span class="deva verse-first">किमर्थं मद्गणानां हि महाकोलाहलोऽभवत् । विचार्यतां महावीराः शान्तिः कार्या मया ध्रुवम्</span><span class="verse-spk">शङ्करः &rarr; गणाः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">2.5.21.54</span>
+  <span><span class="deva verse-first">इति यावत्स देवेशो गणान्पप्रच्छ सादरम् । तावद्गणवरास्ते हि समायाताः प्रभुं प्रति</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">2.5.21.55</span>
+  <span><span class="deva verse-first">तान्दृष्ट्वा विकलान् रुद्रः पप्रच्छ कुशलं प्रभुः । यथावत्ते गणा वृत्तं समाचख्युश्च विस्तरात्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">2.5.21.56</span>
+  <span><span class="deva verse-first">तच्छ्रुत्वा भगवान् रुद्रो महालीलाकरः प्रभुः । अभयं दत्तवांस्तेभ्यो महोत्साहं प्रवर्द्धयन्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-20/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 20 — Sāmānyagaṇāsurayuddhavarṇanam</div></a><a class="next" href="../adhyaya-22/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 22 — Jālandharayuddhavarṇana</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
