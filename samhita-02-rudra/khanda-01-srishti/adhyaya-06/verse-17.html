@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verse 2.1.6.17 — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Rudra Saṃhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Sṛṣṭi Khaṇḍa</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 6 — Viṣṇūtpattivarṇana</a><span>&rsaquo;</span><span class="here">Verse 2.1.6.17</span>
+</div>
+<h1><span class="bl-en lang-en">Verse 2.1.6.17</span><span class="bl-mr lang-mr">श्लोक 2.1.6.17</span></h1>
+<p class="meta">Rudra Saṃhitā &middot; Adhyāya 6 — Viṣṇūtpattivarṇana &middot; <span class="deva">षष्ठोऽध्यायः — विष्णूत्पत्तिवर्णनम्</span></p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">ब्रह्मा</span> &rarr; <span class="deva">नारदः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Brahmā &rarr; Nārada</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">अनुष्टुभ्</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Anuṣṭubh</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">परिकल्प्येति तां मूर्तिमैश्वरीं शुद्धरूपिणीम् । अद्वितीयमनाद्यन्तं सर्वाभासं चिदात्मकम् । अन्तर्दधे पराख्यं यद् ब्रह्म सर्वगमव्ययम् ॥</div>
+  <div class="verse-iast">parikalpyeti tāṃ mūrtimaiśvarīṃ śuddharūpiṇīm | advitīyamanādyantaṃ sarvābhāsaṃ cidātmakam | antardadhe parākhyaṃ yad brahma sarvagamavyayam ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">परिकल्प्य इति तां मूर्तिम्-ऐश्वरीं शुद्धरूपिणीम् । अद्वितीयम्-अनाद्यन्तं सर्वाभासं चिदात्मकम् । अन्तर् दधे पराख्यं यद् ब्रह्म सर्वगम्-अव्ययम् ॥</div><div class="vig-iast">parikalpya iti tāṃ mūrtim-aiśvarīṃ śuddharūpiṇīm | advitīyam-anādyantaṃ sarvābhāsaṃ cidātmakam | antar dadhe parākhyaṃ yad brahma sarvagam-avyayam ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">परिकल्प्य इति तां मूर्तिम्-ऐश्वरीं शुद्धरूपिणीम् । अद्वितीयम्-अनाद्यन्तं सर्वाभासं चिदात्मकम् । अन्तर् दधे पराख्यं यद् ब्रह्म सर्वगम्-अव्ययम् ॥</div><div class="vig-iast">parikalpya iti tāṃ mūrtim-aiśvarīṃ śuddharūpiṇīm | advitīyam-anādyantaṃ sarvābhāsaṃ cidātmakam | antar dadhe parākhyaṃ yad brahma sarvagam-avyayam ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Having thus imagined that divine form of pure nature, the One — the secondless, without beginning or end, the shining of all, of the nature of consciousness — the supreme Brahman, all-pervading and imperishable, vanished within.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अशा प्रकारे त्या शुद्धस्वरूपिणी ईश्वरी मूर्तीची कल्पना करून, अद्वितीय, अनाद्यनंत, सर्वप्रकाशक, चिदात्मक — परम ब्रह्म, सर्वगत आणि अव्यय — आत अंतर्धान पावले.</p></div></div>
+</div>
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परिकल्प्य</span>
+    <span class="word-iast">parikalpya</span>
+  </div>
+  <div><span class="word-grammar">absolutive of √kḷp (with prefix pari)</span></div>
+  
+  <p class="word-meaning lang-en">having imagined, having conceived</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कल्पना करून</p>
+  <div class="word-usage">
+    <div class="deva">परिकल्प्य सः गच्छति ।</div>
+    <div class="usage-iast">parikalpya saḥ gacchati |</div>
+    <div class="usage-meaning lang-en">Having imagined it, he goes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कल्पना करून तो जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">thus, so</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे</p>
+  <div class="word-usage">
+    <div class="deva">धर्मो रक्षति इति वदन्ति ।</div>
+    <div class="usage-iast">dharmo rakṣati iti vadanti |</div>
+    <div class="usage-meaning lang-en">They say: dharma protects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्म रक्षण करतो असे म्हणतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">pronoun (tad), accusative singular</span></div>
+  <div class="word-form">In this verse: तां</div>
+  <p class="word-meaning lang-en">that, he, she, it</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो, ती, ते</p>
+  <div class="word-usage">
+    <div class="deva">सः गच्छति ।</div>
+    <div class="usage-iast">saḥ gacchati |</div>
+    <div class="usage-meaning lang-en">He goes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मूर्ति</span>
+    <span class="word-iast">mūrti</span>
+  </div>
+  <div><span class="word-grammar">feminine noun, accusative singular</span></div>
+  <div class="word-form">In this verse: मूर्तिम्</div>
+  <p class="word-meaning lang-en">form, image, embodiment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मूर्ती</p>
+  <div class="word-usage">
+    <div class="deva">सः मूर्तिम् वन्दते ।</div>
+    <div class="usage-iast">saḥ mūrtim vandate |</div>
+    <div class="usage-meaning lang-en">He salutes form.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो मूर्ती ला वंदन करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ऐश्वर</span>
+    <span class="word-iast">aiśvara</span>
+  </div>
+  <div><span class="word-grammar">adjective, accusative singular</span></div>
+  <div class="word-form">In this verse: ऐश्वरीं</div>
+  <p class="word-meaning lang-en">divine, lordly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऐश्वर</p>
+  <div class="word-usage">
+    <div class="deva">सः ऐश्वरीं नारीम् पश्यति ।</div>
+    <div class="usage-iast">saḥ aiśvarīṃ nārīm paśyati |</div>
+    <div class="usage-meaning lang-en">He sees a divine woman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो ऐश्वर स्त्री पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शुद्धरूपिन्</span>
+    <span class="word-iast">śuddharūpin</span>
+  </div>
+  <div><span class="word-grammar">adjective, accusative singular</span></div>
+  <div class="word-form">In this verse: शुद्धरूपिणीम्</div>
+  <p class="word-meaning lang-en">of pure form</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शुद्धरूपिणी</p>
+  <div class="word-usage">
+    <div class="deva">सः शुद्धरूपिणीम् नारीम् पश्यति ।</div>
+    <div class="usage-iast">saḥ śuddharūpiṇīm nārīm paśyati |</div>
+    <div class="usage-meaning lang-en">He sees a of pure form woman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो शुद्धरूपिणी स्त्री पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अद्वितीय</span>
+    <span class="word-iast">advitīya</span>
+  </div>
+  <div><span class="word-grammar">adjective, accusative singular</span></div>
+  <div class="word-form">In this verse: अद्वितीयम्</div>
+  <p class="word-meaning lang-en">one alone, without a second</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अद्वितीय</p>
+  <div class="word-usage">
+    <div class="deva">सः अद्वितीयम् पश्यति ।</div>
+    <div class="usage-iast">saḥ advitīyam paśyati |</div>
+    <div class="usage-meaning lang-en">He sees one alone.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो अद्वितीय पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनाद्यन्त</span>
+    <span class="word-iast">anādyanta</span>
+  </div>
+  <div><span class="word-grammar">adjective, accusative singular</span></div>
+  <div class="word-form">In this verse: अनाद्यन्तं</div>
+  <p class="word-meaning lang-en">without beginning or end</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनाद्यंत</p>
+  <div class="word-usage">
+    <div class="deva">सः अनाद्यन्तं वन्दते ।</div>
+    <div class="usage-iast">saḥ anādyantaṃ vandate |</div>
+    <div class="usage-meaning lang-en">He salutes without beginning or end.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो अनाद्यंत ला वंदन करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वाभास</span>
+    <span class="word-iast">sarvābhāsa</span>
+  </div>
+  <div><span class="word-grammar">adjective, accusative singular</span></div>
+  <div class="word-form">In this verse: सर्वाभासं</div>
+  <p class="word-meaning lang-en">the shining of all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वाभास</p>
+  <div class="word-usage">
+    <div class="deva">सः सर्वाभासं पश्यति ।</div>
+    <div class="usage-iast">saḥ sarvābhāsaṃ paśyati |</div>
+    <div class="usage-meaning lang-en">He sees the shining of all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो सर्वाभास पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चिदात्मन्</span>
+    <span class="word-iast">cidātman</span>
+  </div>
+  <div><span class="word-grammar">adjective, accusative singular</span></div>
+  <div class="word-form">In this verse: चिदात्मकम्</div>
+  <p class="word-meaning lang-en">of the nature of consciousness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चिदात्मक</p>
+  <div class="word-usage">
+    <div class="deva">चिदात्म अत्र वर्तते ।</div>
+    <div class="usage-iast">cidātma atra vartate |</div>
+    <div class="usage-meaning lang-en">of the nature of consciousness exists here.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चिदात्मक येथे आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्तर्</span>
+    <span class="word-iast">antar</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">within, inside</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत</p>
+  <div class="word-usage">
+    <div class="deva">अन्तः गृहे स वसति ।</div>
+    <div class="usage-iast">antaḥ gṛhe sa vasati |</div>
+    <div class="usage-meaning lang-en">He lives inside the house.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो घरात राहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धा</span>
+    <span class="word-iast">dhā</span>
+  </div>
+  <div><span class="word-grammar">root √dhā, perfect, 3rd person singular, ātmanepada (with prefix antar)</span></div>
+  <div class="word-form">In this verse: दधे</div>
+  <p class="word-meaning lang-en">vanished, disappeared</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अदृश्य झाला</p>
+  <div class="word-usage">
+    <div class="deva">अहं दधाति ।</div>
+    <div class="usage-iast">ahaṃ dadhāti |</div>
+    <div class="usage-meaning lang-en">I place.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी ठेवणे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पराख्य</span>
+    <span class="word-iast">parākhya</span>
+  </div>
+  <div><span class="word-grammar">adjective, accusative singular</span></div>
+  <div class="word-form">In this verse: पराख्यं</div>
+  <p class="word-meaning lang-en">called supreme</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पराख्य</p>
+  <div class="word-usage">
+    <div class="deva">सः पराख्यं वन्दते ।</div>
+    <div class="usage-iast">saḥ parākhyaṃ vandate |</div>
+    <div class="usage-meaning lang-en">He salutes called supreme.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो पराख्य ला वंदन करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यद्</span>
+    <span class="word-iast">yad</span>
+  </div>
+  <div><span class="word-grammar">pronoun</span></div>
+  
+  <p class="word-meaning lang-en">which, who, what</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो, जी, जे</p>
+  <div class="word-usage">
+    <div class="deva">यद् अत्र अस्ति ।</div>
+    <div class="usage-iast">yad atra asti |</div>
+    <div class="usage-meaning lang-en">which is here.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो येथे आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्म</span>
+    <span class="word-iast">brahma</span>
+  </div>
+  <div><span class="word-grammar">neuter noun</span></div>
+  
+  <p class="word-meaning lang-en">Brahman, the Absolute</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म, परमतत्त्व</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्म अत्र वर्तते ।</div>
+    <div class="usage-iast">brahma atra vartate |</div>
+    <div class="usage-meaning lang-en">Brahman exists here.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म येथे आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वग</span>
+    <span class="word-iast">sarvaga</span>
+  </div>
+  <div><span class="word-grammar">adjective, accusative singular</span></div>
+  <div class="word-form">In this verse: सर्वगम्</div>
+  <p class="word-meaning lang-en">all-pervading</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वग</p>
+  <div class="word-usage">
+    <div class="deva">सः सर्वगम् पश्यति ।</div>
+    <div class="usage-iast">saḥ sarvagam paśyati |</div>
+    <div class="usage-meaning lang-en">He sees all-pervading.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो सर्वग पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अव्यय</span>
+    <span class="word-iast">avyaya</span>
+  </div>
+  <div><span class="word-grammar">adjective, accusative singular</span></div>
+  <div class="word-form">In this verse: अव्ययम्</div>
+  <p class="word-meaning lang-en">imperishable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अव्यय</p>
+  <div class="word-usage">
+    <div class="deva">सः अव्ययम् वन्दते ।</div>
+    <div class="usage-iast">saḥ avyayam vandate |</div>
+    <div class="usage-meaning lang-en">He salutes imperishable.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो अव्यय ला वंदन करतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The form is imagined, and then the formless withdraws within it: the supreme Brahman vanishes inward, leaving the form to be the world. The hidden One acts through the manifest form.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रूपाची कल्पना केली जाते आणि मग निराकार त्यात आत लपतो: परम ब्रह्म आत अंतर्धान पावते आणि रूप जग बनते. लपलेले एक प्रकट रूपातून कार्य करते.</p></div>
+
+
+<div class="pagenav"><a href="verse-16.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 2.1.6.16</div></a><a class="next" href="verse-18.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 2.1.6.18</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

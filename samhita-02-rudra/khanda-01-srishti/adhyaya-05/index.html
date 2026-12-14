@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 5 — Nāradapraśnavarṇana — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Rudra Saṃhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Sṛṣṭi Khaṇḍa</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 5 — Nāradapraśnavarṇana</a><span>&rsaquo;</span><span class="here">Adhyāya 5 — Nāradapraśnavarṇana</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 5 — Nāradapraśnavarṇana</span><span class="bl-mr lang-mr">पञ्चमोऽध्यायः — नारदप्रश्नवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">पञ्चमोऽध्यायः — नारदप्रश्नवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Nārada goes to Kāśī and questions Brahmā</span><span class="bl-mr lang-mr">नारद काशीला जातात आणि ब्रह्मदेवाला प्रश्न विचारतात</span> &middot; <span class="bl-en lang-en">35 verses</span><span class="bl-mr lang-mr">35 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The fifth adhyāya follows Nārada after the disappearance of Viṣṇu. Wandering the earth in devotion, he is met by two of Śiva’s gaṇas whom he had once cursed; their humble plea and his gracious answer show how even a sage’s curse carries its own release. Nārada’s pilgrimage then leads him to Kāśī, the city beloved of Śiva, and on to Brahmaloka, where the long question that opens the Sṛṣṭi Khaṇḍa is put to Brahmā: who is Śiva, how did creation begin, and how is he to be worshipped?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पाचवा अध्याय विष्णूंच्या अंतर्धानानंतर नारदांचे अनुसरण करतो. भक्तीने पृथ्वीवर फिरत असताना त्यांना शिवाचे दोन गण भेटतात, ज्यांना त्यांनी एकदा शाप दिला होता; त्यांची नम्र विनवणी आणि नारदांचे कृपाळू उत्तर दाखवते की ऋषींच्या शापातही त्याची मुक्ती असते. मग नारदांची यात्रा त्यांना शिवप्रिय काशी नगरीत आणि पुढे ब्रह्मलोकात घेऊन जाते, जेथे सृष्टिखण्ड उघडणारा मोठा प्रश्न ब्रह्मदेवाला विचारला जातो: शिव कोण आहेत, सृष्टि कशी सुरू झाली आणि त्यांची पूजा कशी करावी?</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the sanskritdocuments.org ITRANS text, with anusvāra rendered as the homorganic class nasal before stops (e.g. शङ्करः, सञ्ज्ञा); the reading is identical. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Nārada’s pilgrimage to Śiva’s liṅgas</span><span class="bl-mr lang-mr">शिवलिंगांकडे नारदांची यात्रा</span></li><li><span class="bl-en lang-en">The two gaṇas and Nārada’s curse</span><span class="bl-mr lang-mr">दोन गण आणि नारदांचा शाप</span></li><li><span class="bl-en lang-en">Release from the curse foretold</span><span class="bl-mr lang-mr">शापमुक्तीचे भाकीत</span></li><li><span class="bl-en lang-en">Kāśī, the city beloved of Śiva</span><span class="bl-mr lang-mr">शिवप्रिय काशी नगरी</span></li><li><span class="bl-en lang-en">Nārada’s questions to Brahmā</span><span class="bl-mr lang-mr">ब्रह्मदेवाला नारदांचे प्रश्न</span></li><li><span class="bl-en lang-en">Śiva beyond guṇa and yet with guṇa</span><span class="bl-mr lang-mr">निर्गुण असूनही सगुण शिव</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 35 verses</a></li></ul><p class="meta"><a href="../../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">2.1.5.1</span>
+  <span><span class="deva verse-first">अन्तर्हिते हरौ विप्रा नारदो मुनिसत्तमः । विचचार महीं पश्यन् शिवलिङ्गानि भक्तितः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">2.1.5.2</span>
+  <span><span class="deva verse-first">पृथिव्या अटनं कृत्वा शिवरूपाण्यनेकशः । ददर्श प्रीतितो विप्रा भुक्तिमुक्तिप्रदानि सः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">2.1.5.3</span>
+  <span><span class="deva verse-first">अथ तं विचरन्तं कौ नारदं दिव्यदर्शनम् । ज्ञात्वा शम्भुगणौ तौ तु सुचित्तमुपजग्मतुः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">2.1.5.4</span>
+  <span><span class="deva verse-first">शिरसा सुप्रणम्याशु गणावूचतुरादरात् । गृहीत्वा चरणौ तस्य शापोद्धारेच्छया च तौ ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">2.1.5.5</span>
+  <span><span class="deva verse-first">ब्रह्मपुत्र सुरर्षे हि शृणु प्रीत्यावयोर्वचः । तवापराधकर्तारावावां विप्रौ न वस्तुतः ॥</span><span class="verse-spk">शिवगणौ &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">2.1.5.6</span>
+  <span><span class="deva verse-first">आवां हरगणौ विप्र तवागस्कारिणौ मुने । स्वयम्वरे राजपुत्र्या मायामोहितचेतसा ॥</span><span class="verse-spk">शिवगणौ &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">2.1.5.7</span>
+  <span><span class="deva verse-first">त्वया दत्तश्च नौ शापः परेशप्रेरितेन ह । ज्ञात्वा कुसमयं तत्र मौनमेव हि जीवनम् ॥</span><span class="verse-spk">शिवगणौ &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">2.1.5.8</span>
+  <span><span class="deva verse-first">स्वकर्मणः फलं प्राप्तं कस्यापि न हि दूषणम् । सुप्रसन्नो भव विभो कुर्वनुग्रहमद्य नौ ॥</span><span class="verse-spk">शिवगणौ &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">2.1.5.9</span>
+  <span><span class="deva verse-first">वच आकर्ण्य गणयोरिति भक्त्युक्तमादरात् । प्रत्युवाच मुनिः प्रीत्या पश्चात्तापमवाप्य सः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">2.1.5.10</span>
+  <span><span class="deva verse-first">शृणुतं मे महादेवगणौ मान्यतमौ सताम् । वचनं सुखदं मोहनिर्मुक्तं च यथार्थकम् ॥</span><span class="verse-spk">नारदः &rarr; शिवगणौ</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">2.1.5.11</span>
+  <span><span class="deva verse-first">पुरा मम मतिर्भ्रष्टासीच्छिवेच्छावशाद् ध्रुवम् । सर्वथा मोहमापन्नः शप्तवान्वां कुशेमुषिः ॥</span><span class="verse-spk">नारदः &rarr; शिवगणौ</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">2.1.5.12</span>
+  <span><span class="deva verse-first">यदुक्तं तत्तथा भावि तथापि शृणुतां गणौ । शापोद्धारमहं वच्मि क्षमेथामघमद्य मे ॥</span><span class="verse-spk">नारदः &rarr; शिवगणौ</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">2.1.5.13</span>
+  <span><span class="deva verse-first">वीर्यान्मुनिवरस्याप्त्वा राक्षसेशत्वमादिशम् । स्यातां विभवसंयुक्तौ बलिनौ सुप्रतापिनौ ॥</span><span class="verse-spk">नारदः &rarr; शिवगणौ</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">2.1.5.14</span>
+  <span><span class="deva verse-first">सर्वब्रह्माण्डराजानौ शिवभक्तौ जितेन्द्रियौ । शिवापरतनोर्मृत्युं प्राप्य स्वं पदमाप्स्यथः ॥</span><span class="verse-spk">नारदः &rarr; शिवगणौ</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">2.1.5.15</span>
+  <span><span class="deva verse-first">इत्याकर्ण्य मुनेर्वाक्यं नारदस्य महात्मनः । उभौ हरगणौ प्रीतौ स्वं पदं जग्मतुर्मुदा ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">2.1.5.16</span>
+  <span><span class="deva verse-first">नारदोऽपि परं प्रीतो ध्यायन् शिवमनन्यधीः । विचचार महीं पश्यन् शिवतीर्थान्यभीक्ष्णशः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">2.1.5.17</span>
+  <span><span class="deva verse-first">काशीं प्राप्याथ स मुनिः सर्वोपरिविराजिताम् । शिवप्रियां शम्भुसुखप्रदां शम्भुस्वरूपिणीम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">2.1.5.18</span>
+  <span><span class="deva verse-first">दृष्ट्वा काशीं कृतार्थोऽभूत्काशीनाथं ददर्श ह । आनर्च परमप्रीत्या परमानन्दसंयुतः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">2.1.5.19</span>
+  <span><span class="deva verse-first">समुदः सेव्य तां काशीं कृतार्थो मुनिसत्तमः । नमन्संवर्णयन्भक्त्या संस्मरन्प्रेमविह्वलः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">2.1.5.20</span>
+  <span><span class="deva verse-first">ब्रह्मलोकं जगामाथ शिवस्मरणसन्मतिः । शिवतत्त्वं विशेषेण ज्ञातुमिच्छुः स नारदः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">2.1.5.21</span>
+  <span><span class="deva verse-first">नत्वा तत्र विधिं भक्त्या स्तुत्वा च विविधैस्तवैः । पप्रच्छ शिवसत्तत्त्वं शिवसंयुक्तमानसः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">2.1.5.22</span>
+  <span><span class="deva verse-first">ब्रह्मन्ब्रह्मस्वरूपज्ञ पितामह जगत्प्रभो । त्वत्प्रसादान्मया सर्वं विष्णोर्माहात्म्यमुत्तमम् ॥</span><span class="verse-spk">नारदः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">2.1.5.23</span>
+  <span><span class="deva verse-first">भक्तिमार्गं ज्ञानमार्गं तपोमार्गं सुदुस्तरम् । दानमार्गं च तीर्थानां मार्गं च श्रुतवानहम् ॥</span><span class="verse-spk">नारदः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">2.1.5.24</span>
+  <span><span class="deva verse-first">न ज्ञातं शिवतत्त्वं च पूजाविधिमतः क्रमात् । चरित्रं विविधं तस्य निवेदय मम प्रभो ॥</span><span class="verse-spk">नारदः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">2.1.5.25</span>
+  <span><span class="deva verse-first">निर्गुणोऽपि शिवस्तात सगुणः शङ्करः कथम् । शिवतत्त्वं न जानामि मोहितः शिवमायया ॥</span><span class="verse-spk">नारदः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">2.1.5.26</span>
+  <span><span class="deva verse-first">सृष्टेः पूर्वं कथं शम्भुः स्वरूपेण प्रतिष्ठितः । सृष्टिमध्ये स हि कथं क्रीडन्संवर्तते प्रभुः ॥</span><span class="verse-spk">नारदः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">2.1.5.27</span>
+  <span><span class="deva verse-first">तदन्ते च कथं देवः स तिष्ठति महेश्वरः । कथं प्रसन्नतां याति शङ्करो लोकशङ्करः ॥</span><span class="verse-spk">नारदः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">2.1.5.28</span>
+  <span><span class="deva verse-first">सन्तुष्टश्च स्वभक्तेभ्यः परेभ्यश्च महेश्वरः । किं फलं यच्छति विधे तत्सर्वं कथयस्व मे ॥</span><span class="verse-spk">नारदः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">2.1.5.29</span>
+  <span><span class="deva verse-first">सद्यः प्रसन्नो भगवान्भवतीत्यनुसंश्रुतम् । भक्तप्रयासं स महान्न पश्यति दयापरः ॥</span><span class="verse-spk">नारदः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">2.1.5.30</span>
+  <span><span class="deva verse-first">ब्रह्मा विष्णुर्महेशश्च त्रयो देवाः शिवांशजाः । महेशस्तत्र पूर्णांशः स्वयमेव शिवः परः ॥</span><span class="verse-spk">नारदः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">2.1.5.31</span>
+  <span><span class="deva verse-first">तस्याविर्भावमाख्याहि चरितानि विशेषतः । उमाविर्भावमाख्याहि तद्विवाहं तथा विभो ॥</span><span class="verse-spk">नारदः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">2.1.5.32</span>
+  <span><span class="deva verse-first">तद्गार्हस्थ्यं विशेषेण तथा लीलाः परा अपि । एतत्सर्वं तथान्यच्च कथनीयं त्वयानघ ॥</span><span class="verse-spk">नारदः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">2.1.5.33</span>
+  <span><span class="deva verse-first">तदुत्पत्तिं विवाहं च शिवायास्तु विशेषतः । प्रब्रूहि मे प्रजानाथ गुहजन्म तथैव च ॥</span><span class="verse-spk">नारदः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">2.1.5.34</span>
+  <span><span class="deva verse-first">बहुभ्यश्च श्रुतं पूर्वं न तृप्तोऽस्मि जगत्प्रभो । अतस्त्वां शरणं प्राप्तः कृपां कुरु ममोपरि ॥</span><span class="verse-spk">नारदः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">2.1.5.35</span>
+  <span><span class="deva verse-first">इति श्रुत्वा वचस्तस्य नारदस्याङ्गजस्य हि । उवाच वचनं तत्र ब्रह्मा लोकपितामहः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-04/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 4 — Nāradāya Viṣṇūpadeśavarṇana</div></a><a class="next" href="../adhyaya-06/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 6 — Viṣṇūtpattivarṇana</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
