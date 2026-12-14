@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verse 1.18.155 — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Vidyeśvara Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 18 — Śivaliṅgamāhātmyavarṇana</a><span>&rsaquo;</span><span class="here">Verse 1.18.155</span>
+</div>
+<h1><span class="bl-en lang-en">Verse 1.18.155</span><span class="bl-mr lang-mr">श्लोक 1.18.155</span></h1>
+<p class="meta">Vidyeśvara Saṁhitā &middot; Adhyāya 18 — Śivaliṅgamāhātmyavarṇana &middot; <span class="deva">अष्टादशोऽध्यायः — शिवलिङ्गमाहात्म्यवर्णनम्</span></p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">सूतः</span> &rarr; <span class="deva">ऋषयः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Sūta &rarr; Ṛṣayaḥ</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">अनुष्टुभ्</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Anuṣṭubh</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">पञ्चाक्षरेण जप्तं च तोयमन्नं विदुः सुखम् । अथवाहुर्दरिद्रस्य भिक्षान्नं ज्ञानदं भवेत्</div>
+  <div class="verse-iast">pañcākṣareṇa japtaṁ ca toyamannaṁ viduḥ sukham | athavāhurdaridrasya bhikṣānnaṁ jñānadaṁ bhavet</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">पञ्चाक्षरेण जप्त-अं च तोय-मन्-नं विदुः सुखम् । अथवा-हुः-दरिद्रस्-य भिक्षान्-नं ज्ञानदं भवेत् ॥</div><div class="vig-iast">pañcākṣareṇa japta-aṁ ca toya-man-naṁ viduḥ sukham | athavā-huḥ-daridras-ya bhikṣān-naṁ jñānadaṁ bhavet ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">पञ्चाक्षरेण च तोय-मन्-नं विदुः सुखम् अथवा-हुः-दरिद्रस्-य भिक्षान्-नं ज्ञानदं भवेत् जप्त-अं ॥</div><div class="vig-iast">pañcākṣareṇa ca toya-man-naṁ viduḥ sukham athavā-huḥ-daridras-ya bhikṣān-naṁ jñānadaṁ bhavet japta-aṁ ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Water and food muttered over with the five-syllabled mantra are known as happiness. Or, they say, the alms-food of the poor gives knowledge.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पंचाक्षर मंत्राने जपलेले जल आणि अन्न सुख म्हणून ओळखले जाते. किंवा, दरिद्र्याचे भिक्षान्न ज्ञान देते, असे म्हणतात.</p></div></div>
+</div>
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पञ्चाक्षर</span>
+    <span class="word-iast">pañcākṣara</span>
+  </div>
+  <div><span class="word-grammar">n. noun (compound: pañcan &#x27;five&#x27; + akṣara &#x27;syllable&#x27;), nom./acc. sg. n. (sandhi: pañcākṣaram + idam → pañcākṣaramidam)</span></div>
+  <div class="word-form">In this verse: पञ्चाक्षरेण</div>
+  <p class="word-meaning lang-en">the five-syllabled (hymn), the five letters</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पंचाक्षर</p>
+  <div class="word-usage">
+    <div class="deva">पञ्चाक्षरं जपतः चित्तं शुध्यति।</div>
+    <div class="usage-iast">pañcākṣaraṁ japataḥ cittaṁ śudhyati।</div>
+    <div class="usage-meaning lang-en">The mind of one who chants the five syllables is purified.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पंचाक्षर जपणाऱ्याचे चित्त शुद्ध होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जप्</span>
+    <span class="word-iast">jap</span>
+  </div>
+  <div><span class="word-grammar">verb, root √jap; </span></div>
+  <div class="word-form">In this verse: जप्त</div>
+  <p class="word-meaning lang-en">to mutter, to repeat (a mantra)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जप करणे</p>
+  <div class="word-usage">
+    <div class="deva">सः जप्त।</div>
+    <div class="usage-iast">saḥ japta |</div>
+    <div class="usage-meaning lang-en">He mutters.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो जप करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अ</span>
+    <span class="word-iast">a</span>
+  </div>
+  <div><span class="word-grammar">indeclinable; negative prefix (nañ-samāsa)</span></div>
+  <div class="word-form">In this verse: अं</div>
+  <p class="word-meaning lang-en">not, non-, un- — the prefix of negation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नकारार्थी उपसर्ग (अ-, अन्-)</p>
+  <div class="word-usage">
+    <div class="deva">अधर्मः धर्मस्य अभावः इति उच्यते।</div>
+    <div class="usage-iast">adharmaḥ dharmasya abhāvaḥ iti ucyate.</div>
+    <div class="usage-meaning lang-en">Adharma is said to be the absence of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अधर्म म्हणजे धर्माचा अभाव, असे म्हटले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">रामः कृष्णः च गच्छतः।</div>
+    <div class="usage-iast">rāmaḥ kṛṣṇaḥ ca gacchataḥ.</div>
+    <div class="usage-meaning lang-en">Rama and Krishna go.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम आणि कृष्ण जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तोय</span>
+    <span class="word-iast">toya</span>
+  </div>
+  <div><span class="word-grammar">n. noun, stem (in compound)</span></div>
+  
+  <p class="word-meaning lang-en">water</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाणी</p>
+  <div class="word-usage">
+    <div class="deva">तोयेन क्षेत्रं सिच्यते।</div>
+    <div class="usage-iast">toyena kṣetraṃ sicyate।</div>
+    <div class="usage-meaning lang-en">The field is watered with water.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाण्याने शेत भिजवले जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मन्</span>
+    <span class="word-iast">man</span>
+  </div>
+  <div><span class="word-grammar">verb, root √मन् (to think), present 1st person singular (ātmanepada)</span></div>
+  
+  <p class="word-meaning lang-en">I think, I consider</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला वाटते</p>
+  <div class="word-usage">
+    <div class="deva">अहं त्वां मित्रं मन्ये।</div>
+    <div class="usage-iast">ahaṁ tvāṁ mitraṁ manye.</div>
+    <div class="usage-meaning lang-en">I consider you a friend.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी तुला मित्र मानतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नं</span>
+    <span class="word-iast">naṃ</span>
+  </div>
+  <div><span class="word-grammar">bīja mantra (indeclinable)</span></div>
+  
+  <p class="word-meaning lang-en">seed syllable (bīja)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बीजाक्षर</p>
+  <div class="word-usage">
+    <div class="deva">नं इति बीज-मन्त्रः ।</div>
+    <div class="usage-iast">naṃ iti bīja-mantraḥ /</div>
+    <div class="usage-meaning lang-en">नं is a seed mantra.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नं हे बीजाक्षर आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विदुः</span>
+    <span class="word-iast">viduḥ</span>
+  </div>
+  <div><span class="word-grammar">verb, root √विद्, perfect 3rd person plural</span></div>
+  
+  <p class="word-meaning lang-en">they know</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते जाणतात</p>
+  <div class="word-usage">
+    <div class="deva">ये विदुर्यान्ति ते परम्।</div>
+    <div class="usage-iast">ye vidur yānti te param.</div>
+    <div class="usage-meaning lang-en">Those who know attain the Supreme.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे जाणतात ते परमाला प्राप्त होतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुखम्</span>
+    <span class="word-iast">sukham</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">pleasure, happiness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुख</p>
+  <div class="word-usage">
+    <div class="deva">सुखं दुःखं च चक्रवत् परिवर्तते।</div>
+    <div class="usage-iast">sukhaṁ duḥkhaṁ ca cakravat parivartate.</div>
+    <div class="usage-meaning lang-en">Pleasure and pain turn like a wheel.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुख आणि दुःख चाकाप्रमाणे फिरतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अथवा</span>
+    <span class="word-iast">athavā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">or, alternatively</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अथवा</p>
+  <div class="word-usage">
+    <div class="deva">अथवा वनं गच्छ।</div>
+    <div class="usage-iast">athavā vanaṁ gaccha.</div>
+    <div class="usage-meaning lang-en">Or go to the forest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अथवा वनात जा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हु</span>
+    <span class="word-iast">hu</span>
+  </div>
+  <div><span class="word-grammar">3rd person singular optative, parasmaipada, √hu</span></div>
+  <div class="word-form">In this verse: हुः</div>
+  <p class="word-meaning lang-en">may he offer (into fire)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होम करो</p>
+  <div class="word-usage">
+    <div class="deva">अग्नौ घृतं जुहुयात्।</div>
+    <div class="usage-iast">agnau ghṛtaṃ juhuyāt.</div>
+    <div class="usage-meaning lang-en">May he offer ghee into the fire.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याने अग्नीत तूप अर्पण करावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दरिद्र</span>
+    <span class="word-iast">daridra</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · stem form (in compound)</span></div>
+  <div class="word-form">In this verse: दरिद्रस्</div>
+  <p class="word-meaning lang-en">poverty, indigence — the &#x27;eight poverties&#x27; are eight kinds of lack (of wealth, knowledge, virtue, etc.)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दारिद्र्य — गरिबी; अष्टविध दारिद्र्य म्हणजे आठ प्रकारची उणीव</p>
+  <div class="word-usage">
+    <div class="deva">दरिद्रता दुःखस्य कारणम् अस्ति।</div>
+    <div class="usage-iast">daridratā duḥkhasya kāraṇam asti.</div>
+    <div class="usage-meaning lang-en">Poverty is a cause of suffering.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दारिद्र्य दुःखाचे कारण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">य</span>
+    <span class="word-iast">ya</span>
+  </div>
+  <div><span class="word-grammar">seed syllable (bīja) element; one of the eight mātṛkā letters</span></div>
+  
+  <p class="word-meaning lang-en">the seed syllable &#x27;ya&#x27;</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बीजाक्षर &#x27;य&#x27;</p>
+  <div class="word-usage">
+    <div class="deva">यकारः मन्त्रे बीजम्।</div>
+    <div class="usage-iast">yakāraḥ mantre bījam।</div>
+    <div class="usage-meaning lang-en">The syllable &#x27;ya&#x27; is a seed in the mantra.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;य&#x27; हे अक्षर मंत्रात बीज आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भिक्ष</span>
+    <span class="word-iast">bhikṣa</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: भिक्षान्</div>
+  <p class="word-meaning lang-en">begged food, alms</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भिक्षा, मागून मिळालेले अन्न</p>
+  <div class="word-usage">
+    <div class="deva">भिक्षः यतेः जीवनम्।</div>
+    <div class="usage-iast">bhikṣaḥ yateḥ jīvanam.</div>
+    <div class="usage-meaning lang-en">Begged food is the ascetic&#x27;s livelihood.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भिक्षा हे यतीचे जीवन आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञानदा</span>
+    <span class="word-iast">jñānadā</span>
+  </div>
+  <div><span class="word-grammar">f. noun; tatpuruṣa: jñāna (knowledge) + dā (giver)</span></div>
+  <div class="word-form">In this verse: ज्ञानदं</div>
+  <p class="word-meaning lang-en">giver of knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानदा</p>
+  <div class="word-usage">
+    <div class="deva">गुरुः ज्ञानदो मन्यते।</div>
+    <div class="usage-iast">guruḥ jñānado manyate.</div>
+    <div class="usage-meaning lang-en">The guru is deemed the giver of knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरु ज्ञानदा मानला जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवेत्</span>
+    <span class="word-iast">bhavet</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular · optative (vidhiliṅ) active of √भू (&#x27;to be, become&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">may become, becomes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होवो, होईल</p>
+  <div class="word-usage">
+    <div class="deva">सः विद्वान् भवेत्।</div>
+    <div class="usage-iast">saḥ vidvān bhavet.</div>
+    <div class="usage-meaning lang-en">May he become learned.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो विद्वान होवो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Food and water blessed by the five-syllabled mantra are happiness itself — or, as they say, the poor man&#x27;s alms-food gives knowledge. Blessing turns need into gift.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पंचाक्षर मंत्राने जपलेले जल आणि अन्न हेच सुख आहे — किंवा, दरिद्र्याचे भिक्षान्न ज्ञान देते, असे म्हणतात. आशीर्वाद गरजेचे देणगीत रूपांतर करतो.</p></div>
+
+
+<div class="pagenav"><a href="verse-154.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 1.18.154</div></a><a class="next" href="verse-156.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 1.18.156</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
