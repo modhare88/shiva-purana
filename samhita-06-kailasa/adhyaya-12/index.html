@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 12 — The Rite of Saṁnyāsa — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Kailāsa Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 12 — The Rite of Saṁnyāsa</a><span>&rsaquo;</span><span class="here">Adhyāya 12 — The Rite of Saṁnyāsa</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 12 — The Rite of Saṁnyāsa</span><span class="bl-mr lang-mr">द्वादशोऽध्यायः — संन्यासविधिवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">द्वादशोऽध्यायः — संन्यासविधिवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Subrahmaṇya proclaims Śiva the meaning of the praṇava, describes Sadāśiva, and lays down the renunciation rite: the eightfold nandīśrāddha, piṇḍas, shaving, giving away of goods, and the opening mantras</span><span class="bl-mr lang-mr">सुब्रह्मण्य शिव हेच प्रणवाचे अर्थ असल्याचे घोषित करतात, सदाशिवांचे वर्णन करतात आणि संन्यासविधी सांगतात: अष्टविध नान्दीश्राद्ध, पिण्डदान, क्षौर, द्रव्यदान व आरंभीचे मंत्र</span> &middot; <span class="bl-en lang-en">98 verses</span><span class="bl-mr lang-mr">98 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The twelfth chapter is titled in the ITRANS text heading and colophon saṁnyāsa-vidhi-varṇana, &#x27;the account of the rite of renunciation&#x27;; the census&#x27;s descriptive title &#x27;Praṇava-artha / Śiva-tattva&#x27; names its opening doctrine rather than its rite, and the ITRANS text title is followed here. Subrahmaṇya, who began teaching Vāmadeva in the previous chapter, first swears that Śiva is the meaning of the praṇava, describes the partless Lord and his Sadāśiva form with Manonmanī, and then turns to the order of teaching: varṇa-āśrama dharma, freedom from the three debts, vānaprastha discipline, and renunciation of all karma for the worship of knowledge. The bulk of the chapter is the practical rite — approaching the guru, the twelve-day milk vow, the eightfold nandīśrāddha with its paired brāhmaṇas, formulae of choosing, foot-water, seats, food offerings ending &#x27;not mine&#x27;, the piṇḍas at five places, dakṣiṇā and dismissal, eating with one&#x27;s people, next day&#x27;s shaving, giving away all goods, choosing the place, and the opening recitations of Vedic incipits and praṇava-first oblations of parched grain, milk, curds and ghee. It ends with three prāṇāyāmas, mid-rite; chapter 13 continues the same renunciation sequence from midday worship of Gajānana. The varṇa teaching of verses 21–23, including the exclusion of śūdras from Śruti, is translated as printed and flagged plainly in the verse notes.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>बाराव्या अध्यायाला ITRANS शीर्षक व पुष्पिकेत संन्यासविधिवर्णन असे नाव आहे; गणनेचे वर्णनात्मक शीर्षक &#x27;प्रणवार्थ / शिवतत्त्व&#x27; हे त्याच्या विधीऐवजी आरंभीच्या सिद्धांताला नाव देते आणि येथे ITRANS शीर्षकच घेतले आहे. मागील अध्यायात वामदेवांना उपदेश सुरू केलेले सुब्रह्मण्य प्रथम शिव हेच प्रणवार्थ असल्याची शपथ घेतात, निष्कल प्रभू व मनोन्मनीसह सदाशिवरूप वर्णन करतात आणि मग उपदेशक्रमाकडे वळतात: वर्णाश्रमधर्म, ऋणत्रयमुक्ती, वानप्रस्थशिस्त आणि ज्ञानपूजेसाठी सर्वकर्मसंन्यास. अध्यायाचा मोठा भाग व्यावहारिक विधी आहे — गुरूकडे जाणे, द्वादशाह पयोव्रत, युग्म ब्राह्मणांसह अष्टविध नान्दीश्राद्ध, वरणाचे मंत्र, पाद्य, आसने, &#x27;न मम&#x27;ने संपणारे अन्नदान, पञ्चस्थानांत पिण्ड, दक्षिणा व विसर्जन, स्वजनांसह भोजन, दुसऱ्या दिवशी क्षौर, सर्व द्रव्यदान, स्थाननिवड आणि वेदादींच्या आरंभांचे व प्रणवाद्य सक्तु-पयो-दधि-घृतप्राशनाचे पठण. तो प्राणायामत्रयाने विधीच्या मध्यात संपतो; अध्याय १३ हाच संन्यासक्रम मध्याह्न गजाननपूजेपासून पुढे नेतो. श्लोक २१–२३ मधील वर्णउपदेश, शूद्रांचे श्रुतिबहिष्करण धरून, छापल्याप्रमाणे अनुवादित असून श्लोकटीपांत स्पष्ट नोंदवला आहे.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident print/OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Subrahmaṇya praises Vāmadeva and speaks for the world&#x27;s good</span><span class="bl-mr lang-mr">सुब्रह्मण्य वामदेवांना गौरवून लोककल्याणासाठी बोलतात</span></li><li><span class="bl-en lang-en">People deluded by many śāstras do not know the praṇava&#x27;s meaning</span><span class="bl-mr lang-mr">नाना शास्त्रांनी मोहित लोक प्रणवार्थ जाणत नाहीत</span></li><li><span class="bl-en lang-en">The oath: Śiva is the praṇava&#x27;s meaning in Śruti, Smṛti, Purāṇa, Āgama</span><span class="bl-mr lang-mr">शपथ: श्रुती-स्मृती-पुराण-आगमांत शिव हेच प्रणवार्थ</span></li><li><span class="bl-en lang-en">From him the world is born; he is born from nothing; by his light all shines</span><span class="bl-mr lang-mr">त्यांच्यापासून जग उत्पन्न; ते कशापासूनही नाही; त्यांच्या भासाने सर्व भासते</span></li><li><span class="bl-en lang-en">His supreme Śakti, nirguṇā and partless; his threefold form</span><span class="bl-mr lang-mr">त्यांची परा शक्ती निर्गुणा व निष्कला; त्रिविध रूप</span></li><li><span class="bl-en lang-en">Sadāśiva: five faces, ten arms, fifteen eyes, Manonmanī on the left</span><span class="bl-mr lang-mr">सदाशिव: पञ्चवक्त्र, दशभुज, त्रिपञ्चनयन, वामभागी मनोन्मनी</span></li><li><span class="bl-en lang-en">The sixfold meanings of the praṇava to be expounded</span><span class="bl-mr lang-mr">प्रणवाचे षड्विध अर्थ वर्णन करायचे आहेत</span></li><li><span class="bl-en lang-en">Varṇa-āśrama dharma and the three debts</span><span class="bl-mr lang-mr">वर्णाश्रमधर्म व ऋणत्रय</span></li><li><span class="bl-en lang-en">Vānaprastha discipline, yoga, renunciation of all karma</span><span class="bl-mr lang-mr">वानप्रस्थशिस्त, योग, सर्वकर्मसंन्यास</span></li><li><span class="bl-en lang-en">Approaching the guru: &quot;the guru is Śiva, Śiva is the guru&quot;</span><span class="bl-mr lang-mr">गुरूकडे जाणे: &quot;गुरू म्हणजे शिव, शिव म्हणजे गुरू&quot;</span></li><li><span class="bl-en lang-en">The eightfold nandīśrāddha: deities of each śrāddha named</span><span class="bl-mr lang-mr">अष्टविध नान्दीश्राद्ध: प्रत्येक श्राद्धाच्या देवता</span></li><li><span class="bl-en lang-en">Praise of the dust of brāhmaṇas&#x27; feet</span><span class="bl-mr lang-mr">ब्राह्मणपादरेणूंची स्तुती</span></li><li><span class="bl-en lang-en">Varaṇa, maṇḍalas, foot-water, seats, food offerings, &quot;not mine&quot;</span><span class="bl-mr lang-mr">वरण, मण्डले, पाद्य, आसने, अन्नदान, &quot;न मम&quot;</span></li><li><span class="bl-en lang-en">Piṇḍas at the five places, dakṣiṇā, dismissal, eating with kin</span><span class="bl-mr lang-mr">पञ्चस्थानांत पिण्ड, दक्षिणा, विसर्जन, स्वजनांसह भोजन</span></li><li><span class="bl-en lang-en">Next day: shaving, bhasma, giving away all goods</span><span class="bl-mr lang-mr">दुसरा दिवस: क्षौर, भस्म, सर्व द्रव्यदान</span></li><li><span class="bl-en lang-en">Choosing the place; Vedic incipits and praṇava-first oblations</span><span class="bl-mr lang-mr">स्थाननिवड; वेदादी आरंभ व प्रणवाद्य प्राशन</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 92 verses</a></li><li><a href="verse-44.html"><span class="deva">वंशस्थ</span> &middot; Vaṁśastha &mdash; 12 × 4 &middot; 2 verses</a></li><li><a href="verse-91.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 6 &middot; 1 verse</a></li><li>Held &mdash; no pill yet &middot; 3 verses</li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">6.12.1</span>
+  <span><span class="deva verse-first">साधुसाधु महाभाग वामदेव मुनीश्वर । त्वमतीव शिवे भक्तः शिवज्ञानवतां वरः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">6.12.2</span>
+  <span><span class="deva verse-first">त्वया त्वविदितं किञ्चिन्नास्ति लोकेषु कुत्रचित् । तथापि तव वक्ष्यामि लोकानुग्रहकारिणः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">6.12.3</span>
+  <span><span class="deva verse-first">लोकेऽस्मिन्पशवः सर्वे नानाशास्त्रविमोहिताः । वञ्चिताः परमेशस्य माययातिविचित्रया</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">6.12.4</span>
+  <span><span class="deva verse-first">न जानति परं साक्षात्प्रणवार्थं महेश्वरम् । सगुणं निर्गुणं ब्रह्म त्रिदेवजनकं परम्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">6.12.5</span>
+  <span><span class="deva verse-first">दक्षिणं बाहुमुद्धृत्य शपथं प्रब्रवीमि ते । सत्यं सत्यं पुनः सत्यं सत्यं सत्यं पुनः पुनः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">6.12.6</span>
+  <span><span class="deva verse-first">प्रणवार्थः शिवः साक्षात्प्राधान्येन प्रकीर्तितः । श्रुतिषु स्मृतिशास्त्रेषु पुराणेष्वागमेषु च</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">6.12.7</span>
+  <span><span class="deva verse-first">यतो वाचो निवर्तन्ते अप्राप्य मनसा सह । आनन्दं यस्य वै विद्वान्न बिभेति कुतश्चन</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">6.12.8</span>
+  <span><span class="deva verse-first">यस्माज्जगदिदं सर्वं विधिविष्ण्विन्द्रपूर्वकम् । सह भूतेन्द्रियग्रामैः प्रथमं सम्प्रसूयते</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">6.12.9</span>
+  <span><span class="deva verse-first">न सम्प्रसूयते यो वै कुतश्चन कदाचन । यस्मिन्न भासते विद्युन्न च सूर्यो न चन्द्रमाः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">6.12.10</span>
+  <span><span class="deva verse-first">यस्य भासा विभातीदं जगत्सर्वं समन्ततः । सर्वैश्वर्येण सम्पन्नो नाम्ना सर्वेश्वरः स्वयम्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">6.12.11</span>
+  <span><span class="deva verse-first">यो वै मुमुक्षुभिर्ध्येयः शम्भुराकाशमध्यगः । सर्वव्यापी प्रकाशात्मा भासरूपो हि चिन्मयः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">6.12.12</span>
+  <span><span class="deva verse-first">यस्य पुंसः परा शक्तिर्भावगम्या मनोहरा । निर्गुणा स्वगुणैरेव निगूढा निष्कला शिवा</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">6.12.13</span>
+  <span><span class="deva verse-first">तदीयं त्रिविधं रूपं स्थूलं सूक्ष्मं परं ततः । ध्येयं मुमुक्षुभिर्नित्यं क्रमतो योगिभिर्मुने</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">6.12.14</span>
+  <span><span class="deva verse-first">निष्कलः सर्वदेवानामादिदेवः सनातनः । ज्ञानक्रियास्वभावो यः परमात्मेति गीयते</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">6.12.15</span>
+  <span><span class="deva verse-first">तस्य देवाधिदेवस्य मूर्त्तिः साक्षात्सदाशिवः । पञ्चमन्त्रतनुर्देवः कलापञ्चकविग्रहः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">6.12.16</span>
+  <span><span class="deva verse-first">शुद्धस्फटिकसङ्काशः प्रसन्नः शीतलद्युतिः । पञ्चवक्त्रो दशभुजस्त्रिपञ्चनयनः प्रभुः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">6.12.17</span>
+  <span><span class="deva verse-first">ईशानमुकुटोपेतः पुरुषास्यः पुरातनः । अघोरहृदयो वामदेवगुह्यप्रदेशवान्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">6.12.18</span>
+  <span><span class="deva verse-first">सद्यपादश्च तन्मूर्त्तिः साक्षात्सकलनिष्कलः । सर्व्वज्ञत्वादिषट्शक्तिषडङ्गीकृतविग्रहः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">6.12.19</span>
+  <span><span class="deva verse-first">शब्दादिशक्तिस्फुरितहृत्पङ्कजविराजितः । स्वशक्त्या वामभागे तु मनोन्मन्या विभूषितः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">6.12.20</span>
+  <span><span class="deva verse-first">मन्त्रादिषड्विधार्थानामर्थोपन्यासमार्गतः । सा मा समष्टिव्यष्टिभावार्थं वक्ष्यामि प्रणवात्मकम्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">6.12.21</span>
+  <span><span class="deva verse-first">उपदेशक्रमो ह्यादौ वक्तव्यः श्रूयतामयम् । चातुर्व्वर्ण्यं हि लोकेऽस्मिन्प्रसिद्धम्मानुषे मुने</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">6.12.22</span>
+  <span><span class="deva verse-first">त्रैवर्णिकानामेवात्र श्रुत्याचारसमन्वयः । शुश्रूषामात्रसारा हि शूद्राः श्रुतिबहिष्कृताः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">6.12.23</span>
+  <span><span class="deva verse-first">त्रैवर्णिकानां सर्वेषां स्वस्वाश्रमरतात्मनाम् । श्रुतिस्मृत्युदितो धर्मोऽनुष्ठेयो नापरः क्वचित्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">6.12.24</span>
+  <span><span class="deva verse-first">श्रुतिस्मृत्युदितं कर्म कुर्वन्सिद्धिमवाप्स्यति । इत्युक्तं परमेशेन वेदमार्गप्रदर्शिना</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">6.12.25</span>
+  <span><span class="deva verse-first">वर्णाश्रमाचारपुण्यैरभ्यर्च्य परमेश्वरम् । तत्सायुज्यं गताः सर्वे बहवो मुनिसत्तमाः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">6.12.26</span>
+  <span><span class="deva verse-first">ब्रह्मचर्येण मुनयो देवा यज्ञक्रियाध्वना । पितरः प्रजया तृप्ता इति हि श्रुतिरब्रवीत्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">6.12.27</span>
+  <span><span class="deva verse-first">एवं ऋणत्रयान्मुक्तो वानप्रस्थाश्रमं गतः । शीतोष्णसुखदुःखादिसहिष्णुर्विजितेन्द्रियः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">6.12.28</span>
+  <span><span class="deva verse-first">तपस्वी विजिताहारो यमाद्यं योगमभ्यसेत् । यथा दृढतरा बुद्धिरविचाल्या भवेत्तथा</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">6.12.29</span>
+  <span><span class="deva verse-first">एवं क्रमेण शुद्धात्मा सर्वकर्म्माणि विन्यसेत् । सन्न्यस्य सर्वकर्म्माणि ज्ञानपूजापरो भवेत्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">6.12.30</span>
+  <span><span class="deva verse-first">सा हि साक्षाच्छिवैक्येन जीवन्मुक्तिफलप्रदा । सर्वोत्तमा हि विज्ञेया निर्विकारा यतात्मनाम्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">6.12.31</span>
+  <span><span class="deva verse-first">तत्प्रकारमहं वक्ष्ये लोकानुग्रहकाम्यया । तव स्नेहान्महाप्राज्ञ सावधानतया शृणु</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">6.12.32</span>
+  <span><span class="deva verse-first">सर्वशास्त्रार्थतत्त्वज्ञं वेदान्तज्ञानपारगम् । आचार्यमुपगच्छेत्स यतिर्मतिमतां वरम्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">6.12.33</span>
+  <span><span class="deva verse-first">तत्समीपमुपव्रज्य यथाविधि विचक्षणः । दीर्घदण्डप्रणामाद्यैस्तोषयेद्यत्नतः सुधीः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">6.12.34</span>
+  <span><span class="deva verse-first">यो गुरुः स शिवः प्रोक्तो यः शिवः स गुरुः स्मृतः । इति निश्चित्य मनसा स्वविचारं निवेदयेत्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">6.12.35</span>
+  <span><span class="deva verse-first">लब्धानुज्ञस्तु गुरुणा द्वादशाहं पयोव्रती । शुक्लपक्षे चतुर्थ्यां वा दशम्यां वा विधानतः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">6.12.36</span>
+  <span><span class="deva verse-first">प्रातः स्नात्वा विशुद्धात्मा कृतनित्यक्रियः सुधीः । गुरुमाहूय विधिना नान्दीश्राद्धं समारभेत्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">6.12.37</span>
+  <span><span class="deva verse-first">विश्वेदेवाः सत्यवसुसञ्ज्ञावन्तः प्रकीर्तिताः । देवश्राद्धे ब्रह्मविष्णुमहेशाः कथितास्त्रयः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">6.12.38</span>
+  <span><span class="deva verse-first">ऋषिश्राद्धे तु सम्प्रोक्ता देवक्षेत्रमनुष्यजाः । देवश्राद्धे तु वसुरुद्रादित्याः सम्प्रकीर्तिताः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">6.12.39</span>
+  <span><span class="deva verse-first">चत्वारो मानुषश्राद्धे सनकाद्या मुनीश्वराः । भूतश्राद्धे पञ्च महाभूतानि च ततः परम्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">6.12.40</span>
+  <span><span class="deva verse-first">चक्षुरादीन्द्रियग्रामो भूतग्रामश्चतुर्विधः । पितृश्राद्धे पिता तस्य पिता तस्य पिता त्रयः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">6.12.41</span>
+  <span><span class="deva verse-first">मातृश्राद्धे मातृपितामह्यौ च प्रपितामही । आत्मश्राद्धे तु चत्वार आत्मा पितृपितामहौ</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">6.12.42</span>
+  <span><span class="deva verse-first">प्रपितामहनामा च सपत्नीकाः प्रकीर्तिताः । मातामहात्मकश्राद्धे त्रयो मातामहादयः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">6.12.43</span>
+  <span><span class="deva verse-first">प्रतिश्राद्धं ब्राह्मणानां युग्मं कृत्वोपकल्पितान् । आहूय पादौ प्रक्षाल्य स्वयमाचम्य यत्नतः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">6.12.44</span>
+  <span><span class="deva verse-first">समस्तसम्पत्समवाप्तिहेतवः, समुत्थितापत्कुलधूमकेतवः । अपारसंसारसमुद्रसेतवः, पुनन्तु मां ब्राह्मणपादरेणवः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">6.12.45</span>
+  <span><span class="deva verse-first">आपद्धनध्वान्तसहस्रभानवः, समीहितार्थार्पणकामधेनवः । समस्ततीर्थाम्बुपवित्रमूर्त्तयो, रक्षन्तु मां ब्राह्मणपादपांसवः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">6.12.46</span>
+  <span><span class="deva verse-first">इति जप्त्वा नमस्कृत्य साष्टाङ्गं भुवि दण्डवत् । स्थित्वा तु प्राङ्मुखः शम्भोः पादाब्जयुगलं स्मरन्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">6.12.47</span>
+  <span><span class="deva verse-first">सपवित्रकरः शुद्ध उपवीती दृढासनः । प्राणायामत्रयं कुर्याच्छ्रुत्वा तिथ्यादिकं पुनः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">6.12.48</span>
+  <span><span class="deva verse-first">मत्सन्न्यासाङ्गभूतं यद्विश्वेदेवादिकं तथा । श्राद्धमष्टविधं मातामहान्तं पार्वणेन वै</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">6.12.49</span>
+  <span><span class="deva verse-first">विधानेन करिष्यामि युष्मदाज्ञापुरःसरम् । एवं विधाय सङ्कल्पं दर्भानुत्तरतस्त्यजेत्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">6.12.50</span>
+  <span><span class="deva verse-first">उपस्पृश्याप उत्थाय वरणक्रममारभेत् । पवित्रपाणिः संस्पृश्य पाणी ब्राह्मणयोर्वदेत्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">6.12.51</span>
+  <span><span class="deva verse-first">विश्वेदेवार्थ इत्यादि भवद्भ्यां क्षण इत्यपि</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">6.12.52</span>
+  <span><span class="deva verse-first">प्रसादनीय इत्यन्तं सर्वत्रैवं विधिक्रमः । एवं समाप्य वरणं मण्डलानि प्रकल्पयेत्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">6.12.53</span>
+  <span><span class="deva verse-first">उदगारभ्य दश च कृत्वाभ्यर्चनमक्षतैः । तेषु क्रमेण संस्थाप्य ब्राह्मणान् पादयोः पुनः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">6.12.54</span>
+  <span><span class="deva verse-first">विश्वेदेवादिनामानि ससम्बोधनमुच्चरेत् । इदं वः पाद्यमिति सकुशपुष्पाक्षतोदकैः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">6.12.55</span>
+  <span><span class="deva verse-first">पाद्यं दत्त्वा स्वयमपि क्षालिताङ्घ्रिरुदङ्मुखः । आचम्य युग्मक्लृप्तांस्तानासनेषूपवेश्य च</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">6.12.56</span>
+  <span><span class="deva verse-first">विश्वेदेवस्वरूपस्य ब्राह्मणस्येदमासनम् । इति दर्भासनं दत्त्वा दर्भपाणिः स्वयं स्थितः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">6.12.57</span>
+  <span><span class="deva verse-first">अस्मिन्नान्दीमुखश्राद्धे विश्वेदेवार्थ इत्यपि । भवद्भ्यां क्षण इत्युक्त्वा क्रियतामिति संवदेत्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">6.12.58</span>
+  <span><span class="deva verse-first">प्राप्नुतामिति सम्प्रोच्य भवन्ताविति संवदेत् । वदेतां प्राप्नुयावेति तौ च ब्राह्मणपुङ्गवौ</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">6.12.59</span>
+  <span><span class="deva verse-first">सम्पूर्णमस्तु सङ्कल्पसिद्धिरस्त्विति तान् प्रति । भवन्तोऽनुगृह्णन्त्विति प्रार्थयेद् द्विजपुङ्गवान्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num">6.12.60</span>
+  <span><span class="deva verse-first">ततः शुद्धकदल्यादिपात्रेषु क्षालितेषु च । अन्नादिभोज्यद्रव्याणि दत्त्वा दर्भैः पृथक् पृथक्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num">6.12.61</span>
+  <span><span class="deva verse-first">परिस्तीर्य स्वयं तत्र परिषिच्योदकेन च । हस्ताभ्यामवलम्ब्याथ पात्रं प्रत्येकमादरात्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num">6.12.62</span>
+  <span><span class="deva verse-first">पृथिवी ते पात्रमित्यादि कृत्वा तत्र व्यवस्थितान् । देवादींश्च चतुर्थ्यन्ताननूद्याक्षतसंयुतान्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num">6.12.63</span>
+  <span><span class="deva verse-first">उदग्गृहीत्वा स्वाहेति देवार्थेऽन्नं यजेत्पुनः । न ममेति वदेदन्ते सर्वत्रायं विधिक्रमः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-64.html">
+  <span class="verse-num">6.12.64</span>
+  <span><span class="deva verse-first">यत्पादपद्मस्मरणाद्यस्य नामजपादपि । न्यूनं कर्म भवेत्पूर्णं तं वन्दे साम्बमीश्वरम्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-65.html">
+  <span class="verse-num">6.12.65</span>
+  <span><span class="deva verse-first">इति जप्त्वा ततो ब्रूयान्मया कृतमिदं पुनः । नान्दीमुखश्राद्धमिति यथोक्तं च वदेत्ततः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-66.html">
+  <span class="verse-num">6.12.66</span>
+  <span><span class="deva verse-first">अस्त्विति ब्रूतेति च तान्प्रसाद्य द्विजपुङ्गवान् । विसृज्य स्वकरस्थोदं प्रणम्य भुवि दण्डवत्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-67.html">
+  <span class="verse-num">6.12.67</span>
+  <span><span class="deva verse-first">उत्थाय च ततो ब्रूयादमृतं भवतु द्विजान् । प्रार्थयेच्च परं प्रीत्या कृताञ्जलिरुदारधीः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-68.html">
+  <span class="verse-num">6.12.68</span>
+  <span><span class="deva verse-first">श्रीरुद्रं चमकं सूक्तं पौरुषं च यथाविधि । चित्ते सदाशिवं ध्यात्वा जपेद् ब्रह्माणि पञ्च च</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-69.html">
+  <span class="verse-num">6.12.69</span>
+  <span><span class="deva verse-first">भोजनान्ते रुद्रसूक्तं क्षमापय द्विजान् पुनः । तन्मन्त्रेण ततो दद्यादुत्तरापोशणं पुरः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-70.html">
+  <span class="verse-num">6.12.70</span>
+  <span><span class="deva verse-first">प्रक्षालिताङ्घ्रिराचम्य पिण्डस्थानं व्रजेत्ततः । आसीनः प्राङ्मुखो मौनी प्राणायामत्रयं चरेत्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-71.html">
+  <span class="verse-num">6.12.71</span>
+  <span><span class="deva verse-first">नान्दीमुखोक्तश्राद्धाङ्गं करिष्ये पिण्डदानकम् । इति सङ्कल्प्य दक्षादि समारभ्योदकान्तिकम्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-72.html">
+  <span class="verse-num">6.12.72</span>
+  <span><span class="deva verse-first">नव रेखाः समालिख्य प्रागग्रान्द्वादश क्रमात् । संस्तीर्य दर्भान्दक्षादिदेवादिस्थानपञ्चकम्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-73.html">
+  <span class="verse-num">6.12.73</span>
+  <span><span class="deva verse-first">तूष्णीं दद्यात्साक्षतोदं त्रिषु स्थानेषु च क्रमात् । स्थानेष्वन्येषु मातृषु मार्ज्जयन्तास्ततः परम्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-74.html">
+  <span class="verse-num">6.12.74</span>
+  <span><span class="deva verse-first">अत्रेति पितरः पश्चात्साक्षतोदं समर्च्य च । दद्यात्ततः क्रमेणैव देवादिस्थानपञ्चके</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-75.html">
+  <span class="verse-num">6.12.75</span>
+  <span><span class="deva verse-first">तत्तद्देवादिनामानि चतुर्थ्यन्तान्युदीर्य च । पिण्डत्रयं ततो दद्यात्प्रत्येकं स्थानपञ्चके</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-76.html">
+  <span class="verse-num">6.12.76</span>
+  <span><span class="deva verse-first">स्वगृह्योक्तेन मार्गेण दद्यात्पिण्डान्पृथक्पृथक् । दद्यादिदं साक्षतं च पितृसाद्गुण्यहेतवे</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-77.html">
+  <span class="verse-num">6.12.77</span>
+  <span><span class="deva verse-first">ध्यायेत्सदाशिवं देवं हृदयाम्भोजमध्यतः । तत्पादपद्मस्मरणादिति श्लोकं पठन् पुनः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-78.html">
+  <span class="verse-num">6.12.78</span>
+  <span><span class="deva verse-first">नमस्कृत्य ब्राह्मणेभ्यो दक्षिणां च स्वशक्तितः । दत्त्वा क्षमापय च तान् विसृज्य च ततः क्रमात्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-79.html">
+  <span class="verse-num">6.12.79</span>
+  <span><span class="deva verse-first">पिण्डानुत्सृज्य गोग्रासं दद्यान्नो चेज्जले क्षिपेत् । पुण्याहवाचनं कृत्वा भुञ्जीत स्वजनैः सह</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-80.html">
+  <span class="verse-num">6.12.80</span>
+  <span><span class="deva verse-first">अन्येद्युः प्रातरुत्थाय कृतनित्यक्रियः सुधीः । उपोष्य क्षौरकर्मादि कक्षोपस्थविवर्जितम्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-81.html">
+  <span class="verse-num">6.12.81</span>
+  <span><span class="deva verse-first">केशश्मश्रुनखानेव कर्मावधि विसृज्य च । समाष्टिकेशान्विधिवत्कारयित्वा विधानतः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-82.html">
+  <span class="verse-num">6.12.82</span>
+  <span><span class="deva verse-first">स्नात्वा धौतपटः शुद्धो द्विराचम्याथ वाग्यतः । भस्म सन्धार्य विधिना कृत्वा पुण्याहवाचनम्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-83.html">
+  <span class="verse-num">6.12.83</span>
+  <span><span class="deva verse-first">तेन सम्प्रोक्ष्य सम्प्राप्य शुद्धदेहस्वभावतः । होमद्रव्यार्थमाचार्यदक्षिणार्थं विहाय च</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-84.html">
+  <span class="verse-num">6.12.84</span>
+  <span><span class="deva verse-first">द्रव्यजातं महेशाय द्विजेभ्यश्च विशेषतः । भक्तेभ्यश्च प्रदायाथ शिवाय गुरुरूपिणे</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-85.html">
+  <span class="verse-num">6.12.85</span>
+  <span><span class="deva verse-first">वस्त्रादि दक्षिणां दत्त्वा प्रणम्य भुवि दण्डवत् । दोरकौपीनवसनं दण्डाद्यं क्षालितं भुवि</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-86.html">
+  <span class="verse-num">6.12.86</span>
+  <span><span class="deva verse-first">आदाय होमद्रव्याणि समिधादीनि च क्रमात् । समुद्रतीरे नद्यां वा पर्वते वा शिवालये</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-87.html">
+  <span class="verse-num">6.12.87</span>
+  <span><span class="deva verse-first">अरण्ये चापी गोष्ठे वा विचार्य स्थानमुत्तमम् । स्थित्वाचम्य ततः पूर्वं कृत्वा मानसमञ्जरीम्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-88.html">
+  <span class="verse-num">6.12.88</span>
+  <span><span class="deva verse-first">ब्राह्ममोङ्कारसहितं नमो ब्रह्मण इत्यपि । जपित्वा त्रिस्ततो ब्रूयादग्निमीले पुरोहितम्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-89.html">
+  <span class="verse-num">6.12.89</span>
+  <span><span class="deva verse-first">अथ महाव्रतमिति अग्निर्वै देवनामतः । तथैतस्य समाम्नायमिषे त्वोर्ज्जेत्वा वेति तत्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-90.html">
+  <span class="verse-num">6.12.90</span>
+  <span><span class="deva verse-first">अग्न आयाहि वीतये शन्नो देवीरभिष्टये । पश्चात्प्रोच्य मयरसतजभनलगैः सह</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-91.html">
+  <span class="verse-num">6.12.91</span>
+  <span><span class="deva verse-first">सम्मितं च ततः पञ्चसंवत्सरमयं ततः । समाम्नायः समाम्नातः अथ शिक्षां वदेत्पुनः । प्रवक्ष्यामीत्युदीर्याथ वृद्धिरादैच्च संवदेत्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-92.html">
+  <span class="verse-num">6.12.92</span>
+  <span><span class="deva verse-first">अथातो धर्मजिज्ञासेत्युच्चार्य पुनरञ्जसा । अथातो ब्रह्मजिज्ञासा वेदादीनपि सञ्जपेत्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-93.html">
+  <span class="verse-num">6.12.93</span>
+  <span><span class="deva verse-first">ब्रह्माणमिन्द्रं सूर्यं च सोमं चैव प्रजापतिम् । आत्मानमन्तरात्मानं ज्ञानात्मानमतः परम्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-94.html">
+  <span class="verse-num">6.12.94</span>
+  <span><span class="deva verse-first">परमात्मानमपि च प्रणवाद्यं नमोन्तकम् । चतुर्थ्यन्तं जपित्वाऽथ सक्तुमुष्टिं प्रगृह्य च</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-95.html">
+  <span class="verse-num">6.12.95</span>
+  <span><span class="deva verse-first">प्राश्याथ प्रणवेनैव द्विराचम्याथ संस्पृशेत् । नाभिं मन्त्रान्वक्ष्यमाणं प्रणवाद्यान्नमोऽन्तकान्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-96.html">
+  <span class="verse-num">6.12.96</span>
+  <span><span class="deva verse-first">आत्मानमन्तरात्मानं ज्ञानात्मानं पुरं पुनः । आत्मानं च समुच्चार्य प्रजापतिमतः परम्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-97.html">
+  <span class="verse-num">6.12.97</span>
+  <span><span class="deva verse-first">स्वाहान्तान्प्रजपेत्पश्चात्पयोदधिघृतं पृथक् । त्रिवारं प्रणवेनैव प्राश्याचम्य द्विधा पुनः</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<a class="verse-link" href="verse-98.html">
+  <span class="verse-num">6.12.98</span>
+  <span><span class="deva verse-first">प्रागास्य उपविश्याथ दृढचित्तः स्थिरासनः । यथोक्तविधिना सम्यक्प्राणायामत्रयं चरेत्</span><span class="verse-spk">सुब्रह्मण्यः &rarr; वामदेवः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-11/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 11 — The Account of Vāmadeva and Brahman</div></a><a class="next" href="../adhyaya-13/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 13 — Gajānana Worship, Aupāsana Homa and the Virajā Homa</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
