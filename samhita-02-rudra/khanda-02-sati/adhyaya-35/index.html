@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 35 — Viṣṇuvacanam — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Rudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Satī Khaṇḍa</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 35 — Viṣṇuvacanam</a><span>&rsaquo;</span><span class="here">Adhyāya 35 — Viṣṇuvacanam</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 35 — Viṣṇuvacanam</span><span class="bl-mr lang-mr">पञ्चत्रिंशोऽध्यायः — विष्णुवचनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">पञ्चत्रिंशोऽध्यायः — विष्णुवचनम्</div>
+<p class="meta"><span class="bl-en lang-en">Viṣṇu’s words to Dakṣa</span><span class="bl-mr lang-mr">दक्षाला विष्णूंचे वचन</span> &middot; <span class="bl-en lang-en">54 verses</span><span class="bl-mr lang-mr">54 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The chapter is a dialogue of refuge and refusal. Dakṣa, who insulted Śiva, now begs Viṣṇu to save his sacrifice; Viṣṇu, who loves his devotee, cannot lie to him. He teaches the doctrine of the Lord’s supremacy — that action without the Lord is fruitless, that traitors to Maheśa find no happiness in the three times, and that even his own discus will not strike Śiva’s servant — while the army he describes closes in on the sacrifice-ground.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अध्याय आश्रय आणि नकार यांचा संवाद आहे. शिवाचा अपमान करणारा दक्ष आता विष्णूंना आपला यज्ञ वाचवण्याची विनंती करतो; आपल्या भक्तावर प्रेम करणारे विष्णू त्याच्याशी खोटे बोलू शकत नाहीत. ते भगवंतांच्या सर्वोच्चतेचे तत्त्व शिकवतात — भगवंतांशिवाय कर्म निष्फळ असते, महेशाच्या द्रोह्यांना तिन्ही काळांत सुख मिळत नाही आणि त्यांचे स्वतःचे चक्रही शिवाच्या सेवकावर आदळणार नाही — आणि ते वर्णन करीत असलेले सैन्य यज्ञभूमीवर जवळ येत असते.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. गङ्गा); the vyasaonline text’s anusvāra spellings and its evident OCR corruptions are corrected per verse and recorded in each verse’s textual note. This ITRANS text chapter 35 corresponds to Shastri chapter 34: the ITRANS text Satī Khaṇḍa has 43 chapters, the same as Shastri, but the ITRANS text has no separate Shastri chapter 22, so ITRANS text chapters 23–36 run one number ahead of Shastri; the numbering re-syncs at chapter 37. The chapter colophon inserts satyupākhyāne. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Dakṣa begs Viṣṇu for protection</span><span class="bl-mr lang-mr">दक्ष विष्णूंकडे रक्षणाची याचना करतो</span></li><li><span class="bl-en lang-en">Disrespect to Śaṅkara makes all undertakings fruitless</span><span class="bl-mr lang-mr">शंकराचा अपमान सर्व कार्ये निष्फळ करतो</span></li><li><span class="bl-en lang-en">The arrival of Vīrabhadra’s army</span><span class="bl-mr lang-mr">वीरभद्राच्या सैन्याचे आगमन</span></li><li><span class="bl-en lang-en">No refuge from Rudra’s anger</span><span class="bl-mr lang-mr">रुद्राच्या क्रोधापासून आश्रय नाही</span></li><li><span class="bl-en lang-en">The Sudarśana discus will not strike</span><span class="bl-mr lang-mr">सुदर्शन चक्र आदळणार नाही</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 54 verses</a></li></ul><p class="meta"><a href="../../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">2.2.35.1</span>
+  <span><span class="deva verse-first">देवदेव हरे विष्णो दीनबन्धो कृपानिधे । मम रक्षा विधातव्या भवता साध्वरस्य च ॥</span><span class="verse-spk">दक्षः &rarr; विष्णुः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">2.2.35.2</span>
+  <span><span class="deva verse-first">रक्षकस्त्वं मखस्यैव मखकर्मा मखात्मकः । कृपा विधेया यज्ञस्य भङ्गो भवतु न प्रभो ॥</span><span class="verse-spk">दक्षः &rarr; विष्णुः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">2.2.35.3</span>
+  <span><span class="deva verse-first">इत्थं बहुविधां दक्षः कृत्वा विज्ञप्तिमादरात् । पपात पादयोस्तस्य भयव्याकुलमानसः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">2.2.35.4</span>
+  <span><span class="deva verse-first">उत्थाप्य तं ततो विष्णुर्दक्षं विक्लिन्नमानसम् । श्रुत्वा च तस्य तद्वाक्यं कुमतेरस्मरच्छिवम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">2.2.35.5</span>
+  <span><span class="deva verse-first">स्मृत्वा शिवं महेशानं स्वप्रभुं परमेश्वरम् । अवदच्छिवतत्त्वज्ञो दक्षं सम्बोधयन्हरिः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">2.2.35.6</span>
+  <span><span class="deva verse-first">शृणु दक्ष प्रवक्ष्यामि तत्त्वतः शृणु मे वचः । सर्वथा ते हितकरं महामन्त्रसुखप्रदम् ॥</span><span class="verse-spk">हरिः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">2.2.35.7</span>
+  <span><span class="deva verse-first">अवज्ञा हि कृता दक्ष त्वया तत्त्वमजानता । सकलाधीश्वरस्यैव शङ्करस्य परात्मनः ॥</span><span class="verse-spk">हरिः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">2.2.35.8</span>
+  <span><span class="deva verse-first">ईश्वरावज्ञया सर्वं कार्यं भवति सर्वथा । विफलं केवलं नैव विपत्तिश्च पदे पदे ॥</span><span class="verse-spk">हरिः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">2.2.35.9</span>
+  <span><span class="deva verse-first">अपूज्या यत्र पूज्यन्ते पूजनीयो न पूज्यते । त्रीणि तत्र भविष्यन्ति दारिद्र्यं मरणं भयम् ॥</span><span class="verse-spk">हरिः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">2.2.35.10</span>
+  <span><span class="deva verse-first">तस्मात्सर्वप्रयत्नेन माननीयो वृषध्वजः । अमानितान्महेशाच्च महद्भयमुपस्थितम् ॥</span><span class="verse-spk">हरिः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">2.2.35.11</span>
+  <span><span class="deva verse-first">अद्यापि न वयं सर्वे प्रभवः प्रभवामहे । भवतो दुर्नयेनैव मया सत्यमुदीर्यते ॥</span><span class="verse-spk">हरिः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">2.2.35.12</span>
+  <span><span class="deva verse-first">विष्णोस्तद्वचनं श्रुत्वा दक्षश्चिन्तापरोऽभवत् । विवर्णवदनो भूत्वा तूष्णीमासीद्भुवि स्थितः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">2.2.35.13</span>
+  <span><span class="deva verse-first">एतस्मिन्नन्तरे वीरभद्रः सैन्यसमन्वितः । अगच्छदध्वरं रुद्रप्रेरितो गणनायकः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">2.2.35.14</span>
+  <span><span class="deva verse-first">पृष्ठे केचित्समायाता गगने केचिदागताः । दिशश्च विदिशः सर्वे समावृत्य तथापरे ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">2.2.35.15</span>
+  <span><span class="deva verse-first">शर्वाज्ञया गणाः शूरा निर्भया रुद्रविक्रमाः । असङ्ख्याः सिंहनादान्वै कुर्वन्तो वीरसत्तमाः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">2.2.35.16</span>
+  <span><span class="deva verse-first">तेन नादेन महता नादितं भुवनत्रयम् । रजसा चावृतं व्योम तमसा चावृता दिशः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">2.2.35.17</span>
+  <span><span class="deva verse-first">सप्तद्वीपान्विता पृथ्वी चचालाति भयाकुला । सशैलकानना तत्र चुक्षुभुः सकलाब्धयः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">2.2.35.18</span>
+  <span><span class="deva verse-first">एवम्भूतं च तत्सैन्यं लोकक्षयकरं महत् । दृष्ट्वा च विस्मिताः सर्वे बभूवुरमरादयः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">2.2.35.19</span>
+  <span><span class="deva verse-first">सैन्योद्योगमथालोक्य दक्षश्चासृङ्मुखाकुलः । दण्डवत्पतितो विष्णुं सकलत्रोऽभ्यभाषत ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">2.2.35.20</span>
+  <span><span class="deva verse-first">भवद्बलेनैव मया यज्ञः प्रारम्भितो महान् । सत्कर्मसिद्धये विष्णो प्रमाणं त्वं महाप्रभो ॥</span><span class="verse-spk">दक्षः &rarr; विष्णुः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">2.2.35.21</span>
+  <span><span class="deva verse-first">विष्णो त्वं कर्मणां साक्षी यज्ञानां प्रतिपालकः । धर्मस्य वेदगर्भस्य ब्रह्मणस्त्वं महाप्रभो ॥</span><span class="verse-spk">दक्षः &rarr; विष्णुः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">2.2.35.22</span>
+  <span><span class="deva verse-first">तस्माद्रक्षा विधातव्या यज्ञस्यास्य मम प्रभो । त्वदन्यः कः समर्थोऽस्ति यतस्त्वं सकलप्रभुः ॥</span><span class="verse-spk">दक्षः &rarr; विष्णुः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">2.2.35.23</span>
+  <span><span class="deva verse-first">दक्षस्य वचनं श्रुत्वा विष्णुर्दीनतरं तदा । अवोचद् बोधयंस्तं वै शिवतत्त्वपराङ्मुखम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">2.2.35.24</span>
+  <span><span class="deva verse-first">मया रक्षा विधातव्या तव यज्ञस्य दक्ष वै । ख्यातो मम पणः सत्यो धर्मस्य परिपालनम् ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">2.2.35.25</span>
+  <span><span class="deva verse-first">तत्सत्यं तु त्वयोक्तं हि किं तत्तस्य व्यतिक्रमः । शृणु त्वं वच्म्यहं दक्ष क्रूरबुद्धिं त्यजाधुना ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">2.2.35.26</span>
+  <span><span class="deva verse-first">नैमिषेऽनिमिषक्षेत्रे यज्जातं वृत्तमद्भुतम् । तत् किं न स्मर्यते दक्ष विस्मृतं किं कुबुद्धिना ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">2.2.35.27</span>
+  <span><span class="deva verse-first">रुद्रकोपाच्च को ह्यत्र समर्थो रक्षणे तव । न यस्याभिमतं दक्ष यस्त्वां रक्षति दुर्मतिः ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">2.2.35.28</span>
+  <span><span class="deva verse-first">किं कर्म किमकर्मेति तन्न पश्यसि दुर्मते । समर्थं केवलं कर्म न भविष्यति सर्वदा ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">2.2.35.29</span>
+  <span><span class="deva verse-first">स्वकर्म विद्धि तद्येन समर्थत्वेन जायते । न त्वन्यः कर्मणो दाता शं भवेदीश्वरं विना ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">2.2.35.30</span>
+  <span><span class="deva verse-first">ईश्वरस्य च यो भक्त्या शान्तस्तद्गतमानसः । कर्मणो हि फलं तस्य प्रयच्छति तदा शिवः ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">2.2.35.31</span>
+  <span><span class="deva verse-first">केवलं ज्ञानमाश्रित्य निरीश्वरपरा नराः । निरयं ते च गच्छन्ति कल्पकोटिशतानि च ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">2.2.35.32</span>
+  <span><span class="deva verse-first">पुनः कर्ममयैः पाशैर्बद्धा जन्मनि जन्मनि । निरयेषु प्रपच्यन्ते केवलं कर्मरूपिणः ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">2.2.35.33</span>
+  <span><span class="deva verse-first">अयं रुद्रगणाधीशो वीरभद्रोऽरिमर्दनः । रुद्रकोपाग्निसम्भूतः समायातोऽध्वराङ्गणे ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">2.2.35.34</span>
+  <span><span class="deva verse-first">अयमस्मद्विनाशार्थमागतोऽस्ति न संशयः । अशक्यमस्य नास्त्येव किमप्यस्तु तु वस्तुतः ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">2.2.35.35</span>
+  <span><span class="deva verse-first">प्रज्वाल्यास्मानयं सर्वान् ध्रुवमेव महाप्रभुः । ततः प्रशान्तहृदयो भविष्यति न संशयः ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">2.2.35.36</span>
+  <span><span class="deva verse-first">श्रीमहादेवशपथं समुल्लङ्घ्य भ्रमान्मया । यतः स्थितं ततः प्राप्यं मया दुःखं त्वया सह ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">2.2.35.37</span>
+  <span><span class="deva verse-first">शक्तिर्मम तु नास्त्येव दक्षाद्यैतन्निवारणे । शपथोल्लङ्घनादेव शिवद्रोही यतोऽस्म्यहम् ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">2.2.35.38</span>
+  <span><span class="deva verse-first">कालत्रयेऽपि न यतो महेशद्रोहिणां सुखम् । ततोऽवश्यं मया प्राप्तं दुःखमद्य त्वया सह ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">2.2.35.39</span>
+  <span><span class="deva verse-first">सुदर्शनाभिधं चक्रमेतस्मिन्न लगिष्यति । शैवचक्रमिदं यस्मादशैवलयकारणम् ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">2.2.35.40</span>
+  <span><span class="deva verse-first">विनापि वीरभद्रेण नामैतच्चक्रमैश्वरम् । हत्वा गमिष्यत्यधुना सत्वरं हरसन्निधौ ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">2.2.35.41</span>
+  <span><span class="deva verse-first">शैवं शपथमुल्लङ्घ्य स्थितं मां चक्रमीदृशम् । असंहत्यैव सहसा कृपयैव स्थिरं परम् ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">2.2.35.42</span>
+  <span><span class="deva verse-first">अतः परमिदं चक्रमपि न स्थास्यति ध्रुवम् । गमिष्यत्यधुना शीघ्रं ज्वालामालासमाकुलम् ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">2.2.35.43</span>
+  <span><span class="deva verse-first">वीरभद्रः पूजितोऽपि शीघ्रमस्माभिरादरात् । महाक्रोधसमाक्रान्तो नास्मान् संरक्षयिष्यति ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">2.2.35.44</span>
+  <span><span class="deva verse-first">अकाण्डप्रलयोऽस्माकमागतोऽद्य हि हा हहा । हा हा बत तवेदानीं नाशोऽस्माकमुपस्थितः ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">2.2.35.45</span>
+  <span><span class="deva verse-first">शरण्योऽस्माकमधुना नास्त्येव हि जगत्त्रये । शङ्करद्रोहिणो लोके कः शरण्यो भविष्यति ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">2.2.35.46</span>
+  <span><span class="deva verse-first">तनुनाशेऽपि सम्प्राप्यास्तैश्चापि यमयातनाः । ता नैव शक्यते सोढुं बहुदुःखप्रदायिनीः ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">2.2.35.47</span>
+  <span><span class="deva verse-first">शिवद्रोहिणमालोक्य दष्टदन्तो यमः स्वयम् । तप्ततैलकटाहेषु पातयत्येव नान्यथा ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">2.2.35.48</span>
+  <span><span class="deva verse-first">गन्तुमेवाहमुद्युक्तंः सर्वथा शपथोत्तरम् । तथापि न गतः शीघ्रं दुष्टसंसर्गपापतः ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">2.2.35.49</span>
+  <span><span class="deva verse-first">यदद्य क्रियतेऽस्माभिः पलायनमितस्तदा । शार्वो नाकर्षकः शस्त्रैरस्मानाकर्षयिष्यति ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">2.2.35.50</span>
+  <span><span class="deva verse-first">स्वर्गे वा भुवि पाताले यत्र कुत्रापि वा यतः । श्रीवीरभद्रशस्त्राणां गमनं न हि दुर्लभम् ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">2.2.35.51</span>
+  <span><span class="deva verse-first">यावन्तश्च गणाः सन्ति श्रीरुद्रस्य त्रिशूलिनः । तावतामपि सर्वेषां शक्तिरेतादृशी ध्रुवम् ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">2.2.35.52</span>
+  <span><span class="deva verse-first">श्रीकालभैरवः काश्यां नखाग्रेणैव लीलया । पुरा शिरश्च चिच्छेद पञ्चमं ब्रह्मणो ध्रुवम् ॥</span><span class="verse-spk">विष्णुः &rarr; दक्षः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">2.2.35.53</span>
+  <span><span class="deva verse-first">एतदुक्त्वा स्थितो विष्णुरतित्रस्तमुखाम्बुजः । वीरभद्रोऽपि सम्प्राप तदैवाध्वरमण्डपम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">2.2.35.54</span>
+  <span><span class="deva verse-first">एवं ब्रुवति गोविन्द आगतं सैन्यसागरम् । वीरभद्रेण सहितं ददृशुश्च सुरादयः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-34/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 34 — Yajñavāṭe Devānāṁ Duḥśakunadarśanam</div></a><a class="next" href="../adhyaya-36/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 36 — Viṣṇu-Vīrabhadra-saṁvāda</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
