@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 21 — Pārthivapūjanavarṇana — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Vidyeśvara Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 21 — Pārthivapūjanavarṇana</a><span>&rsaquo;</span><span class="here">Adhyāya 21 — Pārthivapūjanavarṇana</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 21 — Pārthivapūjanavarṇana</span><span class="bl-mr lang-mr">एकविंशोऽध्यायः — पार्थिवपूजनवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">एकविंशोऽध्यायः — पार्थिवपूजनवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">The number of earthen images of Śiva used in worship</span><span class="bl-mr lang-mr">पूजेत वापरल्या जाणाऱ्या शिवाच्या मातीच्या मूर्तींची संख्या</span> &middot; <span class="bl-en lang-en">56 verses</span><span class="bl-mr lang-mr">56 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The sages have heard the rite of the earthen liṅga praised; now they ask for its measure — how many, for which desire. Sūta answers with a catalogue: a thousand for learning, half that for wealth, fifteen hundred for a son, a crore for liberation, and numbers for every fear from thieves to kings to ḍākinīs. The chapter then turns from counting to the rite itself: one liṅga removes sin, two give wealth, three give every desire; the liṅga is best, middling or low by its measure of four, two or one finger-breadths; every being from Hari and Brahmā down has worshipped it and gained its desire; and the worship is open to all four varṇas, to women, and to all beings, each by his own mantra. The chapter closes with the full order — the eight forms, the retinue from Īśāna to Vīrabhadra, the five-syllabled mantra, the circumambulation and dismissal — and the rule that no wise man worships Śaṅkara without ashes, rudrākṣa and bilva.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ऋषींनी मातीच्या लिंगाच्या पूजेची प्रशंसा ऐकली आहे; आता ते त्याचे माप विचारतात — किती, कोणत्या कामनेसाठी. सूत यादीने उत्तर देतात: विद्येसाठी हजार, धनासाठी त्याचे अर्धे, पुत्रासाठी दीड हजार, मोक्षासाठी कोटी, आणि चोरांपासून राजांपर्यंत डाकिनींपर्यंत प्रत्येक भयासाठी संख्या. मग अध्याय मोजणीपासून विधीकडे वळतो: एक लिंग पाप हरण करते, दोन धन देतात, तीन सर्व कामना देतात; लिंग चार, दोन किंवा एक अंगुलीच्या मापाने उत्तम, मध्यम किंवा नीच असते; हरिब्रह्मादिकांपासून सर्वांनी त्याची पूजा करून कामना मिळवली आहे; आणि पूजा चारही वर्णांना, स्त्रियांना आणि सर्व जीवांना खुली आहे, प्रत्येकाने आपापल्या मंत्राने. अध्यायाची सांगता संपूर्ण क्रमाने होते — आठ मूर्ती, ईशानापासून वीरभद्रापर्यंत परिवार, पंचाक्षर मंत्र, प्रदक्षिणा आणि विसर्जन — आणि भस्म, रुद्राक्ष व बिल्व यांशिवाय ज्ञानी मनुष्याने शंकराची पूजा करू नये या नियमाने.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org ITRANS text, with class nasals as printed; the closing double daṇḍa is supplied at each verse end per the pilot convention. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">The number of earthen liṅgas for each desire</span><span class="bl-mr lang-mr">प्रत्येक कामनेसाठी मातीच्या लिंगांची संख्या</span></li><li><span class="bl-en lang-en">One, two and three liṅgas and their fruits</span><span class="bl-mr lang-mr">एक, दोन व तीन लिंगे आणि त्यांची फळे</span></li><li><span class="bl-en lang-en">The three sizes of the liṅga</span><span class="bl-mr lang-mr">लिंगाचे तीन आकार</span></li><li><span class="bl-en lang-en">Worship open to all varṇas, women and beings</span><span class="bl-mr lang-mr">सर्व वर्ण, स्त्रिया व जीव यांना खुली पूजा</span></li><li><span class="bl-en lang-en">The eight forms of Śiva and his retinue</span><span class="bl-mr lang-mr">शिवाची आठ रूपे व त्यांचा परिवार</span></li><li><span class="bl-en lang-en">Ashes, rudrākṣa and bilva as essentials of worship</span><span class="bl-mr lang-mr">पूजेसाठी भस्म, रुद्राक्ष व बिल्व अत्यावश्यक</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 56 verses</a></li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">1.21.1</span>
+  <span><span class="deva verse-first">सूत सूत महाभाग व्यासशिष्य नमोऽस्तु ते । सम्यगुक्तं त्वया तात पार्थिवार्चाविधानकम् ॥</span><span class="verse-spk">ऋषयः &rarr; सूतः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">1.21.2</span>
+  <span><span class="deva verse-first">कामनाभेदमाश्रित्य सङ्ख्यां ब्रूहि विधानतः । शिवपार्थिवलिङ्गानां कृपया दीनवत्सल ॥</span><span class="verse-spk">ऋषयः &rarr; सूतः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">1.21.3</span>
+  <span><span class="deva verse-first">शृणुध्वमृषयः सर्वे पार्थिवार्चाविधानकम् । यस्यानुष्ठानमात्रेण कृतकृत्यो भवेन्नरः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">1.21.4</span>
+  <span><span class="deva verse-first">अकृत्वा पार्थिवं लिङ्गं योऽन्यदेवं प्रपूजयेत् । वृथा भवति सा पूजा दमदानादिकं वृथा ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">1.21.5</span>
+  <span><span class="deva verse-first">सङ्ख्या पार्थिवलिङ्गानां यथाकामं निगद्यते । सङ्ख्या सद्यो मुनिश्रेष्ठ निश्चयेन फलप्रदा ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">1.21.6</span>
+  <span><span class="deva verse-first">प्रथमावाहनं तत्र प्रतिष्ठा पूजनं पृथक् । लिङ्गाकारं समं तत्र सर्वं ज्ञेयं पृथक्पृथक् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">1.21.7</span>
+  <span><span class="deva verse-first">विद्यार्थी पुरुषः प्रीत्या सहस्रमितपार्थिवम् । पूजयेच्छिवलिङ्गं हि निश्चयात्तत्फलप्रदम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">1.21.8</span>
+  <span><span class="deva verse-first">नरः पार्थिवलिङ्गानां धनार्थी च तदर्धकम् । पुत्रार्थी सार्धसाहस्रं वस्त्रार्थी शतपञ्चकम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">1.21.9</span>
+  <span><span class="deva verse-first">मोक्षार्थी कोटिगुणितं भूकामश्च सहस्रकम् । दयार्थी च त्रिसाहस्रं तीर्थार्थी द्विसहस्रकम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">1.21.10</span>
+  <span><span class="deva verse-first">सुहृत्कामी त्रिसाहस्रं वश्यार्थी शतमष्टकम् । मारणार्थी सप्तशतं मोहनार्थी शताष्टकम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">1.21.11</span>
+  <span><span class="deva verse-first">उच्चाटनपरश्चैव सहस्रं च यथोक्ततः । स्तम्भनार्थी सहस्रं तु द्वेषणार्थी तदर्धकम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">1.21.12</span>
+  <span><span class="deva verse-first">निगडान्मुक्तिकामस्तु सहस्रं सार्धमुत्तमम् । महाराजभये पञ्चशतं ज्ञेयं विचक्षणैः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">1.21.13</span>
+  <span><span class="deva verse-first">चौरादिसङ्कटे ज्ञेयं पार्थिवानां शतद्वयम् । डाकिन्यादिभये पञ्चशतमुक्तं च पार्थिवम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">1.21.14</span>
+  <span><span class="deva verse-first">दारिद्र्ये पञ्चसाहस्रमयुतं सर्वकामदम् । अथ नित्यविधिं वक्ष्ये शृणुध्वं मुनिसत्तमाः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">1.21.15</span>
+  <span><span class="deva verse-first">एकं पापहरं प्रोक्तं द्विलिङ्गं चार्थसिद्धिदम् । त्रिलिङ्गं सर्वकामानां कारणं परमीरितम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">1.21.16</span>
+  <span><span class="deva verse-first">उत्तरोत्तरमेवं स्यात्पूर्वोक्तगणनावधि । मतान्तरमथो वक्ष्ये सङ्ख्यायां मुनिभेदतः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">1.21.17</span>
+  <span><span class="deva verse-first">लिङ्गानामयुतं कृत्वा पार्थिवानां सुबुद्धिमान् । निर्भयो हि भवेन्नूनं महाराजभयं हरेत् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">1.21.18</span>
+  <span><span class="deva verse-first">कारागृहादिमुक्त्यर्थमयुतं कारयेद् बुधः । डाकिन्यादिभये सप्तसहस्रं कारयेत्तथा ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">1.21.19</span>
+  <span><span class="deva verse-first">अपुत्रः पञ्चपञ्चाशत् सहस्राणि प्रकारयेत् । लिङ्गानामयुतेनैव कन्यकासन्ततिं लभेत् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">1.21.20</span>
+  <span><span class="deva verse-first">लिङ्गानामयुतेनैव विष्ण्वाद्यैश्वर्यमाप्नुयात् । लिङ्गानां प्रयुतेनैव ह्यतुलां श्रियमाप्नुयात् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">1.21.21</span>
+  <span><span class="deva verse-first">कोटिमेकां तु लिङ्गानां यः करोति नरो भुवि । शिव एव भवेत्सोऽपि नात्र कार्या विचारणा ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">1.21.22</span>
+  <span><span class="deva verse-first">अर्चा पार्थिवलिङ्गानां कोटियज्ञफलप्रदा । भुक्तिदा मुक्तिदा नित्यं ततः कामार्थिनां नृणाम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">1.21.23</span>
+  <span><span class="deva verse-first">विना लिङ्गार्चनं यस्य कालो गच्छति नित्यशः । महाहानिर्भवेत्तस्य दुर्वृत्तस्य दुरात्मनः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">1.21.24</span>
+  <span><span class="deva verse-first">एकतः सर्वदानानि व्रतानि विविधानि च । तीर्थानि नियमा यज्ञा लिङ्गार्चा चैकतः स्मृता ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">1.21.25</span>
+  <span><span class="deva verse-first">कलौ लिङ्गार्चनं श्रेष्ठं यथा लोके प्रदृश्यते । तथान्यन्नास्ति शास्त्राणामेष सिद्धान्तनिश्चयः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">1.21.26</span>
+  <span><span class="deva verse-first">भुक्तिमुक्तिप्रदं लिङ्गं विविधापन्निवारणम् । पूजयित्वा नरो नित्यं शिवसायुज्यमाप्नुयात् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">1.21.27</span>
+  <span><span class="deva verse-first">शिवनाममयं लिङ्गं नित्यं पूज्यं महर्षिभिः । यतश्च सर्वलिङ्गेषु तस्मात्पूज्यं विधानतः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">1.21.28</span>
+  <span><span class="deva verse-first">उत्तमं मध्यमं नीचं त्रिविधं लिङ्गमीरितम् । मानतो मुनिशार्दूलास्तच्छृणुध्वं वदाम्यहम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">1.21.29</span>
+  <span><span class="deva verse-first">चतुरङ्गुलमुच्छ्रायं रम्यं वेदिकया युतम् । उत्तमं लिङ्गमाख्यातं मुनिभिः शास्त्रकोविदैः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">1.21.30</span>
+  <span><span class="deva verse-first">तदर्द्धं मध्यमं प्रोक्तं तदर्द्धमधमं स्मृतम् । इत्थं त्रिविधमाख्यातमुत्तरोत्तरतः परम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">1.21.31</span>
+  <span><span class="deva verse-first">अनेकलिङ्गं यो नित्यं भक्तिश्रद्धासमन्वितः । पूजयेत्स लभेत्कामान्मनसा मानसेप्सितान् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">1.21.32</span>
+  <span><span class="deva verse-first">न लिङ्गाराधनादन्यत्पुण्यं वेदचतुष्टये । विद्यते सर्वशास्त्राणामेष एव विनिश्चयः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">1.21.33</span>
+  <span><span class="deva verse-first">सर्वमेतत्परित्यज्य कर्मजालमशेषतः । भक्त्या परमया विद्वाँल्लिङ्गमेकं प्रपूजयेत् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">1.21.34</span>
+  <span><span class="deva verse-first">लिङ्गेऽर्चितेऽर्चितं सर्वं जगत्स्थावरजङ्गमम् । संसाराम्बुधिमग्नानां नान्यत्तरणसाधनम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">1.21.35</span>
+  <span><span class="deva verse-first">अज्ञानतिमिरान्धानां विषयासक्तचेतसाम् । प्लवो नान्योऽस्ति जगति लिङ्गाराधनमन्तरा ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">1.21.36</span>
+  <span><span class="deva verse-first">हरिब्रह्मादयो देवा मुनयो यक्षराक्षसाः । गन्धर्वाश्चारणाः सिद्धा दैतेया दानवास्तथा ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">1.21.37</span>
+  <span><span class="deva verse-first">नागाः शेषप्रभृतयो गरुडाद्याः खगास्तथा । सप्रजापतयश्चान्ये मनवः किन्नरा नराः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">1.21.38</span>
+  <span><span class="deva verse-first">पूजयित्वा महाभक्त्या लिङ्गं सर्वार्थसिद्धिदम् । प्राप्ताः कामानभीष्टांश्च तांस्तान्सर्वान्हृदि स्थितान् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">1.21.39</span>
+  <span><span class="deva verse-first">ब्राह्मणः क्षत्रियो वैश्यः शूद्रो वा प्रतिलोमजः । पूजयेत्सततं लिङ्गं तत्तन्मन्त्रेण सादरम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">1.21.40</span>
+  <span><span class="deva verse-first">किं बहूक्तेन मुनयः स्त्रीणामपि तथान्यतः । अधिकारोऽस्ति सर्वेषां शिवलिङ्गार्चने द्विजाः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">1.21.41</span>
+  <span><span class="deva verse-first">द्विजानां वैदिकेनापि मार्गेणाराधनं वरम् । अन्येषामपि जन्तूनां वैदिकेन न सम्मतम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">1.21.42</span>
+  <span><span class="deva verse-first">वैदिकानां द्विजानां च पूजा वैदिकमार्गतः । कर्तव्या नान्यमार्गेण इत्याह भगवान् शिवः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">1.21.43</span>
+  <span><span class="deva verse-first">दधीचिगौतमादीनां शापेनादग्धचेतसाम् । द्विजानां जायते श्रद्धा नैव वैदिककर्मणि ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">1.21.44</span>
+  <span><span class="deva verse-first">यो वैदिकमनादृत्य कर्म स्मार्तमथापि वा । अन्यत्समाचरेन्मर्त्यो न सङ्कल्पफलं लभेत् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">1.21.45</span>
+  <span><span class="deva verse-first">इत्थं कृत्वार्चनं शम्भोर्नैवेद्यान्तं विधानतः । पूजयेदष्टमूर्तीश्च तत्रैव त्रिजगन्मयीः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">1.21.46</span>
+  <span><span class="deva verse-first">क्षितिरापोऽनलो वायुराकाशः सूर्यसोमकौ । यजमान इति त्वष्टौ मूर्तयः परिकीर्तिताः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">1.21.47</span>
+  <span><span class="deva verse-first">शर्वो भवश्च रुद्रश्च उग्रो भीम इतीश्वरः । महादेवः पशुपतिरेतान्मूर्तिभिरर्चयेत् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">1.21.48</span>
+  <span><span class="deva verse-first">पूजयेत्परिवारं च ततः शम्भोः सुभक्तितः । ईशानादिक्रमात्तत्र चन्दनाक्षतपत्रकैः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">1.21.49</span>
+  <span><span class="deva verse-first">ईशानं नन्दिनं चण्डं महाकालं च भृङ्गिणम् । वृषं स्कन्दं कपर्दीशं सोमं शुक्रं च तत्क्रमात् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">1.21.50</span>
+  <span><span class="deva verse-first">अग्रतो वीरभद्रं च पृष्ठे कीर्तिमुखं तथा । तत एकादशान् रुद्रान्पूजयेद्विधिना ततः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">1.21.51</span>
+  <span><span class="deva verse-first">ततः पञ्चाक्षरं जप्त्वा शतरुद्रियमेव च । स्तुतीर्नानाविधाः कृत्वा पञ्चाङ्गपठनं तथा ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">1.21.52</span>
+  <span><span class="deva verse-first">ततः प्रदक्षिणां कृत्वा नत्वा लिङ्गं विसर्जयेत् । इति प्रोक्तमशेषं च शिवपूजनमादरात् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">1.21.53</span>
+  <span><span class="deva verse-first">रात्रावुदङ्मुखः कुर्याद् देवकार्यं सदैव हि । शिवार्चनं सदाप्येवं शुचिः कुर्यादुदङ्मुखः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">1.21.54</span>
+  <span><span class="deva verse-first">न प्राचीमग्रतः शम्भोर्नोदीचीं शक्तिसंहिताम् । न प्रतीचीं यतः पृष्ठमतो ग्राह्यं समाश्रयेत् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">1.21.55</span>
+  <span><span class="deva verse-first">विना भस्मत्रिपुण्ड्रेण विना रुद्राक्षमालया । बिल्वपत्रं विना नैव पूजयेच्छङ्करं बुधः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">1.21.56</span>
+  <span><span class="deva verse-first">भस्माप्राप्तौ मुनिश्रेष्ठाः प्रवृत्ते शिवपूजने । तस्मान्मृदापि कर्तव्यं ललाटे च त्रिपुण्ड्रकम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-20/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 20 — Pārthivaśivaliṅgapūjāvidhivarṇana</div></a><a class="next" href="../adhyaya-22/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 22 — Śivanaivedyavarṇana</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

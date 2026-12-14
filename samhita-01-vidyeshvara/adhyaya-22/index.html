@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 22 — Śivanaivedyavarṇana — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Vidyeśvara Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 22 — Śivanaivedyavarṇana</a><span>&rsaquo;</span><span class="here">Adhyāya 22 — Śivanaivedyavarṇana</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 22 — Śivanaivedyavarṇana</span><span class="bl-mr lang-mr">द्वाविंशोऽध्यायः — शिवनैवेद्यवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">द्वाविंशोऽध्यायः — शिवनैवेद्यवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">On partaking of Śiva&#x27;s naivedya and the greatness of the bilva</span><span class="bl-mr lang-mr">शिवाचा नैवेद्य ग्रहण करणे आणि बिल्वाचे माहात्म्य</span> &middot; <span class="bl-en lang-en">36 verses</span><span class="bl-mr lang-mr">36 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The sages have heard that Śiva&#x27;s naivedya is not to be taken, and they ask Sūta to decide the matter — and to tell the greatness of the bilva as well. Sūta&#x27;s answer is generous: the pure devotee of Śiva should eat the naivedya and abandon the notion that it is forbidden; even seeing it drives sins away, and eating it brings merits in crores and union with Śiva. The rules that follow draw lines with care: the initiated eat the mahāprasāda of every liṅga; for liṅgas of śālagrāma, crystal, jewel and the jyotirliṅgas the eating equals a cāndrāyaṇa; where Caṇḍa has authority men must not eat, but for the bāṇa-liṅga, the self-born liṅga and all images Caṇḍa has no authority; what lies on the liṅga is forbidden, what lies beyond its touch is most pure. Then the bilva: Mahādeva&#x27;s own form, praised by the gods, at whose root every holy ford dwells, where worship, bathing the head, lamps and feeding devotees bear immense fruit. The chapter ends by distinguishing the worship of the engaged — with the pedestal, a vessel, rice after the bath — from that of the renounced, whose subtle liṅga alone excels, and with the closing rule to worship with ash and bear the liṅga on the head.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ऋषींनी ऐकले आहे की शिवाचा नैवेद्य घेऊ नये, आणि ते सूतांना निर्णय विचारतात — आणि बिल्वाचे माहात्म्यही सांगायला सांगतात. सूतांचे उत्तर उदार आहे: शुद्ध शिवभक्ताने नैवेद्य खावा आणि तो वर्ज्य असल्याची कल्पना सोडावी; त्याला पाहिले तरी पापे दूर जातात, आणि खाल्ल्याने कोटी पुण्ये मिळतात व शिवसायुज्य मिळते. त्यानंतरचे नियम काळजीने मर्यादा आखतात: दीक्षित भक्त प्रत्येक लिंगाचा महाप्रसाद खातो; शालग्राम, स्फटिक, रत्न आणि ज्योतिर्लिंगांच्या नैवेद्याचे भक्षण चांद्रायणासमान आहे; जेथे चंडाचा अधिकार आहे तेथे मनुष्यांनी खाऊ नये, पण बाणलिंग, स्वयंभू लिंग आणि सर्व प्रतिमांवर चंडाचा अधिकार नाही; लिंगावर जे असते ते वर्ज्य, त्याच्या स्पर्शाबाहेर जे असते ते अत्यंत पवित्र. मग बिल्व: महादेवाचेच रूप, देवांनी स्तुत, ज्याच्या मुळाशी प्रत्येक पुण्यतीर्थ वसते, जेथे पूजा, डोक्यावर अभिषेक, दीप आणि भक्तांना भोजन प्रचंड फळ देतात. अध्यायाची सांगता प्रवृत्तांच्या पूजेतील भेदाने होते — पीठ, पात्र, अभिषेकानंतर भात — आणि निवृत्तांची, ज्यांचे सूक्ष्म लिंगच श्रेष्ठ आहे, आणि भस्माने पूजा करून लिंग डोक्यावर धारण करण्याच्या अंतिम नियमाने.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org ITRANS text, with class nasals as printed; the closing double daṇḍa is supplied at each verse end per the pilot convention. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">The decision on eating Śiva&#x27;s naivedya</span><span class="bl-mr lang-mr">शिवाचा नैवेद्य खाण्याचा निर्णय</span></li><li><span class="bl-en lang-en">Caṇḍa&#x27;s authority and its limits</span><span class="bl-mr lang-mr">चंडाचा अधिकार आणि त्याच्या मर्यादा</span></li><li><span class="bl-en lang-en">The naivedya as mahāprasāda</span><span class="bl-mr lang-mr">महाप्रसाद म्हणून नैवेद्य</span></li><li><span class="bl-en lang-en">The bilva as Mahādeva&#x27;s own form</span><span class="bl-mr lang-mr">महादेवाचे रूप म्हणून बिल्व</span></li><li><span class="bl-en lang-en">All holy fords at the bilva root</span><span class="bl-mr lang-mr">बिल्वमुळाशी सर्व पुण्यतीर्थे</span></li><li><span class="bl-en lang-en">Worship of the engaged and the renounced</span><span class="bl-mr lang-mr">प्रवृत्त आणि निवृत्त यांची पूजा</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 36 verses</a></li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">1.22.1</span>
+  <span><span class="deva verse-first">अग्राह्यं शिवनैवेद्यमिति पूर्वं श्रुतं वचः । ब्रूहि तन्निर्णयं बिल्वमाहात्म्यमपि सन्मुने ॥</span><span class="verse-spk">ऋषयः &rarr; सूतः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">1.22.2</span>
+  <span><span class="deva verse-first">शृणुध्वं मुनयःसर्वे सावधानतयाधुना । सर्वं वदामि सम्प्रीत्या धन्या यूयं शिवव्रताः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">1.22.3</span>
+  <span><span class="deva verse-first">शिवभक्तः शुचिः शुद्धः सद्व्रती दृढनिश्चयः । भक्षयेच्छिवनैवेद्यं त्यजेदग्राह्यभावनाम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">1.22.4</span>
+  <span><span class="deva verse-first">दृष्ट्वापि शिवनैवेद्यं यान्ति पापानि दूरतः । भुक्ते तु शिवनैवेद्ये पुण्यान्यायान्ति कोटिशः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">1.22.5</span>
+  <span><span class="deva verse-first">अलं यागसहस्रेणाप्यलं यागार्बुदैरपि । भक्षिते शिवनैवेद्ये शिवसायुज्यमाप्नुयात् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">1.22.6</span>
+  <span><span class="deva verse-first">यद्गृहे शिवनैवेद्यप्रचारोऽपि प्रजायते । तद्गृहं पावनं सर्वमन्यपावनकारणम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">1.22.7</span>
+  <span><span class="deva verse-first">आगतं शिवनैवेद्यं गृहीत्वा शिरसा मुदा । भक्षणीयं प्रयत्नेन शिवस्मरणपूर्वकम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">1.22.8</span>
+  <span><span class="deva verse-first">आगतं शिवनैवेद्यमन्यदा ग्राह्यमित्यपि । विलम्बे पापसम्बन्धो भवत्येव हि मानवः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">1.22.9</span>
+  <span><span class="deva verse-first">न यस्य शिवनैवेद्य ग्रहणेच्छा प्रजायते । स पापिष्ठः गरिष्ठः स्यान्नरकं यात्यपि ध्रुवम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">1.22.10</span>
+  <span><span class="deva verse-first">हृदये चन्द्रकान्ते च स्वर्णरूप्यादिनिर्मिते । शिवदीक्षावता भक्तेनेदं भक्ष्यमितीर्यते ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">1.22.11</span>
+  <span><span class="deva verse-first">शिवदीक्षान्वितो भक्तो महाप्रसादसञ्ज्ञकम् । सर्वेषामपि लिङ्गानां नैवेद्यं भक्षयेच्छुभम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">1.22.12</span>
+  <span><span class="deva verse-first">अन्यदीक्षायुजां नॄणां शिवभक्तिरतात्मनाम् । शृणुध्वं निर्णयं प्रीत्या शिवनैवेद्यभक्षणे ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">1.22.13</span>
+  <span><span class="deva verse-first">शालग्रामोद्भवे लिङ्गे रसलिङ्गे तथा द्विजाः । पाषाणे राजते स्वर्णे सुरसिद्धप्रतिष्ठिते ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">1.22.14</span>
+  <span><span class="deva verse-first">काश्मीरे स्फाटिके रात्ने ज्योतिर्लिङ्गेषु सर्वशः । चान्द्रायणसमं प्रोक्तं शम्भोर्नैवेद्यभक्षणम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">1.22.15</span>
+  <span><span class="deva verse-first">ब्रह्महापि शुचिर्भूत्वा निर्माल्यं यस्तु धारयेत् । भक्षयित्वा द्रुतं तस्य सर्वपापं प्रणश्यति ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">1.22.16</span>
+  <span><span class="deva verse-first">चण्डाधिकारो यत्रास्ति तद्भोक्तव्यं न मानवैः । चण्डाधिकारो नो यत्र भोक्तव्यं तच्च भक्तितः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">1.22.17</span>
+  <span><span class="deva verse-first">बाणलिङ्गे च लौहे च सिद्धे लिङ्गे स्वयम्भुवि । प्रतिमासु च सर्वासु न चण्डोऽधिकृतो भवेत् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">1.22.18</span>
+  <span><span class="deva verse-first">स्नापयित्वा विधानेन यो लिङ्गस्नपनोदकम् । त्रिःपिबेत्त्रिविधं पापं तस्येहाशु विनश्यति ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">1.22.19</span>
+  <span><span class="deva verse-first">अग्राह्यं शिवनैवेद्यं पत्रं पुष्पं फलं जलम् । शालग्रामशिलासङ्गात्सर्वं याति पवित्रताम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">1.22.20</span>
+  <span><span class="deva verse-first">लिङ्गोपरि च यद् द्रव्यं तदग्राह्यं मुनीश्वराः । सुपवित्रं च तज्ज्ञेयं यल्लिङ्गस्पर्शबाह्यतः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">1.22.21</span>
+  <span><span class="deva verse-first">नैवेद्यनिर्णयः प्रोक्त इत्थं वो मुनिसत्तमाः । शृणुध्वं बिल्वमाहात्म्यं सावधानतयादरात् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">1.22.22</span>
+  <span><span class="deva verse-first">महादेवस्वरूपोऽयं बिल्वो देवैरपि स्तुतः । यथाकथञ्चिदेतस्य महिमा ज्ञायते कथम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">1.22.23</span>
+  <span><span class="deva verse-first">पुण्यतीर्थानि यावन्ति लोकेषु प्रथितान्यपि । तानि सर्वाणि तीर्थानि बिल्वमूले वसन्ति हि ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">1.22.24</span>
+  <span><span class="deva verse-first">बिल्वमूले महादेवं लिङ्गरूपिणमव्ययम् । यः पूजयति पुण्यात्मा स शिवं प्राप्नुयाद् ध्रुवम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">1.22.25</span>
+  <span><span class="deva verse-first">बिल्वमूले जलैर्यस्तु मूर्धानमभिषिञ्चति । स सर्वतीर्थस्नातः स्यात्स एव भुवि पावनः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">1.22.26</span>
+  <span><span class="deva verse-first">एतस्य बिल्वमूलस्याथालवालमनुत्तमम् । जलाकुलं महादेवो दृष्ट्वा तुष्टो भवत्यलम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">1.22.27</span>
+  <span><span class="deva verse-first">पूजयेद् बिल्वमूलं यो गन्धपुष्पादिभिर्नरः । शिवलोकमवाप्नोति सन्ततिर्वर्धते सुखम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">1.22.28</span>
+  <span><span class="deva verse-first">बिल्वमूले दीपमालां यः कल्पयति सादरम् । स तत्त्वज्ञानसम्पन्नो महेशान्तर्गतो भवेत् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">1.22.29</span>
+  <span><span class="deva verse-first">बिल्वशाखां समादाय हस्तेन नवपल्लवम् । गृहीत्वा पूजयेद् बिल्वं स च पापैः प्रमुच्यते ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">1.22.30</span>
+  <span><span class="deva verse-first">बिल्वमूले शिवरतं भोजयेद्यस्तु भक्तितः । एकं वा कोटिगुणितं तस्य पुण्यं प्रजायते ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">1.22.31</span>
+  <span><span class="deva verse-first">बिल्वमूले क्षीरयुक्तमन्नमाज्येन संयुतम् । यो दद्याच्छिवभक्ताय स दरिद्रो न जायते ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">1.22.32</span>
+  <span><span class="deva verse-first">साङ्गोपाङ्गमिति प्रोक्तं शिवलिङ्गप्रपूजनम् । प्रवृत्तानां निवृत्तानां भेदतो द्विविधं द्विजाः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">1.22.33</span>
+  <span><span class="deva verse-first">प्रवृत्तानां पीठपूजा सर्वाभीष्टप्रदा भुवि । पात्रेणैव प्रवृत्तस्तु सर्वपूजां समाचरेत् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">1.22.34</span>
+  <span><span class="deva verse-first">नैवेद्यमभिषेकान्ते शाल्यन्नेन समाचरेत् । पूजान्ते स्थापयेल्लिङ्गं पुटे शुद्धे पृथग्गृहे ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">1.22.35</span>
+  <span><span class="deva verse-first">करपूजानिवृत्तानां स्वभोज्यं तु निवेदयेत् । निवृत्तानां परं सूक्ष्मं लिङ्गमेव विशिष्यते ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">1.22.36</span>
+  <span><span class="deva verse-first">विभूत्यभ्यर्चनं कुर्याद्विभूतिं च निवेदयेत् । पूजां कृत्वा तथा लिङ्गं शिरसा धारयेत्सदा ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-21/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 21 — Pārthivapūjanavarṇana</div></a><a class="next" href="../adhyaya-23/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 23 — Śivanāmamāhātmyavarṇana</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
