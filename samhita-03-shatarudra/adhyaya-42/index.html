@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 42 — Twelve Jyotirliṅgas — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Śatarudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 42 — Twelve Jyotirliṅgas</a><span>&rsaquo;</span><span class="here">Adhyāya 42 — Twelve Jyotirliṅgas</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 42 — Twelve Jyotirliṅgas</span><span class="bl-mr lang-mr">द्विचत्वारिंशोऽध्यायः — द्वादशज्योतिर्लिङ्गावतारवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">द्विचत्वारिंशोऽध्यायः — द्वादशज्योतिर्लिङ्गावतारवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">The twelve self-manifested liṅgas of light, from Somanātha to Ghuṣmeśvara</span><span class="bl-mr lang-mr">सोमनाथापासून घुश्मेश्वरापर्यंत बारा स्वयंप्रकट ज्योतिर्लिंगे</span> &middot; <span class="bl-en lang-en">60 verses</span><span class="bl-mr lang-mr">60 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The saṁhitā ends as it began — with a list that is a pilgrimage. After a hundred avatāras, the last chapter gathers the twelve places where Śiva stands as light itself, and each place is given with its story: the Moon healed at Somanātha, the demon burnt by a hum at Mahākāla, Rāvaṇa tricked at Vaidyanātha, Rāma&#x27;s worship at Setubandha, Ghuṣmā&#x27;s devotion at the lake. The twelve are not twelve gods but one Lord in twelve stations, and to hear their names in order is itself the fruit the chapter promises.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>संहिता जशी सुरू झाली तशीच संपते — यादीने जी तीर्थयात्रा आहे. शंभर अवतारांनंतर शेवटचा अध्याय बारा स्थाने गोळा करतो जिथे शिव स्वतः प्रकाश म्हणून उभे आहेत आणि प्रत्येक स्थान त्याच्या कथेसह दिले आहे: सोमनाथ येथे चंद्र बरा, महाकाल येथे हुंकाराने दैत्य भस्म, वैद्यनाथ येथे रावण फसवला, सेतुबंध येथे रामाची पूजा, सरोवर येथे घुश्मेची भक्ती. बारा हे बारा देव नाहीत, तर बारा स्थानी एकच प्रभू आहेत आणि त्यांची नावे क्रमाने ऐकणे हेच अध्यायाने वचन दिलेले फळ आहे.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident misprints are corrected per verse and recorded in each verse&#x27;s textual note. The samhitā-end marker (samApteyaM tR^itIyA shatarudrasaMhitA) follows the colophon of this chapter in the ITRANS text; it is not a verse and is not counted. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">The twelve jyotirliṅgas named in order</span><span class="bl-mr lang-mr">क्रमाने सांगितलेली बारा ज्योतिर्लिंगे</span></li><li><span class="bl-en lang-en">Somanātha and the healing of the Moon</span><span class="bl-mr lang-mr">सोमनाथ आणि चंद्राचे बरे होणे</span></li><li><span class="bl-en lang-en">Mallikārjuna on Śrīśaila</span><span class="bl-mr lang-mr">श्रीशैलावरील मल्लिकार्जुन</span></li><li><span class="bl-en lang-en">Mahākāla and the demon Dūṣaṇa</span><span class="bl-mr lang-mr">महाकाल आणि दूषण दैत्य</span></li><li><span class="bl-en lang-en">Oṅkāra and Parameśvara, the two forms</span><span class="bl-mr lang-mr">ओंकार आणि परमेश्वर, दोन रूपे</span></li><li><span class="bl-en lang-en">Kedāra and Nara-Nārāyaṇa</span><span class="bl-mr lang-mr">केदार आणि नर-नारायण</span></li><li><span class="bl-en lang-en">Bhīmaśaṅkara and the devotee Sudakṣiṇa</span><span class="bl-mr lang-mr">भीमशंकर आणि भक्त सुदक्षिण</span></li><li><span class="bl-en lang-en">Viśveśvara in Kāśī</span><span class="bl-mr lang-mr">काशीत विश्वेश्वर</span></li><li><span class="bl-en lang-en">Tryambaka and Gautama</span><span class="bl-mr lang-mr">त्र्यंबक आणि गौतम</span></li><li><span class="bl-en lang-en">Vaidyanātha and Rāvaṇa</span><span class="bl-mr lang-mr">वैद्यनाथ आणि रावण</span></li><li><span class="bl-en lang-en">Nāgeśvara and the devotee Supriya</span><span class="bl-mr lang-mr">नागेश्वर आणि भक्त सुप्रिय</span></li><li><span class="bl-en lang-en">Rāmeśvara at Setubandha</span><span class="bl-mr lang-mr">सेतुबंधातील रामेश्वर</span></li><li><span class="bl-en lang-en">Ghuṣmeśvara and the lake</span><span class="bl-mr lang-mr">घुश्मेश्वर आणि सरोवर</span></li><li><span class="bl-en lang-en">The fruit of hearing the saṁhitā</span><span class="bl-mr lang-mr">संहिता ऐकण्याचे फळ</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 60 verses</a></li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">3.42.1</span>
+  <span><span class="deva verse-first">अवतारान् शृणु विभोर्द्वादशप्रमितान्परान् । ज्योतिर्लिङ्गस्वरूपान्वै नानोतिकारकान्मुने ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">3.42.2</span>
+  <span><span class="deva verse-first">सौराष्ट्रे सोमनाथश्च श्रीशैले मल्लिकार्जुनः । उज्जयिन्यां महाकाल ओङ्कारे चामरेश्वरः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">3.42.3</span>
+  <span><span class="deva verse-first">केदारो हिमवत्पृष्ठे डाकिन्याम्भीमशङ्करः । वाराणस्यां च विश्वेशस्त्र्यम्बको गौतमीतटे ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">3.42.4</span>
+  <span><span class="deva verse-first">वैद्यनाथश्चिताभूमौ नागेशो दारुकावने । सेतुबन्धे च रामेशो घुश्मेशश्च शिवालये ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">3.42.5</span>
+  <span><span class="deva verse-first">अवतारद्वादशकमेतच्छम्भोः परात्मनः । सर्वानन्दकरं पुंसां दर्शनात्स्पर्शनान्मुने ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">3.42.6</span>
+  <span><span class="deva verse-first">तत्राद्यः सोमनाथो हि चन्द्रदुःखक्षयङ्करः । क्षयकुष्ठादिरोगाणां नाशकः पूजनान्मुने ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">3.42.7</span>
+  <span><span class="deva verse-first">शिवावतारः सोमेशो लिङ्गरूपेण संस्थितः । सौराष्ट्रे शुभदेशे च शशिना पूजितः पुरा ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">3.42.8</span>
+  <span><span class="deva verse-first">चन्द्रकुण्डं च तत्रैव सर्वपापविनाशकम् । तत्र स्नात्वा नरो धीमान्सर्वरोगैः प्रमुच्यते ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">3.42.9</span>
+  <span><span class="deva verse-first">सोमेश्वरं महालिङ्गं शिवस्य परमात्मकम् । दृष्ट्वा प्रमुच्यते पापाद्भुक्तिं मुक्तिं च विन्दति ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">3.42.10</span>
+  <span><span class="deva verse-first">मल्लिकार्जुनसञ्ज्ञश्चावतारः शङ्करस्य वै । द्वितीयः श्रीगिरौ तात भक्ताभीष्टफलप्रदः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">3.42.11</span>
+  <span><span class="deva verse-first">संस्तुतो लिङ्गरूपेण सुतदर्शनहेतुतः । गतस्तत्र महाप्रीत्या स शिवः स्वगिरेर्मुने ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">3.42.12</span>
+  <span><span class="deva verse-first">ज्योतिर्लिङ्गं द्वितीयं तद्दर्शनात्पूजनान्मुने । महासुखकरं चान्ते मुक्तिदं नात्र संशयः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">3.42.13</span>
+  <span><span class="deva verse-first">महाकालाभिधस्तातावतारः शङ्करस्य वै । उज्जयिन्यां नगर्यां च बभूव स्वजनावनः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">3.42.14</span>
+  <span><span class="deva verse-first">दूषणाख्यासुरं यस्तु वेदधर्मप्रमर्दकम् । उज्जयिन्यां गतं विप्रद्वेषिणं सर्वनाशनम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">3.42.15</span>
+  <span><span class="deva verse-first">वेदविप्रसुतध्यातो हुङ्कारेणैव स द्रुतम् । भस्मसात्कृतवांस्तं च रत्नमाल निवासिनम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">3.42.16</span>
+  <span><span class="deva verse-first">तं हत्वा स महाकालो ज्योतिर्लिङ्गस्वरूपतः । देवैः स प्रार्थितोऽतिष्ठत्स्वभक्तपरिपालकः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">3.42.17</span>
+  <span><span class="deva verse-first">महाकालाह्वयं लिङ्गं दृष्ट्वाभ्यर्च्य प्रयत्नतः । सर्वान्कामानवाप्नोति लभते परतो गतिम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">3.42.18</span>
+  <span><span class="deva verse-first">ओङ्कारः परमेशानो धृतः शम्भोः परात्मनः । अवतारश्चतुर्थो हि भक्ताभीष्टफलप्रदः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">3.42.19</span>
+  <span><span class="deva verse-first">विधिना स्थापितो भक्त्या स्वलिङ्गात्पार्थिवान्मुने । प्रादुर्भूतो महादेवो विन्ध्यकामप्रपूरकः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">3.42.20</span>
+  <span><span class="deva verse-first">देवैः सम्प्रार्थितस्तत्र द्विधारूपेण संस्थितः । भुक्तिमुक्तिप्रदो लिङ्गरूपो वै भक्तवत्सलः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">3.42.21</span>
+  <span><span class="deva verse-first">प्रणवे चैव चोङ्कारनामासील्लिङ्गमुत्तमम् । परमेश्वरनामासीत्पार्थिवश्च मुनीश्वर ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">3.42.22</span>
+  <span><span class="deva verse-first">भक्ताभीष्टप्रदो ज्ञेयो योऽपि दृष्टोऽर्चितो मुने । ज्योतिर्लिङ्गे महादिव्ये वर्णिते ते महामुने ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">3.42.23</span>
+  <span><span class="deva verse-first">केदारेशोऽवतारस्तु पञ्चमः परमश्शिवः । ज्योतिर्लिङ्गस्वरूपेण केदारे संस्थितः स च ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">3.42.24</span>
+  <span><span class="deva verse-first">नरनारायणाख्यौ याववतारौ हरेर्मुने । तत्प्रार्थितः शिवस्तत्स्थैः केदारे हिमभूधरे ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">3.42.25</span>
+  <span><span class="deva verse-first">ताभ्यां च पूजितो नित्यं केदारेश्वरसञ्ज्ञकः । भक्ताभीष्टप्रदः शम्भुर्दर्शनादर्चनादपि ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">3.42.26</span>
+  <span><span class="deva verse-first">अस्य खण्डस्य स स्वामी सर्वेशोऽपि विशेषतः । सर्वकामप्रदस्तात सोऽवतारः शिवस्य वै ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">3.42.27</span>
+  <span><span class="deva verse-first">भीमशङ्करसञ्ज्ञस्तु षष्ठः शम्भोर्महाप्रभोः । अवतारो महालीलो भीमासुरविनाशनः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">3.42.28</span>
+  <span><span class="deva verse-first">सुदक्षिणाभिधं भक्तं कामरूपेश्वरं नृपम् । यो ररक्षाद्भुतं हत्वासुरं तं भक्तदुःखदम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">3.42.29</span>
+  <span><span class="deva verse-first">भीमशङ्करनामा स डाकिन्यां संस्थितः स्वयम् । ज्योतिर्लिङ्गस्वरूपेण प्रार्थितस्तेन शङ्करः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">3.42.30</span>
+  <span><span class="deva verse-first">विश्वेश्वरावतारस्तु काश्यां जातो हि सप्तमः । सर्वब्रह्माण्डरूपश्च भुक्तिमुक्तिप्रदो मुने ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">3.42.31</span>
+  <span><span class="deva verse-first">पूजितः सर्वदेवैश्च भक्त्या विष्ण्वादिभिः सदा । कैलासपतिना चापि भैरवेणापि नित्यशः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">3.42.32</span>
+  <span><span class="deva verse-first">ज्योतिर्लिङ्गस्वरूपेण संस्थितस्तत्र मुक्तिदः । स्वयं सिद्धस्वरूपो हि तथा स्वपुरि स प्रभुः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">3.42.33</span>
+  <span><span class="deva verse-first">काशीविश्वेशयोर्भक्त्या तन्नामजपकारकाः । निर्लिप्ताः कर्मभिर्नित्यं केवल्यपदभागिनः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">3.42.34</span>
+  <span><span class="deva verse-first">त्र्यम्बकाख्योऽवतारो यः सोऽष्टमो गौतमीतटे । प्रार्थितो गौतमेनाविर्बभूव शशिमौलिनः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">3.42.35</span>
+  <span><span class="deva verse-first">गौतमस्य प्रार्थनया ज्योतिर्लिङ्गस्वरूपतः । स्थितस्तत्राचलः प्रीत्या तन्मुनेः प्रीतिकाम्यया ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">3.42.36</span>
+  <span><span class="deva verse-first">तस्य सन्दर्शनात्स्पर्शादर्चनाच्च महेशितुः । सर्वे कामाः प्रसिध्यन्ति ततो मुक्तिर्भवेदहो ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">3.42.37</span>
+  <span><span class="deva verse-first">शिवानुग्रहतस्तत्र गङ्गा नाम्ना तु गौतमी । संस्थिता गौतमप्रीत्या पावनी शङ्करप्रिया ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">3.42.38</span>
+  <span><span class="deva verse-first">वैद्यनाथावतारो हि नवमस्तत्र कीर्तितः । आविर्भूतो रावणार्थं बहुलीलाकरः प्रभुः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">3.42.39</span>
+  <span><span class="deva verse-first">तदानयनरूपं हि व्याजं कृत्वा महेश्वरः । ज्योतिर्लिङ्गस्वरूपेण चिताभूमौ प्रतिष्ठितः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">3.42.40</span>
+  <span><span class="deva verse-first">वैद्यनाथेश्वरो नाम्ना प्रसिद्धोऽभूज्जगत्त्रये । दर्शनात्पूजनाद्भक्त्या भुक्तिमुक्तिप्रदः स हि ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">3.42.41</span>
+  <span><span class="deva verse-first">वैद्यनाथेश्वरशिवमाहात्म्यमनुशासनम् । पठतां शृण्वतां चापि भुक्तिमुक्तिप्रदं मुने ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">3.42.42</span>
+  <span><span class="deva verse-first">नागेश्वरावतारस्तु दशमः परिकीर्तितः । आविर्भूतः स्वभक्तार्थं दुष्टानां दण्डदः सदा ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">3.42.43</span>
+  <span><span class="deva verse-first">हत्वा दारुकनामानं राक्षसं धर्मघातकम् । स्वभक्तं वैश्यनाथं च प्रारक्षत्सुप्रियाभिधम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">3.42.44</span>
+  <span><span class="deva verse-first">लोकानामुपकारार्थं ज्योतिर्लिङ्गस्वरूपधृक् । सन्तस्थौ साम्बिकः शम्भुर्बहुलीलाकरः परः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">3.42.45</span>
+  <span><span class="deva verse-first">तद् दृष्ट्वा शिवलिङ्गं तु मुने नागेश्वराभिधम् । विनश्यन्ति द्रुतं चार्च्य महापातकराशयः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">3.42.46</span>
+  <span><span class="deva verse-first">रामेश्वरावतारस्तु शिवस्यैकादशः स्मृतः । रामचन्द्रप्रियकरो रामसंस्थापितो मुने ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">3.42.47</span>
+  <span><span class="deva verse-first">ददौ जयवरं प्रीत्या यो रामाय सुतोषितः । आविर्भूतः य लिङ्गस्तु शङ्करो भक्तवत्सलः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">3.42.48</span>
+  <span><span class="deva verse-first">रामेण प्रार्थितोऽत्यर्थं ज्योतिर्लिङ्गस्वरूपतः । सन्तस्थौ सेतुबन्धे च रामसंसेवितो मुने ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">3.42.49</span>
+  <span><span class="deva verse-first">रामेश्वरस्य महिमाद्भुतोऽभूद्भुवि चातुलः । भुक्तिमुक्तिप्रदश्चैव सर्वदा भक्तकामदः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">3.42.50</span>
+  <span><span class="deva verse-first">तं च गङ्गाजलेनैव स्नापयिष्यति यो नरः । रामेश्वरं च सद्भक्त्या स जीवन्मुक्त एव हि ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">3.42.51</span>
+  <span><span class="deva verse-first">इह भुक्त्वाखिलान्भोगान्देवतादुर्ल्लभानपि । अतः प्राप्य परं ज्ञानं कैवल्यं मोक्षमाप्नुयात् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">3.42.52</span>
+  <span><span class="deva verse-first">घुश्मेश्वरावतारस्तु द्वादशः शङ्करस्य हि । नानालीलाकरो घुश्मानन्ददो भक्तवत्सलः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">3.42.53</span>
+  <span><span class="deva verse-first">दक्षिणस्यां दिशि मुने देवशैलसमीपतः । आविर्बभूव सरसि घुश्माप्रियकरः प्रभुः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">3.42.54</span>
+  <span><span class="deva verse-first">सुदेहामारितं घुश्मापुत्रं साकल्यतो मुने । तुष्टस्तद्भक्तितः शम्भुर्योऽरक्षद्भक्तवत्सलः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">3.42.55</span>
+  <span><span class="deva verse-first">तत्प्रार्थितः स वै शम्भुस्तडागे तत्र कामदः । ज्योतिर्लिङ्गस्वरूपेण तस्थौ घुश्मेश्वराभिधः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">3.42.56</span>
+  <span><span class="deva verse-first">तं दृष्ट्वा शिवलिङ्गं तु समभ्यर्च्य च भक्तितः । इह सर्वसुखं भुक्त्वा ततो मुक्तिं च विन्दति ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">3.42.57</span>
+  <span><span class="deva verse-first">इति ते हि समाख्याता ज्योतिर्लिङ्गावली मया । द्वादशप्रमिता दिव्या भुक्तिमुक्तिप्रदायिनी ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">3.42.58</span>
+  <span><span class="deva verse-first">एतां ज्योतिर्लिङ्गकथां यः पठेच्छृणुयादपि । मुच्यते सर्वपापेभ्यो भुक्तिं मुक्तिं च विन्दति ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">3.42.59</span>
+  <span><span class="deva verse-first">शतरुद्राभिधा चेयं वर्णिता संहिता मया । शतावतारसत्कीर्तिः सर्वकामफलप्रदा ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num">3.42.60</span>
+  <span><span class="deva verse-first">इमां यः पठते नित्यं शृणुयाद्वा समाहितः । सर्वान्कामानवाप्नोति ततो मुक्तिं लभेद् ध्रुवम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-41/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 41 — Śiva-Arjuna battle</div></a><a class="next" href="../../samhita-04-kotirudra/adhyaya-01/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 1 — The Twelve Jyotirliṅgas and Their Upaliṅgas</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
