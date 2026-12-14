@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 35 — Śiva-nāma-sahasraka — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Koṭirudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 35 — Śiva-nāma-sahasraka</a><span>&rsaquo;</span><span class="here">Adhyāya 35 — Śiva-nāma-sahasraka</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 35 — Śiva-nāma-sahasraka</span><span class="bl-mr lang-mr">पञ्चत्रिंशोऽध्यायः — शिवसहस्रनामवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">पञ्चत्रिंशोऽध्यायः — शिवसहस्रनामवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Viṣṇu&#x27;s thousand names of Śiva</span><span class="bl-mr lang-mr">विष्णूंनी केलेले शिवसहस्रनाम</span> &middot; <span class="bl-en lang-en">134 verses</span><span class="bl-mr lang-mr">134 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>This chapter is the Śiva-nāma-sahasraka, the thousand names recited by Viṣṇu. Each verse is a cluster of names; the translation renders the meaning of every name in connected prose, and every unique name receives its own word card. Repetitions in the source are kept as printed.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा अध्याय शिवनामसहस्रक आहे, विष्णूंनी म्हटलेले सहस्रनाम. प्रत्येक श्लोक नामांचा समूह आहे; भाषांतर प्रत्येक नामाचा अर्थ सलग गद्यात देते व प्रत्येक अद्वितीय नामाला स्वतःचे शब्दकार्ड मिळते. मूळातील पुनरावृत्ती छापल्याप्रमाणे ठेवली आहे.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident print/OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Thousand names recited by Viṣṇu</span><span class="bl-mr lang-mr">विष्णूंनी म्हटलेले सहस्रनाम</span></li><li><span class="bl-en lang-en">Opposite names held together</span><span class="bl-mr lang-mr">विरुद्ध नामे एकत्र</span></li><li><span class="bl-en lang-en">Holy to hear and sing</span><span class="bl-mr lang-mr">श्रवण-कीर्तनास पुण्य</span></li><li><span class="bl-en lang-en">Praise, entreaty and lotus worship</span><span class="bl-mr lang-mr">स्तुती, प्रार्थना व कमळपूजा</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 132 verses</a></li><li>Held &mdash; no pill yet &middot; 2 verses</li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">4.35.1</span>
+  <span><span class="deva verse-first">श्रूयतां भो ऋषिश्रेष्ठा येन तुष्टो महेश्वरः । तदहं कथयाम्यद्य शैवं नामसहस्रकम्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">4.35.2</span>
+  <span><span class="deva verse-first">शिवो हरो मृडो रुद्रः पुष्करः पुष्पलोचनः । अर्थिगम्यः सदाचारः शर्वः शम्भुर्महेश्वरः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">4.35.3</span>
+  <span><span class="deva verse-first">चन्द्रापीडश्चन्द्रमौलिर्विश्वं विश्वम्भरेश्वरः । वेदान्तसारसन्दोहः कपाली नीललोहितः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">4.35.4</span>
+  <span><span class="deva verse-first">ध्यानाधारोऽपरिच्छेद्यो गौरीभर्ता गणेश्वरः । अष्टमूर्तिर्विश्वमूर्तिस्त्रिवर्गस्वर्गसाधनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">4.35.5</span>
+  <span><span class="deva verse-first">ज्ञानगम्यो दृढप्रज्ञो देवदेवस्त्रिलोचनः । वामदेवो महादेवः पटुः परिवृढो दृढः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">4.35.6</span>
+  <span><span class="deva verse-first">विश्वरूपो विरूपाक्षो वागीशः शुचिसत्तमः । सर्वप्रमाणसंवादी वृषाङ्को वृषवाहनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">4.35.7</span>
+  <span><span class="deva verse-first">ईशः पिनाकी खट्वाङ्गी चित्रवेषश्चिरन्तनः । तमोहरो महायोगी गोप्ता ब्रह्मा च धूर्जटिः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">4.35.8</span>
+  <span><span class="deva verse-first">कालकालः कृत्तिवासाः सुभगः प्रणवात्मकः । उन्नध्रः पुरुषो जुष्यो दुर्वासाः पुरशासनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">4.35.9</span>
+  <span><span class="deva verse-first">दिव्यायुधः स्कन्दगुरुः परमेष्ठी परात्परः । अनादिमध्यनिधनो गिरीशो गिरिजाधवः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">4.35.10</span>
+  <span><span class="deva verse-first">कुबेरबन्धुः श्रीकण्ठो लोकवर्णोत्तमो मृदुः । समाधिवेद्यः कोदण्डी नीलकण्ठः परश्वधी</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">4.35.11</span>
+  <span><span class="deva verse-first">विशालाक्षो मृगव्याधः सुरेशः सूर्यतापनः । धर्मधाम क्षमाक्षेत्रं भगवान् भगनेत्रभित्</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">4.35.12</span>
+  <span><span class="deva verse-first">उग्रः पशुपतिस्तार्क्ष्यः प्रियभक्तः परन्तपः । दाता दयाकरो दक्षः कपर्दी कामशासनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">4.35.13</span>
+  <span><span class="deva verse-first">श्मशाननिलयः सूक्ष्मः श्मशानस्थो महेश्वरः । लोककर्ता मृगपतिर्महाकर्ता महौषधिः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">4.35.14</span>
+  <span><span class="deva verse-first">उत्तरो गोपतिर्गोप्ता ज्ञानगम्यः पुरातनः । नीतिः सुनीतिः शुद्धात्मा सोमः सोमरतः सुखी</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">4.35.15</span>
+  <span><span class="deva verse-first">सोमपोऽमृतपः सौम्यो महातेजा महाद्युतिः । तेजोमयोऽमृतमयोऽन्नमयश्च सुधापतिः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">4.35.16</span>
+  <span><span class="deva verse-first">अजातशत्रुरालोकः सम्भाव्यो हव्यवाहनः । लोककरो वेदकरः सूत्रकारः सनातनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">4.35.17</span>
+  <span><span class="deva verse-first">महर्षिकपिलाचार्यो विश्वदीप्तिस्त्रिलोचनः । पिनाकपाणिर्भूदेवः स्वस्तिदः स्वस्तिकृत्सुधीः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">4.35.18</span>
+  <span><span class="deva verse-first">धातृधामा धामकरः सर्वगः सर्वगोचरः । ब्रह्मसृग्विश्वसृक्सर्गः कर्णिकारप्रियः कविः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">4.35.19</span>
+  <span><span class="deva verse-first">शाखो विशाखो गोशाखः शिवो भिषगनुत्तमः । गङ्गाप्लवोदको भव्यः पुष्कलः स्थपतिः स्थिरः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">4.35.20</span>
+  <span><span class="deva verse-first">विजितात्मा विधेयात्मा भूतवाहनसारथिः । सगणो गणकायश्च सुकीर्तिशिछन्नसंशयः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">4.35.21</span>
+  <span><span class="deva verse-first">कामदेवः कामपालो भस्मोद्धूलितविग्रहः । भस्मप्रियो भस्मशायी कामी कान्तः कृतागमः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">4.35.22</span>
+  <span><span class="deva verse-first">समावर्तोऽनिवृत्तात्मा धर्मपुञ्जः सदाशिवः । अकल्मषश्चतुर्बाहुर्दुरावासो दुरासदः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">4.35.23</span>
+  <span><span class="deva verse-first">दुर्लभो दुर्गमो दुर्गः सर्वायुधविशारदः । अध्यात्मयोगनिलयः सुतन्तुस्तन्तुवर्धनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">4.35.24</span>
+  <span><span class="deva verse-first">शुभाङ्गो लोकसारङ्गो जगदीशो जनार्दनः । भस्मशुद्धिकरो मेरुरोजस्वी शुद्धविग्रहः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">4.35.25</span>
+  <span><span class="deva verse-first">असाध्यः साधुसाध्यश्च भृत्यमर्कटरूपधृक् । हिरण्यरेताः पौराणो रिपुजीवहरो बली</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">4.35.26</span>
+  <span><span class="deva verse-first">महाह्रदो महागर्तस्सिद्धवृन्दारवन्दितः । व्याघ्रचर्माम्बरो व्याली महाभूतो महानिधिः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">4.35.27</span>
+  <span><span class="deva verse-first">अमृताशोऽमृतवपुः पाञ्चजन्यः प्रभञ्जनः । पञ्चविंशतितत्त्वस्थः पारिजातः परावरः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">4.35.28</span>
+  <span><span class="deva verse-first">सुलभः सुव्रतः शूरो ब्रह्मवेदनिधिर्निधिः । वर्णाश्रमगुरुर्वर्णी शत्रुजिच्छत्रुतापनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">4.35.29</span>
+  <span><span class="deva verse-first">आश्रमः क्षपणः क्षामो ज्ञानवानचलेश्वरः । प्रमाणभूतो दुर्ज्ञेयः सुपर्णो वायुवाहनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">4.35.30</span>
+  <span><span class="deva verse-first">धनुर्धरो धनुर्वेदो गुणराशिर्गुणाकरः । सत्यः सत्यपरोऽदीनो धर्माङ्गो धर्मसाधनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">4.35.31</span>
+  <span><span class="deva verse-first">अनन्तदृष्टिरानन्दो दण्डो दमयिता दमः । अभिवाद्यो महामायो विश्वकर्मविशारदः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">4.35.32</span>
+  <span><span class="deva verse-first">वीतरागो विनीतात्मा तपस्वी भूतभावनः । उन्मत्तवेषः प्रच्छन्नो जितकामोऽजितप्रियः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">4.35.33</span>
+  <span><span class="deva verse-first">कल्याणप्रकृतिः कल्पः सर्वलोकप्रजापतिः । तरस्वी तारको धीमान् प्रधानः प्रभुरव्ययः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">4.35.34</span>
+  <span><span class="deva verse-first">लोकपालोऽन्तर्हितात्मा कल्पादिः कमलेक्षणः । वेदशास्त्रार्थतत्त्वज्ञोऽनियमो नियताश्रयः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">4.35.35</span>
+  <span><span class="deva verse-first">चन्द्रः सूर्यः शनिः केतुर्वराङ्गो विद्रुमच्छविः । भक्तिवश्यः परब्रह्म मृगबाणार्पणोऽनघः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">4.35.36</span>
+  <span><span class="deva verse-first">अद्रिरद्र्यालयः कान्तः परमात्मा जगद्गुरुः । सर्वकर्मालयस्तुष्टो मङ्गल्यो मङ्गलावृतः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">4.35.37</span>
+  <span><span class="deva verse-first">महातपा दीर्घतपाः स्थविष्ठः स्थविरो ध्रुवः । अहः संवत्सरो व्याप्तिः प्रमाणं परमं तपः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">4.35.38</span>
+  <span><span class="deva verse-first">संवत्सरकरो मन्त्रप्रत्ययः सर्वदर्शनः । अजः सर्वेश्वरः सिद्धो महारेता महाबलः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">4.35.39</span>
+  <span><span class="deva verse-first">योगी योग्यो महातेजाः सिद्धिः सर्वादिरग्रहः । वसुर्वसुमनाः सत्यः सर्वपापहरो हरः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">4.35.40</span>
+  <span><span class="deva verse-first">सुकीर्तिशोभनः श्रीमान् वेदाङ्गो वेदविन्मुनिः । भ्राजिष्णुर्भोजनं भोक्ता लोकनाथो दुराधरः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">4.35.41</span>
+  <span><span class="deva verse-first">अमृतः शाश्वतः शान्तो बाणहस्तः प्रतापवान् । कमण्डलुधरो धन्वी अवाङ्मनसगोचरः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">4.35.42</span>
+  <span><span class="deva verse-first">अतीन्द्रियो महामायः सर्वावासश्चतुष्पथः । कालयोगी महानादो महोत्साहो महाबलः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">4.35.43</span>
+  <span><span class="deva verse-first">महाबुद्धिर्महावीर्यो भूतचारी पुरन्दरः । निशाचरः प्रेतचारी महाशक्तिर्महाद्युतिः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">4.35.44</span>
+  <span><span class="deva verse-first">अनिर्देश्यवपुः श्रीमान् सर्वाचार्यो मनोगतिः । बहुश्रुतोऽमहामायो नियतात्मा ध्रुवोऽध्रुवः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">4.35.45</span>
+  <span><span class="deva verse-first">ओजस्तेजोद्युतिधरो जनकः सर्वशासनः । नृत्यप्रियो नित्यनृत्यः प्रकाशात्मा प्रकाशकः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">4.35.46</span>
+  <span><span class="deva verse-first">स्पष्टाक्षरो बुधो मन्त्रः समानः सारसम्प्लवः । युगादिकृद्युगावर्तो गम्भीरो वृषवाहनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">4.35.47</span>
+  <span><span class="deva verse-first">इष्टोऽविशिष्टः शिष्टेष्टः सुलभः सारशोधनः । तीर्थरूपस्तीर्थनामा तीर्थदृश्यस्तु तीर्थदः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">4.35.48</span>
+  <span><span class="deva verse-first">अपान्निधिरधिष्ठानं दुर्जयो जयकालवित् । प्रतिष्ठितः प्रमाणज्ञो हिरण्यकवचो हरिः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">4.35.49</span>
+  <span><span class="deva verse-first">विमोचनः सुरगणो विद्येशो बिन्दुसंश्रयः । बालरूपोऽबलोन्मत्तोऽविकर्ता गहनो गुहः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">4.35.50</span>
+  <span><span class="deva verse-first">करणं कारणं कर्ता सर्वबन्धविमोचनः । व्यवसायो व्यवस्थानः स्थानदो जगदादिजः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">4.35.51</span>
+  <span><span class="deva verse-first">गुरुदो ललितोऽभेदो भावात्मात्मनि संस्थितः । वीरेश्वरो वीरभद्रो वीरासनविधिर्विराट्</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">4.35.52</span>
+  <span><span class="deva verse-first">वीरचूडामणिर्वेत्ता चिदानन्दो नदीधरः । आज्ञाधारस्त्रिशूली च शिपिविष्टः शिवालयः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">4.35.53</span>
+  <span><span class="deva verse-first">बालखिल्यो महाचापस्तिग्मांशुर्बधिरः खगः । अभिरामः सुशरणः सुब्रह्मण्यः सुधापतिः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">4.35.54</span>
+  <span><span class="deva verse-first">मघवान्कौशिको गोमान्विरामः सर्वसाधनः । ललाटाक्षो विश्वदेहः सारः संसारचक्रभृत्</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">4.35.55</span>
+  <span><span class="deva verse-first">अमोघदण्डो मध्यस्थो हिरण्यो ब्रह्मवर्चसी । परमार्थः परो मायी शम्बरो व्याघ्रलोचनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">4.35.56</span>
+  <span><span class="deva verse-first">रुचिर्विरञ्चिः स्वर्बन्धुर्वाचस्पतिरहर्पतिः । रविर्विरोचनः स्कन्दः शास्ता वैवस्वतो यमः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">4.35.57</span>
+  <span><span class="deva verse-first">युक्तिरुन्नतकीर्तिश्च सानुरागः परञ्जयः । कैलासाधिपतिः कान्तः सविता रविलोचनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">4.35.58</span>
+  <span><span class="deva verse-first">विद्वत्तमो वीतभयो विश्वभर्त्तानिवारितः । नित्यो नियतकल्याणः पुण्यश्रवणकीर्तनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">4.35.59</span>
+  <span><span class="deva verse-first">दूरश्रवा विश्वसहो ध्येयो दुःस्वप्ननाशनः । उत्तारणो दुष्कृतिहा विज्ञेयो दुःसहोऽभवः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num">4.35.60</span>
+  <span><span class="deva verse-first">अनादिर्भूर्भुवो लक्ष्मीः किरीटी त्रिदशाधिपः । विश्वगोप्ता विश्वकर्ता सुवीरो रुचिराङ्गदः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num">4.35.61</span>
+  <span><span class="deva verse-first">जननो जनजन्मादिः प्रीतिमान्नीतिमान्धवः । वसिष्ठः कश्यपो भानुर्भीमो भीमपराक्रमः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num">4.35.62</span>
+  <span><span class="deva verse-first">प्रणवः सत्पथाचारो महाकोशो महाधनः । जन्माधिपो महादेवः सकलागमपारगः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num">4.35.63</span>
+  <span><span class="deva verse-first">तत्त्वं तत्त्वविदेकात्मा विभुर्विश्वविभूषणः । ऋषिर्ब्राह्मण ऐश्वर्यजन्ममृत्युजरातिगः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-64.html">
+  <span class="verse-num">4.35.64</span>
+  <span><span class="deva verse-first">पञ्चयज्ञसमुत्पत्तिर्विश्वेशो विमलोदयः । आत्मयोनिरनाद्यन्तो वत्सलो भक्तलोकधृक्</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-65.html">
+  <span class="verse-num">4.35.65</span>
+  <span><span class="deva verse-first">गायत्रीवल्लभः प्रांशुर्विश्वावासः प्रभाकरः । शिशुर्गिरिरतः सम्राट् सुषेणः सुरशत्रुहा</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-66.html">
+  <span class="verse-num">4.35.66</span>
+  <span><span class="deva verse-first">अमोघोऽरिष्टनेमिश्च कुमुदो विगतज्वरः । स्वयञ्ज्योतिस्तनुज्योतिरात्मज्योतिरचञ्चलः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-67.html">
+  <span class="verse-num">4.35.67</span>
+  <span><span class="deva verse-first">पिङ्गलः कपिलश्मश्रुर्भालनेत्रस्त्रयीतनुः । ज्ञानस्कन्दो महानीतिर्विश्वोत्पत्तिरुपप्लवः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-68.html">
+  <span class="verse-num">4.35.68</span>
+  <span><span class="deva verse-first">भगो विवस्वानादित्यो योगपारो दिवस्पतिः । कल्याणगुणनामा च पापहा पुण्यदर्शनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-69.html">
+  <span class="verse-num">4.35.69</span>
+  <span><span class="deva verse-first">उदारकीर्तिरुद्योगी सद्योगी सदसन्मयः । नक्षत्रमाली नाकेशः स्वाधिष्ठानपदाश्रयः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-70.html">
+  <span class="verse-num">4.35.70</span>
+  <span><span class="deva verse-first">पवित्रः पापहारी च मणिपूरो नभोगतिः । हृत्पुण्डरीकमासीनः शक्रः शान्तो वृषाकपिः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-71.html">
+  <span class="verse-num">4.35.71</span>
+  <span><span class="deva verse-first">उष्णो गृहपतिः कृष्णः समर्थोऽनर्थनाशनः । अधर्मशत्रुरज्ञेयः पुरुहूतः पुरुश्रुतः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-72.html">
+  <span class="verse-num">4.35.72</span>
+  <span><span class="deva verse-first">ब्रह्मगर्भो बृहद्गर्भो धर्मधेनुर्धनागमः । जगद्धितैषी सुगतः कुमारः कुशलागमः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-73.html">
+  <span class="verse-num">4.35.73</span>
+  <span><span class="deva verse-first">हिरण्यवर्णो ज्योतिष्मान्नानाभूतरतो ध्वनिः । अरागो नयनाध्यक्षो विश्वामित्रो धनेश्वरः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-74.html">
+  <span class="verse-num">4.35.74</span>
+  <span><span class="deva verse-first">ब्रह्मज्योतिर्वसुधामा महाज्योतिरनुत्तमः । मातामहो मातरिश्वा नभस्वान्नागहारधृक्</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-75.html">
+  <span class="verse-num">4.35.75</span>
+  <span><span class="deva verse-first">पुलस्त्यः पुलहोऽगस्त्यो जातूकर्ण्यः पराशरः । निरावरणनिर्वारो वैरञ्च्यो विष्टरश्रवाः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-76.html">
+  <span class="verse-num">4.35.76</span>
+  <span><span class="deva verse-first">आत्मभूरनिरुद्धोऽत्रिर्ज्ञानमूर्तिर्महायशाः । लोकवीराग्रणीर्वीरश्चण्डः सत्यपराक्रमः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-77.html">
+  <span class="verse-num">4.35.77</span>
+  <span><span class="deva verse-first">व्यालकल्पो महाकल्पः कल्पवृक्षः कलाधरः । अलङ्करिष्णुरचलो रोचिष्णुर्विक्रमोन्नतः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-78.html">
+  <span class="verse-num">4.35.78</span>
+  <span><span class="deva verse-first">आयुःशब्दपतिर्वेगी प्लवनः शिखिसारथिः । असंसृष्टोऽतिथिः शक्रप्रमाथी पादपासनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-79.html">
+  <span class="verse-num">4.35.79</span>
+  <span><span class="deva verse-first">वसुश्रवा हव्यवाहः प्रतप्तो विश्वभोजनः । जप्यो जरादिशमनो लोहितात्मा तनूनपात्</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-80.html">
+  <span class="verse-num">4.35.80</span>
+  <span><span class="deva verse-first">बृहदश्वो नभोयोनिः सुप्रतीकस्तमिस्रहा । निदाघस्तपनो मेघः स्वक्षः परपुरञ्जयः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-81.html">
+  <span class="verse-num">4.35.81</span>
+  <span><span class="deva verse-first">सुखानिलः सुनिष्पन्नः सुरभिः शिशिरात्मकः । वसन्तो माधवो ग्रीष्मो नभस्यो बीजवाहनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-82.html">
+  <span class="verse-num">4.35.82</span>
+  <span><span class="deva verse-first">अङ्गिरा गुरुरात्रेयो विमलो विश्ववाहनः । पावनः सुमतिर्विद्वांस्त्रैविद्यो वरवाहनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-83.html">
+  <span class="verse-num">4.35.83</span>
+  <span><span class="deva verse-first">मनोबुद्धिरहङ्कारः क्षेत्रज्ञः क्षेत्रपालकः । जमदग्निर्बलनिधिर्विगालो विश्वगालवः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-84.html">
+  <span class="verse-num">4.35.84</span>
+  <span><span class="deva verse-first">अघोरोऽनुत्तरो यज्ञः श्रेष्ठो निःश्रेयसप्रदः । शैलो गगनकुन्दाभो दानवारिररिन्दमः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-85.html">
+  <span class="verse-num">4.35.85</span>
+  <span><span class="deva verse-first">रजनीजनकश्चारुर्निःशल्यो लोकशल्यधृक् । चतुर्वेदश्चतुर्भावश्चतुरश्चतुरप्रियः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-86.html">
+  <span class="verse-num">4.35.86</span>
+  <span><span class="deva verse-first">आम्नायोऽथ समाम्नायस्तीर्थदेवशिवालयः । बहुरूपो महारूपः सर्वरूपश्चराचरः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-87.html">
+  <span class="verse-num">4.35.87</span>
+  <span><span class="deva verse-first">न्यायनिर्मायको न्यायी न्यायगम्यो निरञ्जनः । सहस्रमूर्धा देवेन्द्रः सर्वशस्त्रप्रभञ्जनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-88.html">
+  <span class="verse-num">4.35.88</span>
+  <span><span class="deva verse-first">मुण्डो विरूपो विक्रान्तो दण्डी दान्तो गुणोत्तमः । पिङ्गलाक्षो जनाध्यक्षो नीलग्रीवो निरामयः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-89.html">
+  <span class="verse-num">4.35.89</span>
+  <span><span class="deva verse-first">सहस्रबाहुः सर्वेशः शरण्यः सर्वलोकधृक् । पद्मासनः परं ज्योतिः पारम्पर्यफलप्रदः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-90.html">
+  <span class="verse-num">4.35.90</span>
+  <span><span class="deva verse-first">पद्मगर्भो महागर्भो विश्वगर्भो विचक्षणः । परावरज्ञो वरदो वरेण्यश्च महास्वनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-91.html">
+  <span class="verse-num">4.35.91</span>
+  <span><span class="deva verse-first">देवासुरगुरुर्देवो देवासुरनमस्कृतः । देवासुरमहामित्रो देवासुरमहेश्वरः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-92.html">
+  <span class="verse-num">4.35.92</span>
+  <span><span class="deva verse-first">देवासुरेश्वरो दिव्यो देवासुरमहाश्रयः । देवदेवमयोऽचिन्त्यो देवदेवात्मसम्भवः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-93.html">
+  <span class="verse-num">4.35.93</span>
+  <span><span class="deva verse-first">सद्योनिरसुरव्याघ्रो देवसिंहो दिवाकरः । विबुधाग्रचरश्रेष्ठः सर्वदेवोत्तमोत्तमः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-94.html">
+  <span class="verse-num">4.35.94</span>
+  <span><span class="deva verse-first">शिवज्ञानरतः श्रीमान् शिखिश्रीपर्वतप्रियः । वज्रहस्तः सिद्धखड्गो नरसिंहनिपातनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-95.html">
+  <span class="verse-num">4.35.95</span>
+  <span><span class="deva verse-first">ब्रह्मचारी लोकचारी धर्मचारी धनाधिपः । नन्दी नन्दीश्वरोऽनन्तो नग्नव्रतधरः शुचिः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-96.html">
+  <span class="verse-num">4.35.96</span>
+  <span><span class="deva verse-first">लिङ्गाध्यक्षः सुराध्यक्षो योगाध्यक्षो युगावहः । स्वधर्मा स्वर्गतः स्वर्गस्वरः स्वरमयस्वनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-97.html">
+  <span class="verse-num">4.35.97</span>
+  <span><span class="deva verse-first">बाणाध्यक्षो बीजकर्ता धर्मकृद्धर्मसम्भवः । दम्भो लोभोऽर्थविच्छम्भुः सर्वभूतमहेश्वरः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-98.html">
+  <span class="verse-num">4.35.98</span>
+  <span><span class="deva verse-first">श्मशाननिलयस्त्र्यक्षः सेतुरप्रतिमाकृतिः । लोकोत्तरस्फुटालोकस्त्र्यम्बको नागभूषणः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-99.html">
+  <span class="verse-num">4.35.99</span>
+  <span><span class="deva verse-first">अन्धकारिर्मखद्वेषी विष्णुकन्धरपातनः । हीनदोषोऽक्षयगुणो दक्षारिः पूषदन्तभित्</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-100.html">
+  <span class="verse-num">4.35.100</span>
+  <span><span class="deva verse-first">धूर्जटिः खण्डपरशुः सकलो निष्कलोऽनघः । अकालः सकलाधारः पाण्डुराभो मृडो नटः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-101.html">
+  <span class="verse-num">4.35.101</span>
+  <span><span class="deva verse-first">पूर्णः पूरयिता पुण्यः सुकुमारः सुलोचनः । सामगेयप्रियोऽक्रूरः पुण्यकीर्तिरनामयः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-102.html">
+  <span class="verse-num">4.35.102</span>
+  <span><span class="deva verse-first">मनोजवस्तीर्थकरो जटिलो जीवितेश्वरः । जीवितान्तकरो नित्यो वसुरेता वसुप्रदः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-103.html">
+  <span class="verse-num">4.35.103</span>
+  <span><span class="deva verse-first">सद्गतिः सत्कृतिः सिद्धिः सज्जातिः खलकण्टकः । कलाधरो महाकालभूतः सत्यपरायणः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-104.html">
+  <span class="verse-num">4.35.104</span>
+  <span><span class="deva verse-first">लोककल्याणकर्ता च लोकोत्तरसुखालयः । चन्द्रसञ्जीवनः शास्ता लोकगूढो महाधिपः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-105.html">
+  <span class="verse-num">4.35.105</span>
+  <span><span class="deva verse-first">लोकबन्धुर्लोकनाथः कृतज्ञः कीर्तिभूषणः । अनपायोऽक्षरः कान्तः सर्वशस्त्रभृतां वरः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-106.html">
+  <span class="verse-num">4.35.106</span>
+  <span><span class="deva verse-first">तेजोमयो द्युतिधरो लोकानामग्रणीरणुः । शुचिस्मितः प्रसन्नात्मा दुर्जेयो दुरतिक्रमः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-107.html">
+  <span class="verse-num">4.35.107</span>
+  <span><span class="deva verse-first">ज्योतिर्मयो जगन्नाथो निराकारो जलेश्वरः । तुम्बवीणो महाकोपो विशोकः शोकनाशनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-108.html">
+  <span class="verse-num">4.35.108</span>
+  <span><span class="deva verse-first">त्रिलोकपस्त्रिलोकेशः सर्वशुद्धिरधोक्षजः । अव्यक्तलक्षणो देवो व्यक्ताव्यक्तो विशाम्पतिः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-109.html">
+  <span class="verse-num">4.35.109</span>
+  <span><span class="deva verse-first">वरशीलो वरगुणः सारो मानधनो मयः । ब्रह्मा विष्णुः प्रजापालो हंसो हंसगतिर्वयः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-110.html">
+  <span class="verse-num">4.35.110</span>
+  <span><span class="deva verse-first">वेधा विधाता धाता च स्रष्टा हर्ता चतुर्मुखः । कैलासशिखरावासी सर्वावासी सदागतिः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-111.html">
+  <span class="verse-num">4.35.111</span>
+  <span><span class="deva verse-first">हिरण्यगर्भो द्रुहिणो भूतपालोऽथ भूपतिः । सद्योगी योगविद्योगी वरदो ब्राह्मणप्रियः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-112.html">
+  <span class="verse-num">4.35.112</span>
+  <span><span class="deva verse-first">देवप्रियो देवनाथो देवज्ञो देवचिन्तकः । विषमाक्षो विशालाक्षो वृषदो वृषवर्धनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-113.html">
+  <span class="verse-num">4.35.113</span>
+  <span><span class="deva verse-first">निर्ममो निरहङ्कारो निर्मोहो निरुपद्रवः । दर्पहा दर्पदो दृप्तः सर्वर्तुपरिवर्तकः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-114.html">
+  <span class="verse-num">4.35.114</span>
+  <span><span class="deva verse-first">सहस्रजित् सहस्रार्चिः स्निग्धप्रकृतिदक्षिणः । भूतभव्यभवन्नाथः प्रभवो भूतिनाशनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-115.html">
+  <span class="verse-num">4.35.115</span>
+  <span><span class="deva verse-first">अर्थोऽनर्थो महाकोशः परकार्यैकपण्डितः । निष्कण्टकः कृतानन्दो निर्व्याजो व्याजमर्दनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-116.html">
+  <span class="verse-num">4.35.116</span>
+  <span><span class="deva verse-first">सत्त्ववान्सात्त्विकः सत्यकीर्तिः स्नेहकृतागमः । अकम्पितो गुणग्राही नैकात्मा नैककर्मकृत्</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-117.html">
+  <span class="verse-num">4.35.117</span>
+  <span><span class="deva verse-first">सुप्रीतः सुमुखः सूक्ष्मः सुकरो दक्षिणानिलः । नन्दिस्कन्धधरो धुर्यः प्रकटः प्रीतिवर्धनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-118.html">
+  <span class="verse-num">4.35.118</span>
+  <span><span class="deva verse-first">अपराजितः सर्वसत्त्वो गोविन्दः सत्त्ववाहनः । अधृतः स्वधृतः सिद्धः पूतमूर्तिर्यशोधनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-119.html">
+  <span class="verse-num">4.35.119</span>
+  <span><span class="deva verse-first">वाराहशृङ्गधृक्छृङ्गी बलवानेकनायकः । श्रुतिप्रकाशः श्रुतिमानेकबन्धुरनेककृत्</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-120.html">
+  <span class="verse-num">4.35.120</span>
+  <span><span class="deva verse-first">श्रीवत्सलशिवारम्भः शान्तभद्रः समो यशः । भूशयो भूषणो भूतिर्भूतकृद् भूतभावनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-121.html">
+  <span class="verse-num">4.35.121</span>
+  <span><span class="deva verse-first">अकम्पो भक्तिकायस्तु कालहा नीललोहितः । सत्यव्रतमहात्यागी नित्यशान्तिपरायणः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-122.html">
+  <span class="verse-num">4.35.122</span>
+  <span><span class="deva verse-first">परार्थवृत्तिर्वरदो विरक्तस्तु विशारदः । शुभदः शुभकर्ता च शुभनामा शुभः स्वयम्</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-123.html">
+  <span class="verse-num">4.35.123</span>
+  <span><span class="deva verse-first">अनर्थितोऽगुणः साक्षी ह्यकर्ता कनकप्रभः । स्वभावभद्रो मध्यस्थः शत्रुघ्नो विघ्ननाशनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-124.html">
+  <span class="verse-num">4.35.124</span>
+  <span><span class="deva verse-first">शिखण्डी कवची शूली जटी मुण्डी च कुण्डली । अमृत्युः सर्वदृक्सिंहस्तेजोराशिर्महामणिः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-125.html">
+  <span class="verse-num">4.35.125</span>
+  <span><span class="deva verse-first">असङ्ख्येयोऽप्रमेयात्मा वीर्यवान् वीर्यकोविदः । वेद्यश्चैव वियोगात्मा परावरमुनीश्वरः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-126.html">
+  <span class="verse-num">4.35.126</span>
+  <span><span class="deva verse-first">अनुत्तमो दुराधर्षो मधुरप्रियदर्शनः । सुरेशः शरणं सर्वः शब्दब्रह्म सतां गतिः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-127.html">
+  <span class="verse-num">4.35.127</span>
+  <span><span class="deva verse-first">कालपक्षः कालकालः कङ्कणीकृतवासुकिः । महेष्वासो महीभर्ता निष्कलङ्को विशृङ्खलः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-128.html">
+  <span class="verse-num">4.35.128</span>
+  <span><span class="deva verse-first">द्युमणिस्तरणिर्धन्यः सिद्धिदः सिद्धिसाधनः । विश्वतः संवृतः स्तुत्यो व्यूढोरस्को महाभुजः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-129.html">
+  <span class="verse-num">4.35.129</span>
+  <span><span class="deva verse-first">सर्वयोनिर्निरातङ्को नरनारायणप्रियः । निर्लेपो निष्प्रपञ्चात्मा निर्व्यङ्गो व्यङ्गनाशनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-130.html">
+  <span class="verse-num">4.35.130</span>
+  <span><span class="deva verse-first">स्तव्यः स्तवप्रियः स्तोता व्यासमूर्तिर्निरङ्कुशः । निरवद्यमयोपायो विद्याराशी रसप्रियः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-131.html">
+  <span class="verse-num">4.35.131</span>
+  <span><span class="deva verse-first">प्रशान्तबुद्धिरक्षुण्णः सङ्ग्रही नित्यसुन्दरः । वैयाघ्रधुर्यो धात्रीशः शाकल्यः शर्वरीपतिः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-132.html">
+  <span class="verse-num">4.35.132</span>
+  <span><span class="deva verse-first">परमार्थगुरुर्दत्तः सूरिराश्रितवत्सलः । सोमो रसज्ञो रसदः सर्वसत्त्वावलम्बनः</span><span class="verse-spk">श्रीविष्णुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-133.html">
+  <span class="verse-num">4.35.133</span>
+  <span><span class="deva verse-first">एवं नाम्नां सहस्रेण तुष्टाव हि हरं हरिः । प्रार्थयामास शम्भुं वै पूजयामास पङ्कजैः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-134.html">
+  <span class="verse-num">4.35.134</span>
+  <span><span class="deva verse-first">ततः स कौतुकी शम्भुश्चकार चरितं द्विजाः । महद्भुतं सुखकरं तदेव शृणुतादरात्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-34/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 34 — Harīśvara-liṅga and Sudarśana</div></a><a class="next" href="../adhyaya-36/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 36 — Fruit of Śiva&#x27;s Thousand Names</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
