@@ -1,0 +1,1 @@
+SP.words("ub",{"ubhe":"cp,o7,rv,1kj,379,ip,5m7,19y,23e,1at,6","ubhayorantaram":"12n,4xr","ubhayorrsikanyakah":"1e9","ubhau":"1np,7iz,21b","ubhayor":"1uu","ubhaye":"6ue","ubhayatokhilah":"8j2","ubhavapi":"aft,19m","ubhayoh":"b66,1d3","ubhayorvyuhayormadhye":"biw","ubhayosca":"bwl","ubhayorvadasamane":"cpq","ubhayordalayoh":"eod","ubhabhyamatha":"hze"});

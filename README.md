@@ -26,3 +26,7 @@ Each verse is its own self-contained static HTML page: Devanagari and IAST text,
 - No classical commentary on the Śiva Purāṇa has been verified for this library, so verse pages carry no commentaries section; none has been invented. Textual notes on the pages record readings that differ between the printed sources.
 - Translations, grammar and spiritual meanings are the work of this library, written with AI assistance and not reviewed by a traditional scholar. They may contain errors; check anything important against the ācāryas' own works.
 - Released under the MIT License (see `LICENSE`): take it, use it, change it.
+
+## Search
+
+[`search.html`](https://modhare88.github.io/shiva-purana/search.html) searches every verse in Devanagari, IAST, English or Marathi, or opens a verse by its number.

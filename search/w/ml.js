@@ -1,0 +1,1 @@
+SP.words("ml",{"mlanavastram":"79w","mleccha":"7ej,3pn,132,5dc","mlecchajatayah":"7ej","mlecchanamantakarine":"7qe","mlecchas":"7qe","mlanani":"8wc","mlecchasca":"91r","mleccho":"b46","mleccharupa":"c78","mlecchepi":"hkk"});

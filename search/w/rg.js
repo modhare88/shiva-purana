@@ -1,0 +1,1 @@
+SP.words("rg",{"rgvedasca":"1dq","rgveda":"1dq,8aj,7qy,19i,1,3,n","rgvedasya":"4ac","rg":"4ac,1cr","rgyajussamasuktaistu":"5n3","rgyajussamamantraiscahutim":"618","rgadayah":"9o9","rgbhisca":"f7d,2xc","rgabhavadukaro":"iop","rgayam":"ioq","rgvedah":"ipg"});

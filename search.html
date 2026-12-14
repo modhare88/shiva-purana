@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Search all 24,671 verses of the Shiva Purana in Devanagari, IAST, English or Marathi.">
+<title>Search — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+
+.sq{width:100%;box-sizing:border-box;font-size:1.1rem;padding:.7rem .9rem;border:1px solid var(--border);border-radius:10px;background:#fff;color:var(--ink)}
+.sf{margin:.6rem 0;font:inherit;padding:.4rem;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--ink);max-width:100%}
+#res{list-style:none;padding:0}#res li{padding:.9rem 0;border-bottom:1px solid var(--border)}.sv{margin:.3rem 0;line-height:1.8}.si{font-style:italic;color:var(--muted);font-size:.95rem}#res p{margin:.3rem 0}#more{margin:1rem 0;padding:.5rem 1rem}mark{background:#fbe7a8;color:inherit}</style></head>
+<body data-lang="both"><div class="wrap">
+<div class="apphead"><a class="brand" href="index.html"><span>&#x0950;</span> Shiva Purana</a>
+<div class="langset" role="group" aria-label="Language"><button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button></div></div>
+<h1><span class="bl-en lang-en">Search the Shiva Purana</span><span class="bl-mr lang-mr">शिवपुराणात शोधा</span></h1>
+<input class="sq" id="q" type="search" autocomplete="off" aria-label="Search" placeholder="ज्योतिर्लिङ्ग · bilva · पार्वती तप · 2.1.1.5">
+<select class="sf" id="unit" aria-label="Saṁhitā"><option value="">All parts · सर्व भाग</option></select>
+<p class="meta" id="st" aria-live="polite">24,671 verses · श्लोक</p><ul id="res"></ul><button type="button" id="more" hidden>Show more · आणखी</button>
+<p class="meta"><span class="bl-en lang-en">Words match from the start, so “liṅga” also finds “liṅgam”. All the words you type must be in the same verse. A verse number such as 2.1.1.5 opens it directly.</span><span class="bl-mr lang-mr">शब्द सुरुवातीपासून जुळवले जातात, म्हणून “लिङ्ग” शोधल्यास “लिङ्गम्” सुद्धा सापडते. टाइप केलेले सर्व शब्द एकाच श्लोकात असणे आवश्यक आहे. २.१.१.५ सारखा श्लोक-क्रमांक थेट ते पान दाखवतो.</span></p>
+<p class="meta"><a href="https://modhare88.github.io/">All libraries · सर्व ग्रंथ</a></p>
+</div><script>
+(function(){
+var KEY='shiva-purana-lang';
+function lang(l){document.body.setAttribute('data-lang',l);document.querySelectorAll('[data-setlang]').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-setlang')===l)});try{localStorage.setItem(KEY,l)}catch(e){}}
+var l0='both';try{l0=localStorage.getItem(KEY)||'both'}catch(e){}lang(l0);
+document.querySelectorAll('[data-setlang]').forEach(function(b){b.addEventListener('click',function(){lang(b.getAttribute('data-setlang'))})});
+var $=function(i){return document.getElementById(i)},q=$('q'),sel=$('unit'),st=$('st'),ul=$('res'),more=$('more');
+var M=null,W={},T={},wait={},run=0,res=[],shown=20,terms=[];
+function load(src){return wait[src]||(wait[src]=new Promise(function(ok,no){var s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=function(){delete wait[src];s.remove();no(new Error(src))};document.head.appendChild(s)}))}
+window.SP={meta:function(m){M=m},words:function(k,w){W[k]=w},text:function(a,r){T[a]=r}};
+var NAS={'ङ':'कखगघ','ञ':'चछजझ','ण':'टठडढ','न':'तथदध','म':'पफबभ'};
+function clean(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ‌‍]/g,'').replace(/['’]/g,'')}
+function N(w){for(var n in NAS)w=w.replace(new RegExp(n+'्(?=['+NAS[n]+'])','g'),'ं');return /^[a-z0-9]/.test(w)?w.replace(/sh/g,'s'):w.replace(/[ंः्]+$/,'')}
+function toks(s){return (clean(s).match(/[ऀ-ॣॱ-ॿ]+|[a-z0-9]+/g)||[]).map(N)}
+var STOP=' the of and to in is that he it for with his be as by this who on are from one which you was all has or him not at an so then they their there when her them she we my your its have been were will may shall ';
+function shard(w){return /^[a-z0-9]/.test(w)?w.slice(0,2):'u'+('000'+w.charCodeAt(0).toString(16)).slice(-4)}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function mark(s){return String(s).split(/(\s+)/).map(function(p){var t=toks(p);return t.some(function(x){return terms.some(function(w){return x.indexOf(w)===0})})?'<mark>'+esc(p)+'</mark>':esc(p)}).join('')}
+function ad(id){var lo=0,hi=M.a.length-1;while(lo<hi){var m=(lo+hi+1)>>1;if(M.a[m][2]<=id)lo=m;else hi=m-1}return lo}
+function matches(w){var d=W[shard(w)]||{},got=new Map();Object.keys(d).forEach(function(k){if(k.indexOf(w)!==0)return;var id=0,score=k===w?2:1;d[k].split(',').forEach(function(x){id+=parseInt(x,36);if(!(got.get(id)>=score))got.set(id,score)})});return got}
+function draw(){var me=run,list=res.slice(0,shown),need={};list.forEach(function(h){need[h.a]=1});
+ Promise.all(Object.keys(need).map(function(a){return load('search/t/'+a+'.js')})).then(function(){if(me!==run)return;
+  ul.innerHTML=list.map(function(h){var A=M.a[h.a],v=T[h.a][h.id-A[2]];return '<li><a href="'+A[0]+'/verse-'+v[1]+'.html"><b>'+esc(v[0])+'</b></a> <span class="meta">'+esc(M.u[A[3]][1])+' · '+esc(A[1])+'</span><div class="deva sv">'+mark(v[2])+'</div><div class="si">'+mark(v[3])+'</div><p class="lang-en">'+mark(v[4])+'</p><p class="lang-mr">'+mark(v[5])+'</p></li>'}).join('');
+  more.hidden=res.length<=shown}).catch(fail)}
+function fail(){st.textContent='Could not load the search files. Check your connection and try again. · शोध फाइल्स लोड झाल्या नाहीत.'}
+function search(){var me=++run,text=q.value.trim(),f=sel.value;shown=20;res=[];ul.innerHTML='';more.hidden=true;
+ try{history.replaceState(null,'',text?'?q='+encodeURIComponent(text):location.pathname)}catch(e){}
+ if(!text){st.textContent='24,671 verses · श्लोक';return}
+ var num=text.replace(/[०-९]/g,function(c){return '०१२३४५६७८९'.indexOf(c)}).replace(/^verse\s+/i,'');
+ var isRef=/^(m|\d+)(\.\d+){1,3}$/i.test(num);
+ if(isRef){var pre=num.slice(0,num.lastIndexOf('.')).toUpperCase(),cand=M.a.map(function(a,i){return i}).filter(function(i){return M.a[i][4].toUpperCase()===pre});
+  st.textContent='…';
+  Promise.all(cand.map(function(a){return load('search/t/'+a+'.js')})).then(function(){if(me!==run)return;terms=[];
+   cand.forEach(function(a){T[a].forEach(function(v,i){if(v[0].toUpperCase()===num.toUpperCase())res.push({a:a,id:M.a[a][2]+i})})});
+   st.textContent=res.length?'':'No verse with that number · त्या क्रमांकाचा श्लोक नाही';draw()}).catch(fail);return}
+ terms=toks(text).filter(function(w){return w.length>1&&STOP.indexOf(' '+w+' ')<0});
+ if(!terms.length){st.textContent='Type a longer or less common word · मोठा किंवा कमी सामान्य शब्द टाका';return}
+ st.textContent='Searching… · शोधत आहे…';
+ Promise.all(terms.map(function(w){var k=shard(w);return M.s.indexOf(k)<0?null:load('search/w/'+k+'.js')})).then(function(){if(me!==run)return;
+  var sets=terms.map(matches),first=sets[0];
+  first.forEach(function(s,id){for(var i=1;i<sets.length;i++){if(!sets[i].has(id))return;s+=sets[i].get(id)}var a=ad(id);if(f===''||String(M.a[a][3])===f)res.push({id:id,a:a,s:s})});
+  res.sort(function(x,y){return y.s-x.s||x.id-y.id});
+  st.textContent=res.length?res.length.toLocaleString('en-IN')+' verses · श्लोक':'Nothing found · काही सापडले नाही';draw()}).catch(fail)}
+var timer;q.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(search,250)});sel.addEventListener('change',search);
+more.addEventListener('click',function(){shown+=20;draw()});
+load('search/meta.js').then(function(){M.u.forEach(function(u,i){var o=document.createElement('option');o.value=i;o.textContent=u[1]+' · '+u[2];sel.appendChild(o)});
+ q.value=new URLSearchParams(location.search).get('q')||q.value;if(q.value)search()}).catch(fail);
+})();
+</script></body></html>

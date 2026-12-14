@@ -1,0 +1,1 @@
+SP.words("cy",{"cyutam":"gv","cyutas":"gw","cyavana":"3yy,r,1k,1lq,3w1,qk,2ov,4ju","cyavaneya":"3yy","cyavanih":"419,3","cyavanas":"41c,a3l","cyavate":"7ml,2r6","cyavanotha":"9j0","cyavanirbhrguvamsajah":"a9k","cymbals":"ac5","cyavanopi":"cyf","cyavanasya":"e4x","cyutah":"e8l","cyavanasca":"hi9","cyutastasmadaumam":"iar"});

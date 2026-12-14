@@ -1,0 +1,1 @@
+SP.words("uj",{"ujjvalakrtayo":"b1","ujjaguh":"3m3","ujjahara":"3y7","ujjhita":"7e4","ujjivitamstu":"8wh","ujjvalam":"axg,1","ujjayini":"b1n,b,1,1v,jl,1c","ujjayinyam":"b1n,b,1,1v","ujjayinyamabhudraja":"bnf","ujjayinyascaturdvaram":"bnq","ujjayinis":"bnq","ujjayinya":"bor","ujjasitasca":"ej6,1t"});

@@ -1,0 +1,1 @@
+SP.words("ig",{"ignorance":"z,2t,54,2e,6f,10,fy,46,1h,18,1p,18,d8,1,cl,4u,2w,r,na,10,3f,1,1ad,18i,9x,ah,tx,gu,1wl,fm,tg,22z,u,2r,1e,m,2,h,3u,fa,dd,4,1v7,h5,f,r,e,13,1,ab,kc,i0,7f,5,13b,a,4b,4r","ignorant":"1io,7,r8,1ul,1t,2a,4e,1i,9m,j0,1k0,218,11f,vm,6a,3f,2ec,1ek,19g,3z,sn,1s3","ignoble":"6n7"});

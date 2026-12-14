@@ -1,0 +1,1 @@
+SP.words("ir",{"iron":"3l,gr,8m,1b,7g,7s,7q,3k7,4b,1f0,ci,8j,8,3,jf,94,1,162,2iw,1e7,4,p,1y,2,3,1,3,6,9,5,b,7,2,a,2,3,6,5,fq,2hm,jy,am,16,m2,mi,i,cy","iritah":"oj,age,3sh,j,gd,9r,5,1","irresistible":"30w,1cg,fz,1sw,267,g8,1jx,e","irons":"ddf,3l1","irsyaya":"doa,2mu,te","irinyaya":"frc"});

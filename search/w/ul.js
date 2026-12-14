@@ -1,0 +1,1 @@
+SP.words("ul",{"ultimate":"fc,32i,eb5,uq,1h,7v","ullasyollasya":"39v","ulkavrstirabhuttatra":"3sq","uluki":"68i,7r5","ullanghya":"8se","ulkamukhayagniketave":"8yb","ullasatkandukasphalatisronitakarambuja":"9dr","uluko":"9jn,7yr","uluka":"9jn,2,3kb,4ee","ulkapate":"9vn","ulkapataisca":"d22","ulbanam":"eom"});

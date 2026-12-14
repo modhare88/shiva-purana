@@ -1,0 +1,1 @@
+SP.words("cc",{"cchatram":"3g1","cchatritam":"5w4","cchinnam":"6s4","cchittva":"7rv","cchinnadhanva":"7s0,7l","cchandayamasa":"91i","cchindanvrksananekasah":"ax8","cchalitosmi":"b0c","cchalam":"bar","cchinnabhinnangamanasau":"gs8","cchardyamatisare":"iw4"});
