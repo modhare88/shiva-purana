@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 4 — Chañchulāsadgativarṇana — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Mahātmya — Prologue</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 4 — Chañchulāsadgativarṇana</a><span>&rsaquo;</span><span class="here">Adhyāya 4 — Chañchulāsadgativarṇana</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 4 — Chañchulāsadgativarṇana</span><span class="bl-mr lang-mr">चतुर्थोऽध्यायः — चञ्चुलासद्गतिवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">चतुर्थोऽध्यायः — चञ्चुलासद्गतिवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">The good destiny of Chañchulā</span><span class="bl-mr lang-mr">चंचुलेची सद्गती</span> &middot; <span class="bl-en lang-en">50 verses</span><span class="bl-mr lang-mr">50 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The brāhmaṇa answers Cañchulā&#x27;s lament with the teaching that saves her: repentance itself is the supreme expiation, and hearing the Śiva Purāṇa purifies the mind as cleaning purifies a mirror. From hearing comes meditation, from meditation knowledge, from knowledge liberation — even for one who only hears, the meditation is accomplished in another birth. Cañchulā, her renunciation now arisen, begs to be rescued from the ocean of hell, takes refuge with the brāhmaṇa as her guru, hears the whole Purāṇa at Gokarṇa, and lives a life of bathing, ash, rudrākṣa and japa until, her time complete, she gives up her body and is carried to Śiva&#x27;s city. There she beholds the five-faced, blue-throated Mahādeva with Gaurī at his side, and Pārvatī, with love, makes her her own companion. The chapter is the good destiny — sadgati — of the colophon.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ब्राह्मण चंचुलेच्या विलापाला तिला वाचवणाऱ्या शिक्षणाने उत्तर देतो: पश्चात्ताप हीच सर्वोच्च प्रायश्चित्त आहे, आणि शिवपुराणाचे श्रवण स्वच्छतेने आरसा शुद्ध होतो तसे मन शुद्ध करते. श्रवणातून ध्यान, ध्यानातून ज्ञान, ज्ञानातून मुक्ती — केवळ ऐकणाऱ्यालाही दुसऱ्या जन्मात ध्यान साधते. चंचुला, तिच्यात निर्वेद उत्पन्न झालेली, नरकसागरातून वाचवण्याची भीक मागते, ब्राह्मणाला गुरु म्हणून शरण जाते, गोकर्णात संपूर्ण पुराण ऐकते, आणि स्नान, भस्म, रुद्राक्ष आणि जप यांचे जीवन जगते जोवर, काळ पूर्ण झाल्यावर, ती देह त्यागते आणि शिवपुरीला नेली जाते. तेथे ती गौरीसह पंचमुख, नीलकंठ महादेवाला पाहते, आणि पार्वती प्रेमाने तिला आपली सखी करते. अध्याय हा पुष्पिकेतील सद्गती आहे.</p></div>
+<div class="recnote"><b>Textual note.</b> This Mahātmya is Skanda Purāṇa material, printed as a prologue to the Śiva Purāṇa in the Kashi 1906 seven-saṁhitā edition (Gita Press; J. L. Shastri, Motilal Banarsidass, 1970). It is not part of the seven saṁhitās of the Śiva Purāṇa proper. Devanagari follows the proofread sanskritdocuments.org edition (class nasals); readings that differ from the printed ITRANS text are recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for this text in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Repentance is the supreme expiation of sin</span><span class="bl-mr lang-mr">पश्चात्ताप ही पापाची सर्वोच्च प्रायश्चित्त आहे</span></li><li><span class="bl-en lang-en">Hearing the Śiva Purāṇa purifies the mind like a cleaned mirror</span><span class="bl-mr lang-mr">शिवपुराणाचे श्रवण स्वच्छ आरशाप्रमाणे मन शुद्ध करते</span></li><li><span class="bl-en lang-en">From hearing to meditation, knowledge and liberation</span><span class="bl-mr lang-mr">श्रवणातून ध्यान, ज्ञान आणि मुक्ती</span></li><li><span class="bl-en lang-en">Cañchulā takes refuge with the brāhmaṇa as her guru</span><span class="bl-mr lang-mr">चंचुला ब्राह्मणाला गुरु म्हणून शरण जाते</span></li><li><span class="bl-en lang-en">A life of bathing, ash, rudrākṣa and japa at Gokarṇa</span><span class="bl-mr lang-mr">गोकर्णात स्नान, भस्म, रुद्राक्ष आणि जप यांचे जीवन</span></li><li><span class="bl-en lang-en">The vimāna, Śiva&#x27;s city, and Pārvatī&#x27;s companionship</span><span class="bl-mr lang-mr">विमान, शिवपुरी आणि पार्वतीची सख्यता</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 50 verses</a></li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">M.4.1</span>
+  <span><span class="deva verse-first">दिष्ट्या काले प्रबुद्धासि शिवानुग्रहतो वराम् । इमां शिवपुराणस्य श्रुत्वा वैराग्यवत्कथाम् ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">M.4.2</span>
+  <span><span class="deva verse-first">मा भैषीर्द्विजपत्नि त्वं शिवस्य शरणं व्रज । शिवानुग्रहतः सर्वं पापं सद्यो विनश्यति ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">M.4.3</span>
+  <span><span class="deva verse-first">वक्ष्यामि ते परं वस्तु शिवकीर्तिसमन्वितम् । भविष्यति गतिर्येन सर्वदा ते सुखावहा ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">M.4.4</span>
+  <span><span class="deva verse-first">सत्कथाश्रवणादेव जाता ते मतिरीदृशी । पश्चात्तापान्विता शुद्धा वैराग्यं विषयेषु च ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">M.4.5</span>
+  <span><span class="deva verse-first">पश्चात्तापः पापकृतां पापानां निष्कृतिः परा । सर्वेषां वर्णितं सद्भिः सर्वपापविशोधनम् ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">M.4.6</span>
+  <span><span class="deva verse-first">पश्चात्तापेनैव शुद्धिः प्रायश्चित्तं करोति सः । यथोपदिष्टं सद्भिर्हि सर्वपापविशोधनम् ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">M.4.7</span>
+  <span><span class="deva verse-first">प्रायश्चित्तमधीकृत्य विधिवन्निर्भयः पुमान् । न याति सुगतिं प्रायः पश्चात्तापी न संशयः ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">M.4.8</span>
+  <span><span class="deva verse-first">एतच्छिवपुराणस्य कथाश्रवणतो यथा । जायते चित्तशुद्धिर्हि न तथान्यैरुपायतः ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">M.4.9</span>
+  <span><span class="deva verse-first">शोध्यमानं दर्पणं हि यथा भवति निर्मलम् । तथैतत्कथया चेतो विशुद्धिं यात्यसंशयम् ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">M.4.10</span>
+  <span><span class="deva verse-first">विशुद्धे चेतसि शिवो नृणां तिष्ठति साम्बिकः । ततो याति विशुद्धात्मा साम्बशम्भोः परं पदम् ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">M.4.11</span>
+  <span><span class="deva verse-first">अतः सर्वस्य वर्गस्यैतत्कथासाधनं मतम् । एतदर्थं महादेवो निर्ममे त्वाग्रहादिमाम् ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">M.4.12</span>
+  <span><span class="deva verse-first">कथया सिध्यति ध्यानमनया गिरिजापतेः । ध्यानाज्ज्ञानं परं तस्मात् कैवल्यं भवति ध्रुवम् ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">M.4.13</span>
+  <span><span class="deva verse-first">असिद्धशङ्करध्यानः कथामेव शृणोति यः । स प्राप्यान्यभवे ध्यानं शम्भोर्याति परां गतिम् ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">M.4.14</span>
+  <span><span class="deva verse-first">एतत्कथाश्रवणतः कृत्वा ध्यानमुमापतेः । ते पश्चात्तापिनः पापा बहवः सिद्धिमागताः ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">M.4.15</span>
+  <span><span class="deva verse-first">सर्वेषां श्रेयसां बीजं सत्कथाश्रवणं नृणाम् । यथावर्त्म समाराध्यं भवबन्धगदापहम् ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">M.4.16</span>
+  <span><span class="deva verse-first">कथाश्रवणतः शम्भोर्मननाच्च ततो हृदा । निदिध्यासनतश्चैव चित्तशुद्धिर्भवत्यलम् ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">M.4.17</span>
+  <span><span class="deva verse-first">अतो भक्तिर्महेशस्य पुत्राभ्यां भवति ध्रुवम् । तदनुग्रहतो दिव्या ततो मुक्तिर्न संशयः ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">M.4.18</span>
+  <span><span class="deva verse-first">तद्विहीनः पशुर्ज्ञेयो मायाबन्धनसक्तधीः । संसारबन्धनान्नैव मुक्तो भवति स ध्रुवम् ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">M.4.19</span>
+  <span><span class="deva verse-first">अतो हि द्विजपत्नि त्वं विषयेभ्यो निवृत्तधीः । शृणु शम्भोः कथां चैतां भक्त्या परमपावनीम् ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">M.4.20</span>
+  <span><span class="deva verse-first">शृण्वन्त्याः सत्कथामेतां शङ्करस्य परात्मनः । शुद्धिमेष्यति चेतस्ते ततो मुक्तिमवाप्स्यसि ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">M.4.21</span>
+  <span><span class="deva verse-first">ध्यायतः शिवपादाब्जं चेतसा निर्मलेन वै । एकेन जन्मना मुक्तिः सत्यं सत्यं वदाम्यहम् ॥</span><span class="verse-spk">ब्राह्मणः &rarr; चञ्चुला</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">M.4.22</span>
+  <span><span class="deva verse-first">इत्युक्त्वा स द्विजवरो वरः शैवः कृपार्द्रधीः । तूष्णीं बभूव शुद्धात्मा शिवध्यानपरायणः ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">M.4.23</span>
+  <span><span class="deva verse-first">अथ बिन्दुगपत्नि सा चञ्चुलाह्वा प्रसन्नधीः । इत्युक्ता तेन विप्रेण समासीद्बाष्पलोचना ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">M.4.24</span>
+  <span><span class="deva verse-first">पपातारं द्विजेन्द्रस्य पादयोस्तस्य हृष्टधीः । चञ्चुला साञ्जलिः सा च कृतार्थास्मीत्यभाषत ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">M.4.25</span>
+  <span><span class="deva verse-first">अथ सोत्थाय सातङ्का साञ्जलिर्गद्गदाक्षरम् । तमुवाच महाशैवं द्विजं वैराग्ययुक् सुधीः ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">M.4.26</span>
+  <span><span class="deva verse-first">ब्रह्मन् शैववर स्वामिन् धन्यस्त्वं परमार्थदृक् । परोपकारनिरतो वर्णनीयः सुसाधुषु ॥</span><span class="verse-spk">चञ्चुला &rarr; ब्राह्मण</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">M.4.27</span>
+  <span><span class="deva verse-first">उद्धरोद्धर मां साधो पतन्तीं नरकार्णवे । श्रुत्वा यां सुकथां शैवीं पुराणार्थविजृम्भिताम् ॥</span><span class="verse-spk">चञ्चुला &rarr; ब्राह्मण</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">M.4.28</span>
+  <span><span class="deva verse-first">विरक्तधीरहं जाता विषयेभ्यश्च सर्वतः । सुश्रद्धा महती ह्येतत्पुराणश्रवणेऽधुना ॥</span><span class="verse-spk">चञ्चुला &rarr; ब्राह्मण</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">M.4.29</span>
+  <span><span class="deva verse-first">इत्युक्त्वा साञ्जलिः सा वै सम्प्राप्य तदनुग्रहम् । तत्पुराणं श्रोतुकामातिष्ठत्तत्सेवने रता ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">M.4.30</span>
+  <span><span class="deva verse-first">अथ शैववरो विप्रस्तस्मिन्नेव स्थले सुधीः । सत्कथां श्रावयामास तत्पुराणस्य तां स्त्रियम् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">M.4.31</span>
+  <span><span class="deva verse-first">इत्थं तस्मिन् महाक्षेत्रे तस्मादेव द्विजोत्तमात् । कथां शिवपुराणस्य सा शुश्राव महोत्तमाम् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">M.4.32</span>
+  <span><span class="deva verse-first">भक्तिज्ञानविरागाणां वर्धिनीं मुक्तिदायिनीम् । बभूव सुकृतार्था सा श्रुत्वा तां सत्कथां पराम् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">M.4.33</span>
+  <span><span class="deva verse-first">सद्गुरोस्तस्य कृपया शुद्धचित्ता च सा द्रुतम् । शिवानुग्रहतः शम्भोः रूपध्यानमवाप ह ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">M.4.34</span>
+  <span><span class="deva verse-first">इत्थं सद्गुरुमाश्रित्य सा प्राप्तशिवसन्मतिः । दध्यौ मुहुर्मुहुः शम्भोश्चिदानन्दमयं वपुः ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">M.4.35</span>
+  <span><span class="deva verse-first">स्नात्वा तीर्थजले नित्यं जटावल्कलधारिणी । भस्मोद्धूलितसर्वाङ्गी रुद्राक्षकृतभूषणा ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">M.4.36</span>
+  <span><span class="deva verse-first">शिवनामजपासक्ता वाग्यता मितभोजना । गुरूपदिष्टमार्गेण सा शिवं समतोषयत् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">M.4.37</span>
+  <span><span class="deva verse-first">एवं तस्याश्चञ्चुलायाः कुर्वन्त्या ध्यानमुत्तमम् । बहुकालो व्यतीयाय शम्भोस्तत्रैव शौनक ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">M.4.38</span>
+  <span><span class="deva verse-first">अथ कालेन पूर्णेन भक्तित्रिकसमन्विता । समुत्ससर्ज देहं स्वमनायासेन चञ्चुला ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">M.4.39</span>
+  <span><span class="deva verse-first">विमानं द्रुतमायान्तं प्रेषितं त्रिपुरारिणा । दिव्यं स्वगणसंयुक्तं नानाशोभासमन्वितम् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">M.4.40</span>
+  <span><span class="deva verse-first">अथ तत्र समारूढा महेशानुचरैर्वरैः । नीता शिवपुरीं सद्यो ध्वस्तसर्वमला च सा ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">M.4.41</span>
+  <span><span class="deva verse-first">दिव्यरूपधरा दिव्या दिव्यावयवशालिनी । चन्द्रार्धशेखरा गौरी विलसद्दिव्यभूषणा ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">M.4.42</span>
+  <span><span class="deva verse-first">गत्वा तत्र महादेवं सा ददर्श त्रिलोचनम् । विष्णुब्रह्मादिभिर्देवैः सेव्यमानं सनातनम् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">M.4.43</span>
+  <span><span class="deva verse-first">गणेशभृङ्गिनन्दीशवीरभद्रेश्वरादिभिः । उपास्यमानं सद्भक्त्या कोटिसूर्यसमप्रभम् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">M.4.44</span>
+  <span><span class="deva verse-first">नीलग्रीवं पञ्चवक्त्रं त्र्यम्बकं चन्द्रशेखरम् । वामाङ्गे बिभ्रतं गौरीं विद्युत्पुञ्जसमप्रभाम् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">M.4.45</span>
+  <span><span class="deva verse-first">कर्पूरगौरं गौरीशं सर्वालङ्कारधारिणम् । सितभस्मलसद्देहं सितवस्त्रं महोज्ज्वलम् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">M.4.46</span>
+  <span><span class="deva verse-first">दृष्ट्वैवं शङ्करं नारी सा मुमोदाति चञ्चुला । सुसम्भ्रमान्महाप्रीता प्रणनाम पुनः पुनः ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">M.4.47</span>
+  <span><span class="deva verse-first">साञ्जलिः सा मुदा प्रेम्णा सन्तुष्टा च विनीतका । आनन्दाश्रुजलैर्युक्ता रोमहर्षसमन्विता ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">M.4.48</span>
+  <span><span class="deva verse-first">अथ सा वै करुणया पार्वत्या शङ्करेण च । समानीतोपकण्ठं हि सुदृष्ट्या च विलोकिता ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">M.4.49</span>
+  <span><span class="deva verse-first">पार्वत्या सा कृता प्रीत्या स्वसखी दिव्यरूपिणी । दिव्यसौख्यान्विता तत्र चञ्चुला बिन्दुगप्रिया ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">M.4.50</span>
+  <span><span class="deva verse-first">तस्मिँल्लोके परानन्दघनज्योतिषि शाश्वते । लब्ध्वा निवासमचलं लेभे सुखमनाहतम् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-03/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 3 — Chañchulāvairāgyavarṇana</div></a><a class="next" href="../adhyaya-05/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 5 — Bindugasadgativarṇana</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
