@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 8 — Śabdabrahmatanuvarṇana — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Rudra Saṃhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Sṛṣṭi Khaṇḍa</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 8 — Śabdabrahmatanuvarṇana</a><span>&rsaquo;</span><span class="here">Adhyāya 8 — Śabdabrahmatanuvarṇana</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 8 — Śabdabrahmatanuvarṇana</span><span class="bl-mr lang-mr">अष्टमोऽध्यायः — शब्दब्रह्मतनुवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">अष्टमोऽध्यायः — शब्दब्रह्मतनुवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">The liṅga reveals itself as the body of sound, Oṁ</span><span class="bl-mr lang-mr">लिंग शब्दाचे शरीर म्हणून, ॐ म्हणून प्रकट होते</span> &middot; <span class="bl-en lang-en">53 verses</span><span class="bl-mr lang-mr">53 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The eighth adhyāya answers the question the fiery liṅga posed: what is this form that has neither beginning nor end? It is sound itself — Oṁ, the three letters A, U and M with the nāda above them, shining on the liṅga like sun, fire and moon. From those letters the world is born, first as a golden egg floating on the waters, then as heaven and earth. The chapter then maps the whole alphabet onto Śiva’s body, letter by letter, so that the Lord who could not be measured is known as the very sound by which all things are named.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आठवा अध्याय अग्निमय लिंगाने उपस्थित केलेल्या प्रश्नाचे उत्तर देतो: आदि-अंत नसलेले हे रूप कोणते? ते स्वतः शब्द आहे — ॐ, नादासह अ, उ, म ही तीन अक्षरे, लिंगावर सूर्य, अग्नी आणि चंद्र यांप्रमाणे तेजस्वी. त्या अक्षरांपासून जग जन्मते, प्रथम जलावर तरंगणारे सुवर्ण अंडे, मग स्वर्ग आणि पृथ्वी. मग अध्याय संपूर्ण वर्णमाला अक्षरशः शिवांच्या शरीरावर मांडतो, जेणेकरून मोजता न येणारा प्रभू सर्व वस्तूंना नाव देणाऱ्या शब्दरूपातच जाणला जावा.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the sanskritdocuments.org ITRANS text, with anusvāra rendered as the homorganic class nasal before stops (e.g. शङ्करः, सञ्ज्ञा); the reading is identical. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">The sound Oṁ heard upon the liṅga</span><span class="bl-mr lang-mr">लिंगावर ऐकू येणारा ॐ ध्वनी</span></li><li><span class="bl-en lang-en">A, U, M and the nāda</span><span class="bl-mr lang-mr">अ, उ, म आणि नाद</span></li><li><span class="bl-en lang-en">The golden egg upon the waters</span><span class="bl-mr lang-mr">जलावर सुवर्ण अंडे</span></li><li><span class="bl-en lang-en">Heaven, earth and Brahmā from the egg</span><span class="bl-mr lang-mr">अंड्यातून स्वर्ग, पृथ्वी आणि ब्रह्मदेव</span></li><li><span class="bl-en lang-en">The Vedas acclaim the Lord</span><span class="bl-mr lang-mr">वेदांचा प्रभूजयजयकार</span></li><li><span class="bl-en lang-en">The alphabet as Śiva’s body</span><span class="bl-mr lang-mr">वर्णमाला म्हणजे शिवांचे शरीर</span></li><li><span class="bl-en lang-en">The five great mantras</span><span class="bl-mr lang-mr">पाच महान मंत्र</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 53 verses</a></li></ul><p class="meta"><a href="../../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">2.1.8.1</span>
+  <span><span class="deva verse-first">एवं तयोर्मुनिश्रेष्ठ दर्शनं काङ्क्षमाणयोः । विगर्वयोश्च सुरयोः सदा नौ स्थितयोर्मुने ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">2.1.8.2</span>
+  <span><span class="deva verse-first">दयालुरभवच्छम्भुर्दीनानां प्रतिपालकः । गर्विणां गर्वहर्ता च सर्वेषां प्रभुरव्ययः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">2.1.8.3</span>
+  <span><span class="deva verse-first">तदा समभवत्तत्र नादो वै शब्दलक्षणः । ओमोमिति सुरश्रेष्ठात्सुव्यक्तः प्लुतलक्षणः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">2.1.8.4</span>
+  <span><span class="deva verse-first">किमिदं त्विति सञ्चिन्त्य मया तिष्ठन्महास्वनः । विष्णुः सर्वसुराराध्यो निर्वैरस्तुष्टचेतसा ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">2.1.8.5</span>
+  <span><span class="deva verse-first">लिङ्गस्य दक्षिणे भागे तथापश्यत्सनातनम् । आद्यं वर्णमकाराख्यमुकारं चोत्तरे ततः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">2.1.8.6</span>
+  <span><span class="deva verse-first">मकारं मध्यतश्चैव नादमन्तेऽस्य चोमिति । सूर्यमण्डलवद् दृष्ट्वा वर्णमाद्यं तु दक्षिणे ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">2.1.8.7</span>
+  <span><span class="deva verse-first">उत्तरे पावकप्रख्यमुकारमृषिसत्तम । शीतांशुमण्डलप्रख्यं मकारं तस्य मध्यतः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">2.1.8.8</span>
+  <span><span class="deva verse-first">तस्योपरि तदापश्यच्छुद्धस्फटिकसुप्रभम् । तुरीयातीतममलं निष्कलं निरुपद्रवम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">2.1.8.9</span>
+  <span><span class="deva verse-first">निर्द्वन्द्वं केवलं शून्यं बाह्याभ्यन्तरवर्जितम् । सबाह्याभ्यन्तरे चैव बाह्याभ्यन्तरसंस्थितम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">2.1.8.10</span>
+  <span><span class="deva verse-first">आदिमध्यान्तरहितमानन्दस्यादिकारणम् । सत्यमानन्दममृतं परं ब्रह्मपरायणम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">2.1.8.11</span>
+  <span><span class="deva verse-first">कुत एवात्र सम्भूतः परीक्षावोऽग्निसम्भवम् । अधो गमिष्याम्यनलस्तम्भस्यानुपमस्य च ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">2.1.8.12</span>
+  <span><span class="deva verse-first">वेदशब्दोभयावेशं विश्वात्मानं व्यचिन्तयत् । तदाभवदृषिस्तत्र ऋषेः सारतमः स्मृतः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">2.1.8.13</span>
+  <span><span class="deva verse-first">तेनैव ऋषिणा विष्णुर्ज्ञातवान्परमेश्वरम् । महादेवं परं ब्रह्म शब्दब्रह्मतनुं परम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">2.1.8.14</span>
+  <span><span class="deva verse-first">चिन्तया रहितो रुद्रो वाचो यन्मनसा सह । अप्राप्य तन्निवर्तन्ते वाच्यस्त्वेकाक्षरेण सः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">2.1.8.15</span>
+  <span><span class="deva verse-first">एकाक्षरेण तद्वाक्यमृतं परमकारणम् । सत्यमानन्दममृतं परं ब्रह्म परात्परम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">2.1.8.16</span>
+  <span><span class="deva verse-first">एकाक्षरादकाराख्याद्भगवान्बीजकोऽण्डजः । एकाक्षरादुकाराख्याद्धरिः परमकारणम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">2.1.8.17</span>
+  <span><span class="deva verse-first">एकाक्षरान्मकाराख्याद्भगवान्नीललोहितः । सर्गकर्ता त्वकाराख्यो ह्युकाराख्यस्तु मोहकः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">2.1.8.18</span>
+  <span><span class="deva verse-first">मकाराख्यस्तु यो नित्यमनुग्रहकरोऽभवत् । मकाराख्यो विभुर्बीजी ह्यकारो बीज उच्यते ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">2.1.8.19</span>
+  <span><span class="deva verse-first">उकाराख्यो हरिर्योनिः प्रधानपुरुषेश्वरः । बीजी च बीजं तद्योनिर्नादाख्यश्च महेश्वरः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">2.1.8.20</span>
+  <span><span class="deva verse-first">बीजी विभज्य चात्मानं स्वेच्छया तु व्यवस्थितः । अस्य लिङ्गादभूद् बीजमकारो बीजिनः प्रभोः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">2.1.8.21</span>
+  <span><span class="deva verse-first">उकारयोनौ निःक्षिप्तमवर्धत समन्ततः । सौवर्णमभवच्चाण्डमावेद्यं तदलक्षणम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">2.1.8.22</span>
+  <span><span class="deva verse-first">अनेकाब्दं तथा चाप्सु दिव्यमण्डं व्यवस्थितम् । ततो वर्षसहस्रान्ते द्विधा कृतमजोद्भवम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">2.1.8.23</span>
+  <span><span class="deva verse-first">अण्डमप्सु स्थितं साक्षाद् व्याघातेनेश्वरेण तु । तथास्य सुशुभं हैमं कपालं चोर्ध्वसंस्थितम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">2.1.8.24</span>
+  <span><span class="deva verse-first">जज्ञे सा द्यौस्तदपरं पृथिवी पञ्चलक्षणा । तस्मादण्डाद्भवो जज्ञे ककाराख्यश्चतुर्मुखः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">2.1.8.25</span>
+  <span><span class="deva verse-first">स स्रष्टा सर्वलोकानां स एव त्रिविधः प्रभुः । एवमोमोमिति प्रोक्तमित्याहुर्यजुषां वराः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">2.1.8.26</span>
+  <span><span class="deva verse-first">यजुषां वचनं श्रुत्वा ऋचः सामानि सादरम् । एवमेव हरे ब्रह्मन्नित्याहुश्चावयोस्तदा ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">2.1.8.27</span>
+  <span><span class="deva verse-first">ततो विज्ञाय देवेशं यथावच्छक्तिसम्भवैः । मन्त्रैर्महेश्वरं देवं तुष्टाव सुमहोदयम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">2.1.8.28</span>
+  <span><span class="deva verse-first">एतस्मिन्नन्तरेऽन्यच्च रूपमद्भुतसुन्दरम् । ददर्श च मया सार्धं भगवान्विश्वपालकः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">2.1.8.29</span>
+  <span><span class="deva verse-first">पञ्चवक्त्रं दशभुजं गौरकर्पूरवन्मुने । नानाकान्तिसमायुक्तं नानाभूषणभूषितम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">2.1.8.30</span>
+  <span><span class="deva verse-first">महोदारं महावीर्यं महापुरुषलक्षणम् । तं दृष्ट्वा परमं रूपं कृतार्थोऽभून्मया हरिः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">2.1.8.31</span>
+  <span><span class="deva verse-first">अथ प्रसन्नो भगवान्महेशः परमेश्वरः । दिव्यं शब्दमयं रूपमाख्याय प्रहसन्स्थितः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">2.1.8.32</span>
+  <span><span class="deva verse-first">अकारस्तस्य मूर्धा हि ललाटो दीर्घ उच्यते । इकारो दक्षिणं नेत्रमीकारो वामलोचनम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">2.1.8.33</span>
+  <span><span class="deva verse-first">उकारो दक्षिणं श्रोत्रमूकारो वाम उच्यते । ऋकारो दक्षिणं तस्य कपोलं परमेष्ठिनः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">2.1.8.34</span>
+  <span><span class="deva verse-first">वामं कपोलमॄकारो लृ लॄ नासापुटे उभे । एकारश्चोष्ठ ऊर्ध्वश्च ह्यैकारस्त्वधरो विभोः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">2.1.8.35</span>
+  <span><span class="deva verse-first">ओकारश्च तथौकारो दन्तपङ्क्तिद्वयं क्रमात् । अमस्तु तालुनी तस्य देवदेवस्य शूलिनः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">2.1.8.36</span>
+  <span><span class="deva verse-first">कादिपञ्चाक्षराण्यस्य पञ्च हस्ताश्च दक्षिणे । चादिपञ्चाक्षराण्येवं पञ्च हस्तास्तु वामतः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">2.1.8.37</span>
+  <span><span class="deva verse-first">टादिपञ्चाक्षरं पादास्तादि पञ्चाक्षरं तथा । पकार उदरं तस्य फकारः पार्श्व उच्यते ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">2.1.8.38</span>
+  <span><span class="deva verse-first">बकारो वामपार्श्वस्तु भकारः स्कन्ध उच्यते । मकारो हृदयं शम्भोर्महादेवस्य योगिनः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">2.1.8.39</span>
+  <span><span class="deva verse-first">यकारादिसकारान्ता विभोर्वै सप्तधातवः । हकारो नाभिरूपो हि क्षकारो घ्राण उच्यते ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">2.1.8.40</span>
+  <span><span class="deva verse-first">एवं शब्दमयं रूपमगुणस्य गुणात्मनः । दृष्ट्वा तमुमया सार्धं कृतार्थोऽभून्मया हरिः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">2.1.8.41</span>
+  <span><span class="deva verse-first">एवं दृष्ट्वा महेशानं शब्दब्रह्मतनुं शिवम् । प्रणम्य च मया विष्णुः पुनश्चापश्यदूर्ध्वतः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">2.1.8.42</span>
+  <span><span class="deva verse-first">ओङ्कारप्रभवं मन्त्रं कलापञ्चकसंयुतम् । शुद्धस्फटिकसङ्काशं शुभाष्टत्रिंशदक्षरम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">2.1.8.43</span>
+  <span><span class="deva verse-first">मेधाकारमभूद्भूयः सर्वधर्मार्थसाधकम् । गायत्रीप्रभवं मन्त्रं सहितं वश्यकारकम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">2.1.8.44</span>
+  <span><span class="deva verse-first">चतुर्विंशतिवर्णाढ्यं चतुष्कालमनुत्तमम् । अथ पञ्चसितं मन्त्रं कलाष्टकसमायुतम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">2.1.8.45</span>
+  <span><span class="deva verse-first">आभिचारिकमत्यर्थं प्रायस्त्रिंशच्छुभाक्षरम् । यजुर्वेदसमायुक्तं पञ्चविंशच्छुभाक्षरम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">2.1.8.46</span>
+  <span><span class="deva verse-first">कलाष्टकसमायुक्तं सुश्वेतं शान्तिकं तथा । त्रयोदशकलायुक्तं बालाद्यैः सह लेहितम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">2.1.8.47</span>
+  <span><span class="deva verse-first">बभूवुरस्य चोत्पत्तिवृद्धिसंहारकारणम् । वर्णा एकाधिकाः षष्टिरस्य मन्त्रवरस्य तु ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">2.1.8.48</span>
+  <span><span class="deva verse-first">पुनर्मृत्युञ्जयं मन्त्रं पञ्चाक्षरमतः परम् । चिन्तामणिं तथा मन्त्रं दक्षिणामूर्तिसञ्ज्ञकम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">2.1.8.49</span>
+  <span><span class="deva verse-first">ततस्तत्त्वमसीत्युक्तं महावाक्यं हरस्य च । पञ्चमन्त्रांस्तथा लब्ध्वा जजाप भगवान्हरिः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">2.1.8.50</span>
+  <span><span class="deva verse-first">अथ दृष्ट्वा कलावर्णमृग्यजुःसामरूपिणम् । ईशानमीशमुकुटं पुरुषाख्यं पुरातनम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">2.1.8.51</span>
+  <span><span class="deva verse-first">अघोरहृदयं हृद्यं सर्वगुह्यं सदाशिवम् । वामपादं महादेवं महाभोगीन्द्रभूषणम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">2.1.8.52</span>
+  <span><span class="deva verse-first">विश्वतः पादवन्तं तं विश्वतोऽक्षिकरं शिवम् । ब्रह्मणोऽधिपतिं सर्गस्थितिसंहारकारणम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">2.1.8.53</span>
+  <span><span class="deva verse-first">तुष्टाव वाग्भिरिष्टाभिः साम्बं वरदमीश्वरम् । मया च सहितो विष्णुर्भगवांस्तुष्टचेतसा ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-07/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 7 — Viṣṇubrahmavivādavarṇana</div></a><a class="next" href="../adhyaya-09/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 9 — Śivatattvavarṇana</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
