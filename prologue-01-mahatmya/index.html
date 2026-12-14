@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahātmya — Prologue — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Shiva Purana</a><span>&rsaquo;</span>
+  <span class="here">Mahātmya — Prologue</span>
+</div>
+<h1><span class="bl-en lang-en">Mahātmya — Prologue</span><span class="bl-mr lang-mr">शिवमहापुराणमाहात्म्यम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">शिवमहापुराणमाहात्म्यम्</div>
+<p class="meta"><span class="bl-en lang-en">Prologue — from the Skanda Purāṇa</span><span class="bl-mr lang-mr">प्रस्तावना — स्कन्दपुराणातून</span> &middot; <span class="bl-en lang-en">7 adhyāyas</span><span class="bl-mr lang-mr">7 अध्याय</span> &middot; <span class="bl-en lang-en">373 verses</span><span class="bl-mr lang-mr">373 श्लोक</span></p>
+<div class="recnote"><b><span class="bl-en lang-en">Prologue.</span><span class="bl-mr lang-mr">प्रस्तावना.</span></b> <span class="bl-en lang-en">From the Skanda Purāṇa — a prologue to the Śiva Purāṇa, not one of its seven saṁhitās.</span><span class="bl-mr lang-mr">स्कन्दपुराणातून — शिवपुराणाची प्रस्तावना, त्याच्या सात संहितांपैकी एक नाही.</span></div>
+<div class="lang-en"><div class="trans-label">English</div><p>The seven-chapter Māhātmya printed at the start of the edition, from the Skanda Purāṇa. It is a prologue to the Śiva Purāṇa, not one of its seven saṁhitās.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आवृत्तीच्या सुरुवातीला छापलेले सात अध्यायांचे माहात्म्य, स्कन्दपुराणातून. ही शिवपुराणाची प्रस्तावना आहे, त्याच्या सात संहितांपैकी एक नाही.</p></div>
+<div class="lang-en"><div class="trans-label">English</div><p>Read first: the Māhātmya tells why the Śiva Purāṇa is heard and what hearing it gives, before Vidyeśvara Saṁhitā begins.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रथम वाचावे: माहात्म्य शिवपुराण का ऐकावे आणि ते ऐकल्याने काय मिळते हे सांगते, विद्येश्वरसंहिता सुरू होण्यापूर्वी.</p></div>
+<h2><span class="bl-en lang-en">Adhyāyas</span><span class="bl-mr lang-mr">अध्याय</span></h2>
+<a class="ch-card" href="adhyaya-01/index.html">
+  <h3>Adhyāya 1 — Tanmahimavarṇana</h3>
+  <div class="deva">प्रथमोऽध्यायः — तन्महिमवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The glorification of the Mahātmya</span><span class="bl-mr lang-mr">माहात्म्याचे महिमावर्णन</span> &middot; <span class="bl-en lang-en">51 verses</span><span class="bl-mr lang-mr">51 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Śaunaka asks Sūta for the essence of the Purāṇas and an easy remedy for Kali&#x27;s fallen people; Sūta praises the Śiva Purāṇa above all scriptures and lists its seven saṁhitās.</span><span class="bl-mr lang-mr">शौनक सूतांना पुराणांचे सार आणि कलियुगातील पतित लोकांसाठी सोपा उपाय विचारतो; सूत शिवपुराणाची सर्व शास्त्रांहून श्रेष्ठता सांगून त्याच्या सात संहितांची यादी देतो.</span></p></a><a class="ch-card" href="adhyaya-02/index.html">
+  <h3>Adhyāya 2 — Devarājamuktivarṇana</h3>
+  <div class="deva">द्वितीयोऽध्यायः — देवराजमुक्तिवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The liberation of Devarāja</span><span class="bl-mr lang-mr">देवराजाची मुक्ती</span> &middot; <span class="bl-en lang-en">40 verses</span><span class="bl-mr lang-mr">40 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Śaunaka asks who is purified by the story in Kali; Sūta names every kind of sinner, then tells of Devarāja, a murderous brāhmaṇa who, dying of fever after hearing Śiva&#x27;s story, is rescued from Yama by Śiva&#x27;s gaṇas.</span><span class="bl-mr lang-mr">शौनक कलियुगात कथेने कोण शुद्ध होतो असे विचारतो; सूत प्रत्येक प्रकारच्या पाप्यांची नावे सांगतो, मग देवराजाची कथा सांगतो — खुनी ब्राह्मण, तापाने मरताना शिवकथा ऐकून यमापासून शिवगणांकडून ज्याची सुटका होते.</span></p></a><a class="ch-card" href="adhyaya-03/index.html">
+  <h3>Adhyāya 3 — Chañchulāvairāgyavarṇana</h3>
+  <div class="deva">तृतीयोऽध्यायः — चञ्चुलावैराग्यवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The renunciation of Chañchulā</span><span class="bl-mr lang-mr">चंचुलेचे वैराग्य</span> &middot; <span class="bl-en lang-en">57 verses</span><span class="bl-mr lang-mr">57 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Śaunaka asks for another story; Sūta tells of Bāṣkala village and the brāhmaṇa Binduga and his wife Cañchulā, both sunk in adultery, until Cañchulā hears Śiva&#x27;s story at Gokarṇa and is seized by remorse and renunciation.</span><span class="bl-mr lang-mr">शौनक आणखी कथा विचारतो; सूत बाष्कल गावाची आणि ब्राह्मण बिंदुग व त्याची पत्नी चंचुला यांची कथा सांगतो — दोघेही व्यभिचारात बुडालेले — जोवर चंचुला गोकर्णात शिवकथा ऐकून पश्चात्तापाने आणि वैराग्याने व्यापली जात नाही.</span></p></a><a class="ch-card" href="adhyaya-04/index.html">
+  <h3>Adhyāya 4 — Chañchulāsadgativarṇana</h3>
+  <div class="deva">चतुर्थोऽध्यायः — चञ्चुलासद्गतिवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The good destiny of Chañchulā</span><span class="bl-mr lang-mr">चंचुलेची सद्गती</span> &middot; <span class="bl-en lang-en">50 verses</span><span class="bl-mr lang-mr">50 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The brāhmaṇa teaches Cañchulā that repentance is the supreme expiation and that hearing the Śiva Purāṇa purifies the mind like a cleaned mirror; she takes up meditation on Śiva under his guidance, gives up her body after a long time, and is carried by a divine vimāna to Śiva&#x27;s city, where she beholds Śiva and Pārvatī makes her her companion.</span><span class="bl-mr lang-mr">ब्राह्मण चंचुलेला शिकवतो की पश्चात्ताप ही सर्वोच्च प्रायश्चित्त आहे आणि शिवपुराणाचे श्रवण स्वच्छ केलेल्या आरशाप्रमाणे मन शुद्ध करते; ती त्याच्या मार्गदर्शनाखाली शिवाचे ध्यान धारण करते, दीर्घकाळानंतर देह त्यागते, आणि दिव्य विमानाने शिवपुरीला नेली जाते, जेथे ती शिवाला पाहते आणि पार्वती तिला आपली सखी करते.</span></p></a><a class="ch-card" href="adhyaya-05/index.html">
+  <h3>Adhyāya 5 — Bindugasadgativarṇana</h3>
+  <div class="deva">पञ्चमोऽध्यायः — बिन्दुगसद्गतिवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The good destiny of Binduga</span><span class="bl-mr lang-mr">बिन्दुगाची सद्गती</span> &middot; <span class="bl-en lang-en">60 verses</span><span class="bl-mr lang-mr">60 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Śaunaka asks what became of Cañchulā and her husband; Sūta tells how Cañchulā praised Umā, learned that her husband Binduga had died a sinner and become a piśāca on the Vindhya, and how Pārvatī sent Tumburu to recite the Śiva Purāṇa before him — hearing it, he was freed, took a divine form, and rose with his wife to Śiva&#x27;s abode.</span><span class="bl-mr lang-mr">शौनक चंचुला आणि तिच्या पतीचे काय झाले असे विचारतो; सूत सांगतो की चंचुलेने उमेची स्तुती केली, तिचा पती बिन्दुगा पापी होऊन मरण पावला व विन्ध्यावर पिशाच झाला हे कळले, आणि पार्वतीने तुम्बुरूला त्याच्यासमोर शिवपुराण ऐकवायला पाठवले — ते ऐकून तो मुक्त झाला, दिव्य रूप धारण केले आणि पत्नीसह शिवलोकी गेला.</span></p></a><a class="ch-card" href="adhyaya-06/index.html">
+  <h3>Adhyāya 6 — Śravaṇavidhivarṇana</h3>
+  <div class="deva">षष्ठोऽध्यायः — श्रवणविधिवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">The rule for hearing</span><span class="bl-mr lang-mr">श्रवणाचा विधी</span> &middot; <span class="bl-en lang-en">65 verses</span><span class="bl-mr lang-mr">65 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Śaunaka asks for the rule of hearing the Śiva Purāṇa; Sūta sets out the preparations, the invitation, the place and its adornment, the seating of speaker and hearers, the honour due to the purāṇa-knower, the hours and places of telling, and the opening worship of Gaṇeśa, the book and the speaker.</span><span class="bl-mr lang-mr">शौनक शिवपुराण ऐकण्याचा विधी विचारतो; सूत तयारी, निमंत्रण, स्थान आणि त्याची सजावट, वक्ता आणि श्रोत्यांची आसने, पुराणज्ञाचा सन्मान, कथनाचे समय आणि स्थान, आणि गणेश, पुस्तक व वक्ता यांची प्रारंभीची पूजा सांगतो.</span></p></a><a class="ch-card" href="adhyaya-07/index.html">
+  <h3>Adhyāya 7 — Vidhiniṣedhapustakavaktṛpūjanavarṇana</h3>
+  <div class="deva">सप्तमोऽध्यायः — विधिनिषेधपुस्तकवक्तृपूजनवर्णनम्</div>
+  <p class="meta"><span class="bl-en lang-en">Rules, prohibitions, and worship of the book and the speaker</span><span class="bl-mr lang-mr">विधिनिषेध आणि पुस्तक व वक्ता यांचे पूजन</span> &middot; <span class="bl-en lang-en">50 verses</span><span class="bl-mr lang-mr">50 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Śaunaka asks for the rule binding those who take the vow of hearing; Sūta sets out the initiation, the daily observances and fasts, the foods and acts to be avoided, the virtues to be kept, the fruits for every kind of hearer, and the closing rite — the worship of the book and the speaker, the homa, and the gifts that complete the vow.</span><span class="bl-mr lang-mr">शौनक श्रवणव्रत घेणाऱ्यांवर बंधनकारक नियम विचारतो; सूत दीक्षा, नित्य आचरण आणि उपवास, वर्ज्य अन्ने आणि कृती, पाळावयाचे गुण, प्रत्येक प्रकारच्या श्रोत्यासाठी फळे, आणि समापन विधी — पुस्तक आणि वक्ता यांचे पूजन, होम आणि व्रत पूर्ण करणारी दाने सांगतो.</span></p></a>
+<div class="pagenav"><a href="../index.html"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></div></a><a class="next" href="../samhita-01-vidyeshvara/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Vidyeśvara Saṁhitā</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
