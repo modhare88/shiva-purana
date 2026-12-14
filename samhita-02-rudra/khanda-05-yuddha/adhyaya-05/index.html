@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 5 — Tripuramohana — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Rudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Yuddha Khaṇḍa</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 5 — Tripuramohana</a><span>&rsaquo;</span><span class="here">Adhyāya 5 — Tripuramohana</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 5 — Tripuramohana</span><span class="bl-mr lang-mr">पञ्चमोऽध्यायः — त्रिपुरमोहनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">पञ्चमोऽध्यायः — त्रिपुरमोहनम्</div>
+<p class="meta"><span class="bl-en lang-en">The Tripuras are fascinated</span><span class="bl-mr lang-mr">त्रिपुर मोहित होतात</span> &middot; <span class="bl-en lang-en">63 verses</span><span class="bl-mr lang-mr">63 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The chapter is the turning point of the Tripura story: the cities are not yet burned, but they are already lost. Viṣṇu’s stratagem works through words, not weapons — a false ascetic preaches a doctrine of denial, and a whole civilisation talks itself out of its own dharma. The long sermon, verse after verse of plausible half-truths, is the Purāṇa’s warning about how a people can be undone by teaching before any enemy arrives.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा अध्याय त्रिपुरकथेचा वळणबिंदू आहे: नगरे अजून जाळली गेली नाहीत, पण ती आधीच हरवली आहेत. विष्णूची युक्ती शस्त्रांनी नव्हे, तर शब्दांनी कार्य करते — एक खोटा यति नकाराचा सिद्धांत सांगतो, आणि संपूर्ण संस्कृती स्वतःच्या धर्मातून स्वतःला बोलून बाहेर काढते. श्लोकामागून श्लोक येणारा हा दीर्घ उपदेश, संभाव्य अर्धसत्यांचा, पुराणाची चेतावणी आहे की शत्रू येण्याआधीच शिकवणीने एखादा समाज कसा नष्ट होऊ शकतो.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Arihan’s initiation of the Daitya king</span><span class="bl-mr lang-mr">अरिहनाची दैत्यराजाला दीक्षा</span></li><li><span class="bl-en lang-en">The doctrine of denial: no maker, no gods</span><span class="bl-mr lang-mr">नकाराचा सिद्धांत: निर्माता नाही, देव नाहीत</span></li><li><span class="bl-en lang-en">All bodies equal in hunger, fear and death</span><span class="bl-mr lang-mr">सर्व देह भूक, भय आणि मृत्यू यांत समान</span></li><li><span class="bl-en lang-en">Ahimsā and the four gifts</span><span class="bl-mr lang-mr">अहिंसा आणि चार दाने</span></li><li><span class="bl-en lang-en">Heaven and hell here, liberation in pleasure</span><span class="bl-mr lang-mr">स्वर्ग आणि नरक येथेच, भोगात मोक्ष</span></li><li><span class="bl-en lang-en">The attack on sacrifice and on caste</span><span class="bl-mr lang-mr">यज्ञ आणि जातीवरील हल्ला</span></li><li><span class="bl-en lang-en">The destruction of the Vedic dharma in Tripura</span><span class="bl-mr lang-mr">त्रिपुरात वैदिक धर्माचा नाश</span></li><li><span class="bl-en lang-en">Lakṣmī leaves; the king’s might is blunted</span><span class="bl-mr lang-mr">लक्ष्मी जाते; राजाचे सामर्थ्य कुण्ठित होते</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 63 verses</a></li></ul><p class="meta"><a href="../../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">2.5.5.1</span>
+  <span><span class="deva verse-first">दैत्यराजे दीक्षिते च मायिना तेन मोहिते । किमुवाच तदा मायी किं चकार स दैत्यपः</span><span class="verse-spk">व्यासः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">2.5.5.2</span>
+  <span><span class="deva verse-first">दीक्षां दत्त्वा यतिस्तस्मा अरिहन्नारदादिभिः । शिष्यैः सेवितपादाब्जो दैत्यराजानमब्रवीत्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">2.5.5.3</span>
+  <span><span class="deva verse-first">शृणु दैत्यपते वाक्यं मम सञ्ज्ञानगर्भितम् । वेदान्तसारसर्वस्वं रहस्यं परमोत्तमम्</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">2.5.5.4</span>
+  <span><span class="deva verse-first">अनादिसिद्धः संसारः कर्तृकर्मविवर्जितः । स्वयं प्रादुर्भवत्येव स्वयमेव विलीयते</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">2.5.5.5</span>
+  <span><span class="deva verse-first">ब्रह्मादिस्तम्बपर्यन्तं यावद्देहनिबन्धनम् । आत्मैवैकेश्वरस्तत्र न द्वितीयस्तदीशिता</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">2.5.5.6</span>
+  <span><span class="deva verse-first">यद् ब्रह्मविष्णुरुद्राख्यास्तदाख्या देहिनामिमाः । आख्या यथास्मदादीनामरिहन्नादिरुच्यते</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">2.5.5.7</span>
+  <span><span class="deva verse-first">देहो यथास्मदादीनां स्वकालेन विलीयते । ब्रह्मादिमशकान्तानां स्वकालाल्लीयते तथा</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">2.5.5.8</span>
+  <span><span class="deva verse-first">विचार्यमाणे देहेऽस्मिन्न किञ्चिदधिकं क्वचित् । आहारो मैथुनं निद्रा भयं सर्वत्र यत्समम्</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">2.5.5.9</span>
+  <span><span class="deva verse-first">निराहारपरीमाणं प्राप्य सर्वो हि देहभृत् । सदृशीमेव सन्तृप्तिं प्राप्नुयान्नाधिकेतराम्</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">2.5.5.10</span>
+  <span><span class="deva verse-first">यथा वितृषिताः स्याम पीत्वा पेयं मुदा वयम् । तृषितास्तु तथान्येऽपि न विशेषोऽल्पकोऽधिकः</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">2.5.5.11</span>
+  <span><span class="deva verse-first">सन्तु नार्यः सहस्राणि रूपलावण्यभूमयः । परं निधुवने काले ह्यैकेवेहोपयुज्यते</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">2.5.5.12</span>
+  <span><span class="deva verse-first">अश्वाः पराः शताःसन्तु सन्त्वनेकेऽप्यनेकधा । अधिरोहे तथाप्येको न द्वितीयस्तथात्मनः</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">2.5.5.13</span>
+  <span><span class="deva verse-first">पर्यङ्कशायिनां स्वापे सुखं यदुपजायते । तदेव सौख्यं निद्राभिर्भूतभूशायिनामपि</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">2.5.5.14</span>
+  <span><span class="deva verse-first">यथैव मरणाद्भीतिरस्मदादिवपुष्मताम् । ब्रह्मादिकीटकान्तानां तथा मरणतो भयम्</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">2.5.5.15</span>
+  <span><span class="deva verse-first">सर्वे तनुभृतस्तुल्या यदि बुद्ध्या विचार्य्यते । इदं निश्चित्य केनापि नो हिंस्यः कोऽपि कुत्रचित्</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">2.5.5.16</span>
+  <span><span class="deva verse-first">धर्मो जीवदयातुल्यो न क्वापि जगतीतले । तस्मात्सर्वप्रयत्नेन कार्या जीवदया नृभिः</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">2.5.5.17</span>
+  <span><span class="deva verse-first">एकस्मिन् रक्षिते जीवे त्रैलोक्यं रक्षितं भवेत् । घातिते घातितं तद्वत्तस्माद्रक्षेन्न घातयेत्</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">2.5.5.18</span>
+  <span><span class="deva verse-first">अहिंसा परमो धर्मः पापमात्मप्रपीडनम् । अपराधीनता मुक्तिः स्वर्गोऽभिलषिताशनम्</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">2.5.5.19</span>
+  <span><span class="deva verse-first">पूर्वसूरिभिरित्युक्तं सत्प्रमाणतया ध्रुवम् । तस्मान्न हिंसा कर्त्तव्या नरैर्नरकभीरुभिः</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">2.5.5.20</span>
+  <span><span class="deva verse-first">न हिंसासदृशं पापं त्रैलोक्ये सचराचरे । हिंसको नरकं गच्छेत्स्वर्गं गच्छेदहिंसकः</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">2.5.5.21</span>
+  <span><span class="deva verse-first">सन्ति दानान्यनेकानि किं तैस्तुच्छफलप्रदैः । अभीतिसदृशं दानं परमेकमपीह न</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">2.5.5.22</span>
+  <span><span class="deva verse-first">इह चत्वारि दानानि प्रोक्तानि परमर्षिभिः । विचार्य नानाशास्त्राणि शर्मणेऽत्र परत्र च</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">2.5.5.23</span>
+  <span><span class="deva verse-first">भीतेभ्यश्चाभयं देयं व्याधितेभ्यस्तथौषधम् । देया विद्यार्थिनां विद्या देयमन्नं क्षुधातुरे</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">2.5.5.24</span>
+  <span><span class="deva verse-first">यानि यानीह दानानि बहु मुन्युदितानि च । जीवाभयप्रदानस्य कलां नार्हन्ति षोडशीम्</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">2.5.5.25</span>
+  <span><span class="deva verse-first">अविचिन्त्यप्रभावं हि मणिमन्त्रौषधं बलम् । तदभ्यस्यं प्रयत्नेन नामार्थोपार्जनाय वै</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">2.5.5.26</span>
+  <span><span class="deva verse-first">अर्थानुपार्ज्य बहुशो द्वादशायतनानि वै । परितः परिपूज्यानि किमन्यैरिह पूजितैः</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">2.5.5.27</span>
+  <span><span class="deva verse-first">पञ्चकर्मेन्द्रियग्रामाः पञ्च बुद्धीन्द्रियाणि च । मनो बुद्धिरिह प्रोक्तं द्वादशायतनं शुभम्</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">2.5.5.28</span>
+  <span><span class="deva verse-first">इहैव स्वर्गनरकौ प्राणिनां नान्यतः क्वचित् । सुखं स्वर्गः समाख्यातो दुःखं नरकमेव हि</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">2.5.5.29</span>
+  <span><span class="deva verse-first">सुखेषु भुज्यमानेषु यत्स्याद्देहविसर्ज्जनम् । अयमेव परो मोक्षो विज्ञेयस्तत्त्वचिन्तकैः</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">2.5.5.30</span>
+  <span><span class="deva verse-first">वासनासहिते क्लेशसमुच्छेदे सति ध्रुवम् । अज्ञानोपरमो मोक्षो विज्ञेयस्तत्त्वचिन्तकैः</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">2.5.5.31</span>
+  <span><span class="deva verse-first">प्रामाणिकी श्रुतिरियं प्रोच्यते वेदवादिभिः । न हिंस्यात्सर्वभूतानि नान्या हिंसाप्रवर्तिका</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">2.5.5.32</span>
+  <span><span class="deva verse-first">अग्निष्टोमीयमिति या भ्रामिका साऽसतामिह । न सा प्रमाणं ज्ञातॄणां पश्वालम्भनकारिका</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">2.5.5.33</span>
+  <span><span class="deva verse-first">वृक्षांश्छित्वा पशून् हत्वा कृत्वा रुधिरकर्द्दमम् । दग्ध्वा वह्नौ तिलाज्यादि चित्रं स्वर्गोऽभिलष्यते</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">2.5.5.34</span>
+  <span><span class="deva verse-first">इत्येवं स्वमतं प्रोच्य यतिस्त्रिपुरनायकम् । श्रावयित्वाखिलान् पौरानुवाच पुनरादरात्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">2.5.5.35</span>
+  <span><span class="deva verse-first">दृष्टार्थप्रत्ययकरान्देहसौख्यैकसाधकान् । बौद्धागमविनिर्दिष्टान्धर्मान्वेदपरांस्ततः</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">2.5.5.36</span>
+  <span><span class="deva verse-first">आनन्दं ब्रह्मणो रूपं श्रुत्यैवं यन्निगद्यते । तत्तथैवेह मन्तव्यं मिथ्या नानात्वकल्पना</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">2.5.5.37</span>
+  <span><span class="deva verse-first">यावत्स्वस्थमिदं वर्ष्म यावन्नेन्द्रियविक्लवः । यावज्जरा च दूरेऽस्ति तावत्सौख्यं प्रसाधयेत्</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">2.5.5.38</span>
+  <span><span class="deva verse-first">अस्वास्थ्येन्द्रियवैकल्ये वार्द्धके तु कुतः सुखम् । शरीरमपि दातव्यमर्थिभ्योऽतः सुखेप्सुभिः</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">2.5.5.39</span>
+  <span><span class="deva verse-first">याचमानमनोवृत्तिप्रीणने यस्य नो जनिः । तेन भूर्भारवत्येषा समुद्रागद्रुमैर्न हि</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">2.5.5.40</span>
+  <span><span class="deva verse-first">सत्वरं गत्वरो देहः सञ्चयाः सपरिक्षयाः । इति विज्ञाय विज्ञाता देहसौख्यं प्रसाधयेत्</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">2.5.5.41</span>
+  <span><span class="deva verse-first">श्ववायसकृमीणां च प्रातर्भोज्यमिदं वपुः । भस्मान्तं तच्छरीरं च वेदे सत्यं प्रपठ्यते</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">2.5.5.42</span>
+  <span><span class="deva verse-first">मुधा जातिविकल्पोऽयं लोकेषु परिकल्प्यते । मानुष्ये सति सामान्ये कोऽधमः कोऽथ चोत्तमः</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">2.5.5.43</span>
+  <span><span class="deva verse-first">ब्रह्मादिसृष्टिरेषेति प्रोच्यते वृद्धपूरुषैः । तस्य जातौ सुतौ दक्षमरीची चेति विश्रुतौ</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">2.5.5.44</span>
+  <span><span class="deva verse-first">मारीचेन कश्यपेन दक्षकन्याः सुलोचनाः । धर्मेण किल मार्गेण परिणीतास्त्रयोदश</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">2.5.5.45</span>
+  <span><span class="deva verse-first">अपीदानीन्तनैर्मर्त्यैरल्पबुद्धिपराक्रमैः । अपि गम्यस्त्वगम्योऽयं विचारः क्रियते मुधा</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">2.5.5.46</span>
+  <span><span class="deva verse-first">मुखबाहूरुसञ्जातं चातुर्वर्ण्यं सहोदितम् । कल्पनेयं कृता पूर्वैर्न घटेत विचारतः</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">2.5.5.47</span>
+  <span><span class="deva verse-first">एकस्यां च तनौ जाता एकस्माद्यदि वा क्वचित् । चत्वारस्तनयास्तत्किं भिन्नवर्णत्वमाप्नुयुः</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">2.5.5.48</span>
+  <span><span class="deva verse-first">वर्णावर्णविभागोऽयं तस्मान्न प्रतिभासते । अतो भेदो न मन्तव्यो मानुष्ये केनचित्क्वचित्</span><span class="verse-spk">अरिहन् &rarr; दैत्यराजः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">2.5.5.49</span>
+  <span><span class="deva verse-first">इत्थमाभाष्य दैत्येशं पौरांश्च स यतिर्मुने । सशिष्यो वेदधर्मांश्च नाशयामास चादरात्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">2.5.5.50</span>
+  <span><span class="deva verse-first">स्त्रीधर्मं खण्डयामास पातिव्रत्यपरं महत् । जितेन्द्रियत्वं सर्वेषां पुरुषाणां तथैव सः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">2.5.5.51</span>
+  <span><span class="deva verse-first">देवधर्मान्विशेषेण श्राद्धधर्मांस्तथैव च । मखधर्मान् व्रतादींश्च तीर्थश्राद्धं विशेषतः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">2.5.5.52</span>
+  <span><span class="deva verse-first">शिवपूजां विशेषेण लिङ्गाराधनपूर्विकाम् । विष्णुसूर्यगणेशादिपूजनं विधिपूर्वकम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">2.5.5.53</span>
+  <span><span class="deva verse-first">स्नानदानादिकं सर्वं पर्वकाले विशेषतः । खण्डयामास स यतिर्मायी मायाविनां वरः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">2.5.5.54</span>
+  <span><span class="deva verse-first">किं बहूक्तेन विप्रेन्द्र त्रिपुरे तेन मायिना । वेदधर्माश्च ये केचित्ते सर्वे दूरतः कृताः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">2.5.5.55</span>
+  <span><span class="deva verse-first">यतिधर्माश्रयाः सर्वा मोहितास्त्रिपुराङ्गनाः । भर्तृशुश्रूषणवतीं विजहुर्मतिमुत्तमाम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">2.5.5.56</span>
+  <span><span class="deva verse-first">अभ्यस्याकर्षणीं विद्यां वशीकृत्यमयीमपि । पुरुषाः सफलीचक्रुः परदारेषु मोहिताः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">2.5.5.57</span>
+  <span><span class="deva verse-first">अन्तः पुरचरा नार्यस्तथा राजकुमारकाः । पौराः पुराङ्गनाश्चापि सर्वे तैश्च विमोहिताः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">2.5.5.58</span>
+  <span><span class="deva verse-first">एवं पौरेषु सर्वेषु निजधर्मेषु सर्वथा । पराङ्मुखेषु जातेषु प्रोल्ललास वृषेतरः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">2.5.5.59</span>
+  <span><span class="deva verse-first">माया च देवदेवस्य विष्णोस्तस्याज्ञया प्रभो । अलक्ष्मीश्च स्वयं तस्य नियोगात्त्रिपुरं गता</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num">2.5.5.60</span>
+  <span><span class="deva verse-first">या लक्ष्मीस्तपसा तेषां लब्धा देवेश्वराद्वरात् । बहिर्गता परित्यज्य नियोगाद्ब्रह्मणः प्रभोः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num">2.5.5.61</span>
+  <span><span class="deva verse-first">बुद्धिमोहं तथाभूतं विष्णोर्मायाविनिर्मितम् । तेषां दत्त्वा क्षणादेव कृतार्थोऽभूत्स नारदः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num">2.5.5.62</span>
+  <span><span class="deva verse-first">नारदोऽपि तथारूपो यथा मायी तथैव सः । तथापि विकृतो नाभूत्पारमेशादनुग्रहात्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num">2.5.5.63</span>
+  <span><span class="deva verse-first">आसीत्कुण्ठितसामर्थ्यो दैत्यराजोऽपि भो मुने । भ्रातृभ्यां सहितस्तत्र मयेन च शिवेच्छया</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-04/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 4 — Tripuradīkṣāvidhāna</div></a><a class="next" href="../adhyaya-06/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 6 — Śivastutivarṇana</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
