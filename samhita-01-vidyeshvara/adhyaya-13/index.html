@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 13 — Sadācāravarṇana — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Vidyeśvara Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 13 — Sadācāravarṇana</a><span>&rsaquo;</span><span class="here">Adhyāya 13 — Sadācāravarṇana</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 13 — Sadācāravarṇana</span><span class="bl-mr lang-mr">त्रयोदशोऽध्यायः — सदाचारवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">त्रयोदशोऽध्यायः — सदाचारवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Description of good conduct</span><span class="bl-mr lang-mr">सदाचाराचे वर्णन</span> &middot; <span class="bl-en lang-en">85 verses</span><span class="bl-mr lang-mr">85 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>Asked by the sages what good conduct is, Sūta first sorts men by the conduct that befits them — the brāhmaṇa known by the Veda and good conduct, the kṣatriya by rule and service, the vaiśya by honest trade and farming, the śūdra by service — and then walks through the day of a disciplined brāhmaṇa hour by hour: rising before dawn, the bath and its mantras, the sandhyā and the Gāyatrī counted in thousands, meditation on the unity of the soul and Brahman. The chapter then turns from rite to the fruit of rite: dharma rightly earned brings wealth, wealth rightly enjoyed brings dispassion, and giving — above all to a worthy brāhmaṇa — is the one act that carries a man beyond both enjoyment and rebirth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सदाचार म्हणजे काय असे ऋषींनी विचारल्यावर सूत प्रथम माणसांना त्यांना शोभणाऱ्या आचरणाने ओळखतात — वेद आणि सदाचार यांनी ब्राह्मण, नियम आणि सेवेने क्षत्रिय, प्रामाणिक व्यापार आणि शेतीने वैश्य, सेवेने शूद्र — आणि मग संयमी ब्राह्मणाचा दिवस तासन्तास सांगतात: पहाटे उठणे, स्नान आणि त्याचे मंत्र, संध्या आणि हजारोंनी मोजलेली गायत्री, जीव आणि ब्रह्म यांच्या ऐक्याचे ध्यान. त्यानंतर अध्याय कर्माकडून कर्माच्या फलाकडे वळतो: योग्य प्रकारे मिळवलेला धर्म धन देतो, योग्य प्रकारे भोगलेले धन वैराग्य देते, आणि दान — विशेषतः योग्य ब्राह्मणाला दिलेले — हेच असे कर्म आहे जे माणसाला भोग आणि पुनर्जन्म या दोहोंच्या पलीकडे नेते.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. गङ्गा); the vyasaonline text&#x27;s anusvāra spellings and its evident OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">The four varṇas known by conduct</span><span class="bl-mr lang-mr">आचरणाने ओळखले जाणारे चार वर्ण</span></li><li><span class="bl-en lang-en">The morning routine: rising, bathing, sandhyā</span><span class="bl-mr lang-mr">प्रातःकृत्य — उठणे, स्नान, संध्या</span></li><li><span class="bl-en lang-en">Gāyatrī japa and its counts</span><span class="bl-mr lang-mr">गायत्रीजप आणि त्याची संख्या</span></li><li><span class="bl-en lang-en">Meditation on the unity of soul and Brahman</span><span class="bl-mr lang-mr">जीव-ब्रह्म ऐक्याचे ध्यान</span></li><li><span class="bl-en lang-en">Dharma, wealth and dispassion</span><span class="bl-mr lang-mr">धर्म, धन आणि वैराग्य</span></li><li><span class="bl-en lang-en">Giving and its measures</span><span class="bl-mr lang-mr">दान आणि त्याचे प्रमाण</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 85 verses</a></li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">1.13.1</span>
+  <span><span class="deva verse-first">सदाचारं श्रावयाशु येन लोकाञ्जयेद् बुधः । धर्माधर्ममयान्ब्रूहि स्वर्गनारकदांस्तथा ॥</span><span class="verse-spk">ऋषय ऊचुः &rarr; सूतः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">1.13.2</span>
+  <span><span class="deva verse-first">सदाचारयुतो विद्वान् ब्राह्मणो नाम नामतः । वेदाचारयुतो विप्रो ह्येतैरेकैकवान्द्विजः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">1.13.3</span>
+  <span><span class="deva verse-first">अल्पाचारोऽल्पवेदश्च क्षत्रियो राजसेवकः । किञ्चिदाचारवान्वैश्यः कृषिवाणिज्यकृत्तथा ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">1.13.4</span>
+  <span><span class="deva verse-first">शूद्रब्राह्मण इत्युक्तः स्वयमेव हि कर्षकः । असूयालुः परद्रोही चण्डालद्विज उच्यते ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">1.13.5</span>
+  <span><span class="deva verse-first">पृथिवीपालको राजा इतरे क्षत्रिया मताः । धान्यादिक्रयवान्वैश्य इतरो वणिगुच्यते ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">1.13.6</span>
+  <span><span class="deva verse-first">ब्रह्मक्षत्रियवैश्यानां शुश्रूषुः शूद्र उच्यते । कर्षको वृषलो ज्ञेय इतरे चैव दस्यवः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">1.13.7</span>
+  <span><span class="deva verse-first">सर्वो ह्युषः प्राङ्मुखश्च चिन्तयेद् देवपूर्वकान् । धर्मानर्थांश्च तत्क्लेशानायं च व्ययमेव च ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">1.13.8</span>
+  <span><span class="deva verse-first">आयुर्द्वेषश्च मरणं पापं भाग्यं तथैव च । व्याधिः पुष्टिस्तथा शक्तिः प्रातरुत्थानदिक्फलम् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">1.13.9</span>
+  <span><span class="deva verse-first">निशान्त्ययामोषा ज्ञेया यामार्धं सन्धिरुच्यते । तत्काले तु समुत्थाय विण्मूत्रे विसृजेद् द्विजः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">1.13.10</span>
+  <span><span class="deva verse-first">गृहाद् दूरं ततो गत्वा बाह्यतः प्रावृतस्तथा । उदङ्मुखः समाविश्य प्रतिबन्धेऽन्यदिङ्मुखः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">1.13.11</span>
+  <span><span class="deva verse-first">जलाग्निब्राह्मणादीनां देवानां नाभिमुख्यतः । लिङ्गं पिधाय वामेन मुखमन्येन पाणिना ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">1.13.12</span>
+  <span><span class="deva verse-first">मलमुत्सृज्य चोत्थाय न पश्येच्चैव तन्मलम् । उद्धृतेन जलेनैव शौचं कुर्याज्जलाद् बहिः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">1.13.13</span>
+  <span><span class="deva verse-first">अथवा देवपित्रर्षितीर्थावतरणं विना । सप्त वा पञ्च वा त्रीन्वा गुदं संशोधयेन्मृदा ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">1.13.14</span>
+  <span><span class="deva verse-first">लिङ्गे कर्कोटमात्रं तु गुदे प्रसृतिरिष्यते । तत उत्थाय पद्धस्तशौचं गण्डूषमष्टकम् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">1.13.15</span>
+  <span><span class="deva verse-first">येन केन च पत्रेण काष्ठेन च जलाद् बहिः । कार्यं सन्तर्जनीं त्यज्य दन्तधावनमीरितम् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">1.13.16</span>
+  <span><span class="deva verse-first">जलदेवान्नमस्कृत्य मन्त्रेण स्नानमाचरेत् । अशक्तः कण्ठदघ्नं वा कटिदघ्नमथापि वा ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">1.13.17</span>
+  <span><span class="deva verse-first">आजानुजलमाविश्य मन्त्रस्थानं समाचरेत् । देवादींस्तर्पयेद्विद्वांस्तत्र तीर्थजलेन च ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">1.13.18</span>
+  <span><span class="deva verse-first">धौतवस्त्रं समादाय पञ्चकच्छेन धारयेत् । उत्तरीयं च किञ्चैव धार्यं सर्वेषु कर्मसु ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">1.13.19</span>
+  <span><span class="deva verse-first">नद्यादितीर्थस्नने तु स्नानवस्त्रं न शोधयेत् । वापीकूपगृहादौ तु स्नानादूर्ध्वं नयेद्बुधः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">1.13.20</span>
+  <span><span class="deva verse-first">शिलादार्वादिके वापि जले वापि स्थलेऽपि वा । संशोध्य पीडयेद्वस्त्रं पितॄणां तृप्तये द्विजाः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">1.13.21</span>
+  <span><span class="deva verse-first">जाबालकोक्तमन्त्रेण भस्मना च त्रिपुण्ड्रकम् । अन्यथा चेज्जले पातस्ततो नरकमृच्छति ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">1.13.22</span>
+  <span><span class="deva verse-first">आपोहिष्ठेति शिरसि प्रोक्षयेत्पापशान्तये । यस्येति मन्त्रं पादे तु सन्धिप्रोक्षणमुच्यते ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">1.13.23</span>
+  <span><span class="deva verse-first">हृदये मूर्ध्नि पादे च मूर्ध्नि हृत्पाद एव च । हृत्पादमूर्ध्नि सम्प्रोक्ष्य मन्त्रस्नानं विदुर्बुधाः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">1.13.24</span>
+  <span><span class="deva verse-first">ईषत्स्पर्शे च दोःस्वास्थ्ये राजराष्ट्रभयेऽपि च । अगत्या गतिकाले च मन्त्रस्नानं समाचरेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">1.13.25</span>
+  <span><span class="deva verse-first">प्रातः सूर्यानुवाकेन सायमग्न्यनुवाकतः । अपः पीत्वा तथा मध्ये पुनः प्रोक्षणमाचरेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">1.13.26</span>
+  <span><span class="deva verse-first">गायत्र्या जपमन्त्रान्ते त्रिरूर्ध्वं प्राग्विनिक्षिपेत् । मन्त्रेण सह चैकं वै मध्येऽर्घ्यं तु रवेर्द्विजाः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">1.13.27</span>
+  <span><span class="deva verse-first">अथ जाते च सायाह्ने भुवि पश्चिमदिङ्मुखः । उद्धृत्य दद्यात् प्रातस्तु मध्याह्नेऽङ्गुलिभिस्तथा ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">1.13.28</span>
+  <span><span class="deva verse-first">अङ्गुलीनां च रन्ध्रेण लम्बं पश्येद् दिवाकरम् । आत्मप्रदक्षिणं कृत्वा शुद्धाचमनमाचरेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">1.13.29</span>
+  <span><span class="deva verse-first">सायं मुहूर्तादर्वाक्तु कृता सन्ध्या वृथा भवेत् । अकालात्काल इत्युक्तो दिनेऽतीते यथाक्रमम् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">1.13.30</span>
+  <span><span class="deva verse-first">दिवातीते च गायत्रीं शतं नित्ये क्रमाज्जपेत् । आदशाहात्परातीतं गायत्रीं लक्षमभ्यसेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">1.13.31</span>
+  <span><span class="deva verse-first">मासातीते तु नित्ये हि पुनश्चोपनयं चरेत् । ईशो गौरी गुहो विष्णुर्ब्रह्मा चन्द्रश्च वै यमः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">1.13.32</span>
+  <span><span class="deva verse-first">एवंरूपांश्च वै देवांस्तर्पयेदर्थसिद्धये । ब्रह्मार्पणं ततः कृत्वा शुद्धाचमनमाचरेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">1.13.33</span>
+  <span><span class="deva verse-first">तीर्थदक्षिणतः शस्ते मठे मन्त्रालये बुधः । तत्र देवालये वापि गृहे वा नियतस्थले ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">1.13.34</span>
+  <span><span class="deva verse-first">सर्वान्देवान्नमस्कृत्य स्थिरबुद्धिः स्थिरासनः । प्रणवं पूर्वमभ्यस्य गायत्रीमभ्यसेत्ततः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">1.13.35</span>
+  <span><span class="deva verse-first">जीवब्रह्मैक्यविषयं बुद्ध्वा प्रणवमभ्यसेत् । त्रैलोक्यसृष्टिकर्तारं स्थितिकर्तारमच्युतम् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">1.13.36</span>
+  <span><span class="deva verse-first">संहर्तारं तथा रुद्रं स्वप्रकाशमुपास्महे । ज्ञानकर्मेन्द्रियाणां च मनोवृत्तीर्धियस्तथा ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">1.13.37</span>
+  <span><span class="deva verse-first">भोगमोक्षप्रदे धर्मे ज्ञाने च प्रेरयेत्सदा । इत्थमर्थं धिया ध्यायन्ब्रह्म प्राप्नोति निश्चयम् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">1.13.38</span>
+  <span><span class="deva verse-first">केवलं वा जपेन्नित्यं ब्राह्मण्यस्य च पूर्तये । सहस्रमभ्यसेन्नित्यं प्रातर्ब्राह्मणपुङ्गवः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">1.13.39</span>
+  <span><span class="deva verse-first">अन्येषां च यथाशक्ति मध्याह्ने च शतं जपेत् । सायं द्विदशकं ज्ञेयं शिखाष्टकसमन्वितम् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">1.13.40</span>
+  <span><span class="deva verse-first">मूलाधारं समारभ्य द्वादशांशस्थितांस्तथा । विद्येशब्रह्मविष्ण्वीशजीवात्मपरमेश्वरान् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">1.13.41</span>
+  <span><span class="deva verse-first">ब्रह्मबुद्ध्या तदैक्यं च सोऽहं भावनया जपेत् । तानेव ब्रह्मरन्ध्रादौ कायाद् बाह्ये च भावयेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">1.13.42</span>
+  <span><span class="deva verse-first">महत्तत्त्वं समारभ्य शरीरं तु सहस्रकम् । एकैकस्माज्जपादेकमतिक्रम्य शनैः शनैः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">1.13.43</span>
+  <span><span class="deva verse-first">परस्मिन्योजयेज्जीवं जपतत्त्वमुदाहृतम् । शतद्विदशकं देहं शिखाष्टकसमन्वितम् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">1.13.44</span>
+  <span><span class="deva verse-first">मन्त्राणां जप एवं हि जपमादिक्रमाद्विदुः । सहस्रं ब्राह्मदं विद्याच्छतमैन्द्रप्रदं विदुः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">1.13.45</span>
+  <span><span class="deva verse-first">इतरत्त्वात्मरक्षार्थं ब्रह्मयोनिषु जायते । दिवाकरमुपस्थाय नित्यमित्थं समाचरेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">1.13.46</span>
+  <span><span class="deva verse-first">लक्षद्वादशयुक्तस्तु पूर्णब्राह्मण ईरितः । गायत्र्या लक्षहीनं तु वेदकार्ये न योजयेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">1.13.47</span>
+  <span><span class="deva verse-first">आसप्ततेस्तु नियमं पश्चात्प्रव्राजनं चरेत् । प्रातर्द्वादशसाहस्रं प्रव्राजी प्रणवं जपेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">1.13.48</span>
+  <span><span class="deva verse-first">दिने दिने त्वतिक्रान्ते नित्यमेवं क्रमाज्जपेत् । मासादौ क्रमशोऽतीते सार्धलक्षजपेन हि ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">1.13.49</span>
+  <span><span class="deva verse-first">अत ऊर्ध्वमतिक्रान्ते पुनः प्रैषं समाचरेत् । एवं कृत्वा दोषशान्तिरन्यथा रौरवं व्रजेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">1.13.50</span>
+  <span><span class="deva verse-first">धर्मार्थयोस्ततो यत्नं कुर्यात्कामी न चेतरः । ब्राह्मणो मुक्तिकामः स्याद् ब्रह्मज्ञानं सदाभ्यसेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">1.13.51</span>
+  <span><span class="deva verse-first">धर्मादर्थोऽर्थतो भोगो भोगाद्वैराग्यसम्भवः । धर्मार्जितार्थभोगेन वैराग्यमुपजायते ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">1.13.52</span>
+  <span><span class="deva verse-first">विपरीतार्थभोगेन राग एव प्रजायते । धर्मश्च द्विविधः प्रोक्तो द्रव्यदेहद्वयेन च ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">1.13.53</span>
+  <span><span class="deva verse-first">द्रव्यमिज्यादिरूपं स्यात्तीर्थस्नानादि दैहिकम् । धर्मेण धनमाप्नोति तपसा दिव्यरूपताम् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">1.13.54</span>
+  <span><span class="deva verse-first">निष्कामः शुद्धिमाप्नोति शुद्ध्या ज्ञानं न संशयः । कृतादौ हि तपः श्लाघ्यं द्रव्यधर्मः कलौ युगे ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">1.13.55</span>
+  <span><span class="deva verse-first">कृते ध्यानाज्ज्ञानसिद्धिस्त्रेतायां तपसा तथा । द्वापरे यजनाज्ज्ञानं प्रतिमापूजया कलौ ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">1.13.56</span>
+  <span><span class="deva verse-first">यादृशं पुण्यपापं वा तादृशं फलमेव हि । द्रव्यदेहाङ्गभेदेन न्यूनवृद्धिक्षयादिकम् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">1.13.57</span>
+  <span><span class="deva verse-first">अधर्मो हिंसिकारूपो धर्मस्तु सुखरूपकः । अधर्माद् दुःखमाप्नोति धर्माद्वै सुखमेधते ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">1.13.58</span>
+  <span><span class="deva verse-first">विद्याद् दुर्वृत्तितो दुःखं सुखं विद्यात्सुवृत्तितः । धर्मार्जनमतः कुर्याद्भोगमोक्षप्रसिद्धये ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">1.13.59</span>
+  <span><span class="deva verse-first">सकुटुम्बस्य विप्रस्य चतुर्जनयुतस्य च । शतवर्षस्य वृत्तिं तु दद्यात्तद्ब्रह्मलोकदम् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num">1.13.60</span>
+  <span><span class="deva verse-first">चान्द्रायणसहस्रं तु ब्रह्मलोकप्रदं विदुः । सहस्रस्य कुटुम्बस्य प्रतिष्ठां क्षत्रियश्चरेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num">1.13.61</span>
+  <span><span class="deva verse-first">इन्द्रलोकप्रदं विद्यादयुतं ब्रह्मलोकदम् । यां देवतां पुरस्कृत्य दानमाचरते नरः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num">1.13.62</span>
+  <span><span class="deva verse-first">तत्तल्लोकमवाप्नोति इति वेदविदो विदुः । अर्थहीनः सदा कुर्यात्तपसामर्जनं तथा ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num">1.13.63</span>
+  <span><span class="deva verse-first">तीर्थाच्च तपसा प्राप्यं सुखमक्षय्यमश्नुते । अर्थार्जनमथो वक्ष्ये न्यायतः सुसमाहितः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-64.html">
+  <span class="verse-num">1.13.64</span>
+  <span><span class="deva verse-first">कृतात्प्रतिग्रहाच्चैव याजनाच्च विशुद्धतः । अदैन्यादनतिक्लेशाद् ब्राह्मणो धनमर्जयेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-65.html">
+  <span class="verse-num">1.13.65</span>
+  <span><span class="deva verse-first">क्षत्रियो बाहुवीर्येण कृषिगोरक्षणाद् विशः । न्यायार्जितस्य वित्तस्य दानात्सिद्धिं समश्नुते ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-66.html">
+  <span class="verse-num">1.13.66</span>
+  <span><span class="deva verse-first">ज्ञानसिद्ध्या मोक्षसिद्धिः सर्वेषां गुर्वनुग्रहात् । मोक्षात्स्वरूपसिद्धिः स्यात्परानन्दं समश्नुते ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-67.html">
+  <span class="verse-num">1.13.67</span>
+  <span><span class="deva verse-first">सत्सङ्गात्सर्वमेतद्वै नराणां जायते द्विजाः । धनधान्यादिकं सर्वं देयं वै गृहमेधिना ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-68.html">
+  <span class="verse-num">1.13.68</span>
+  <span><span class="deva verse-first">यद्यत्काले वस्तुजातं फलं वा धान्यमेव च । तत्तत्सर्वं ब्राह्मणेभ्यो देयं वै हितमिच्छता ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-69.html">
+  <span class="verse-num">1.13.69</span>
+  <span><span class="deva verse-first">जलं चैव सदा देयमन्नं क्षुद्व्याधिशान्तये । क्षेत्रं धान्यं तथामान्नमन्नमेव चतुर्विधम् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-70.html">
+  <span class="verse-num">1.13.70</span>
+  <span><span class="deva verse-first">यावत्कालं यदन्नं वै भुक्त्वा श्रवणमेधते । तावत्कृतस्य पुण्यस्य त्वर्धं दातुर्न संशयः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-71.html">
+  <span class="verse-num">1.13.71</span>
+  <span><span class="deva verse-first">ग्रहीता हि गृहीतस्य दानाद्वै तपसा तथा । पापसंशोधनं कुर्यादन्यथा रौरवं व्रजेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-72.html">
+  <span class="verse-num">1.13.72</span>
+  <span><span class="deva verse-first">आत्मवित्तं त्रिधा कुर्याद्धर्मवृद्ध्यात्मभोगतः । नित्यं नैमित्तिकं काम्यं कर्म कुर्यात्तु धर्मतः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-73.html">
+  <span class="verse-num">1.13.73</span>
+  <span><span class="deva verse-first">वित्तस्य वर्धनं कुर्याद् वृद्ध्यंशेन हि साधकः । हितेन मितमेध्येन भोगं भोगांशतश्चरेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-74.html">
+  <span class="verse-num">1.13.74</span>
+  <span><span class="deva verse-first">कृष्यर्जिते दशांशं हि देयं पापस्य शुद्धये । शेषेण कुर्याद्धर्मादि अन्यथा रौरवं व्रजेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-75.html">
+  <span class="verse-num">1.13.75</span>
+  <span><span class="deva verse-first">अथवा पापबुद्धिः स्यात्क्षयं वा सस्यमेष्यति । वृद्धिवाणिज्यके देयं षडंशं हि विचक्षणैः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-76.html">
+  <span class="verse-num">1.13.76</span>
+  <span><span class="deva verse-first">शुद्धप्रतिग्रहे देयं चतुर्थांशं द्विजोत्तमैः । अकस्मादुत्थितेऽर्थे हि देयमर्धं द्विजोत्तमैः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-77.html">
+  <span class="verse-num">1.13.77</span>
+  <span><span class="deva verse-first">असत्प्रतिग्रहे सर्वं दुर्दानं सागरे क्षिपेत् । आहूय दानं कर्तव्यमात्मभोगसमृद्धये ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-78.html">
+  <span class="verse-num">1.13.78</span>
+  <span><span class="deva verse-first">पृष्टं सर्वं सदा देयमात्मशक्त्यनुसारतः । जन्मान्तरे ऋणी हि स्याददत्ते पृष्टवस्तुनि ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-79.html">
+  <span class="verse-num">1.13.79</span>
+  <span><span class="deva verse-first">परेषां च तथा दोषं न प्रशंसेद्विचक्षणः । विद्वेषेण तथा ब्रह्मन् श्रुतं दृष्टं च नो वदेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-80.html">
+  <span class="verse-num">1.13.80</span>
+  <span><span class="deva verse-first">न वदेत्सर्वजन्तूनां हृदि रोषकरं बुधः । सन्ध्ययोरग्निकार्यं च कुर्यादैश्वर्यसिद्धये ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-81.html">
+  <span class="verse-num">1.13.81</span>
+  <span><span class="deva verse-first">अशक्तस्त्वेककाले वा सूर्याग्नी च यथाविधि । तण्डुलं धान्यमाज्यं वा फलं कन्दं हविस्तथा ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-82.html">
+  <span class="verse-num">1.13.82</span>
+  <span><span class="deva verse-first">स्थालीपाकं तथा कुर्याद्यथान्यायं यथाविधि । प्रधानहोममात्रं वा हव्याभावे समाचरेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-83.html">
+  <span class="verse-num">1.13.83</span>
+  <span><span class="deva verse-first">नित्यसन्धानमित्युक्तं तमजस्रं विदुर्बुधाः । अथवा जपमात्रं वा सूर्यवन्दनमेव च ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-84.html">
+  <span class="verse-num">1.13.84</span>
+  <span><span class="deva verse-first">एवमात्मार्थिनः कुर्युरर्थार्थी च यथाविधि । ब्रह्मयज्ञरता नित्यं देवपूजारतास्तथा ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-85.html">
+  <span class="verse-num">1.13.85</span>
+  <span><span class="deva verse-first">अग्निपूजापरा नित्यं गुरुपूजारतास्तथा । ब्राह्मणानां तृप्तिकराः सर्वे स्वर्गस्य भागिनः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-12/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 12 — Śivakṣetravarṇana</div></a><a class="next" href="../adhyaya-14/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 14 — Agniyajñādivarṇana</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

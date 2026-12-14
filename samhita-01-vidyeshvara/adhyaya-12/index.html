@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 12 — Śivakṣetravarṇana — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Vidyeśvara Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 12 — Śivakṣetravarṇana</a><span>&rsaquo;</span><span class="here">Adhyāya 12 — Śivakṣetravarṇana</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 12 — Śivakṣetravarṇana</span><span class="bl-mr lang-mr">द्वादशोऽध्यायः — शिवक्षेत्रवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">द्वादशोऽध्यायः — शिवक्षेत्रवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">The narrative of Śiva&#x27;s holy centres and temples</span><span class="bl-mr lang-mr">शिवांच्या पवित्र क्षेत्रांचे आणि मंदिरांचे वर्णन</span> &middot; <span class="bl-en lang-en">43 verses</span><span class="bl-mr lang-mr">43 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The sages asked for the holy kṣetras by name, and Sūta answers with a geography of holiness. The earth itself is fifty crores in extent, and Śiva-kṣetras lie here and there upon it, made by the Lord out of compassion for the liberation of their dwellers, adopted by sages and gods, self-born and otherwise. The chapter then walks down the rivers of Bhārata — Sarasvatī of sixty mouths, Gaṅgā of a hundred, Śoṇabhadra, Narmadā, Godāvarī, Kṛṣṇā-Veṇī, Tuṅgabhadrā, Suvarṇamukharī, Kāverī of twenty-seven mouths — naming for each the abode its banks give and the zodiacal hour when bathing there bears its full fruit. The last verses turn from geography to arithmetic: in a holy kṣetra merit multiplies manifold and even a small sin becomes great, and merit and sin each carry three portions — seed, growth and enjoyment — of which the seed is destroyed by knowledge, the growth by the stated means, and the enjoyment only by enjoyment itself. The chapter closes with the plain rule: one desiring happiness should dwell without doing sin at all.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ऋषींनी पवित्र क्षेत्रांची नावे विचारली आणि सूत पवित्रतेच्या भूगोलाने उत्तर देतात. पृथ्वी स्वतः पन्नास कोटी विस्ताराची आहे आणि शिवक्षेत्रे तिच्यावर येथे तेथे आहेत, प्रभूंनी आपल्या रहिवाशांच्या मुक्तीसाठी कृपेने बनवलेली, ऋषी आणि देवांनी स्वीकारलेली, स्वयंभू आणि इतर. मग अध्याय भारताच्या नद्यांमधून जातो — साठ मुखांची सरस्वती, शंभर मुखांची गंगा, शोणभद्र, नर्मदा, गोदावरी, कृष्णा-वेणी, तुंगभद्रा, सुवर्णमुखरी, सत्तावीस मुखांची कावेरी — प्रत्येकासाठी तिच्या तटांनी देणारे पद आणि राशींचा तास सांगून जेव्हा तेथे स्नान पूर्ण फळ देते. शेवटचे श्लोक भूगोलापासून गणिताकडे वळतात: पवित्र क्षेत्रात पुण्य अनेकपट वाढते आणि लहान पापही महान होते आणि पुण्य आणि पाप प्रत्येकाला तीन अंश असतात — बीज, वृद्धी आणि भोग — ज्यापैकी बीज ज्ञानाने नष्ट होते, वृद्धी सांगितलेल्या उपायांनी आणि भोग केवळ भोगानेच. अध्यायाचा शेवट साध्या नियमाने होतो: सुख इच्छिणाऱ्याने पाप न करताच वास करावा.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals); readings that depart from the printed ITRANS text are recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">The Śiva-kṣetras on the fifty-crore earth</span><span class="bl-mr lang-mr">पन्नास कोटी पृथ्वीवरील शिवक्षेत्रे</span></li><li><span class="bl-en lang-en">The holy rivers, their mouths and the abodes they give</span><span class="bl-mr lang-mr">पवित्र नद्या, त्यांची मुखे आणि त्यांनी देणारी पदे</span></li><li><span class="bl-en lang-en">The zodiacal times for bathing</span><span class="bl-mr lang-mr">स्नानाच्या राशींच्या वेळा</span></li><li><span class="bl-en lang-en">Merit multiplied and sin made great in a holy place</span><span class="bl-mr lang-mr">पवित्र ठिकाणी पुण्य वाढलेले आणि पाप महान झालेले</span></li><li><span class="bl-en lang-en">The seed, growth and enjoyment portions of merit and sin</span><span class="bl-mr lang-mr">पुण्य आणि पापाचे बीज, वृद्धी आणि भोग अंश</span></li><li><span class="bl-en lang-en">Dwelling without sin</span><span class="bl-mr lang-mr">पाप न करता वास</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 42 verses</a></li><li><a href="verse-43.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 6 &middot; 1 verse</a></li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">1.12.1</span>
+  <span><span class="deva verse-first">शृणुध्वमृषयः प्राज्ञाश्शिवक्षेत्रं विमुक्तिदम् । तदागमांस्ततो वक्ष्ये लोकरक्षार्थमेव हि ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">1.12.2</span>
+  <span><span class="deva verse-first">पञ्चाशत्कोटिविस्तीर्णा सशैलवनकानना । शिवाज्ञया हि पृथिवी लोकं धृत्वा च तिष्ठति ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">1.12.3</span>
+  <span><span class="deva verse-first">तत्र तत्र शिवक्षेत्रं तत्र तत्र निवासिनाम् । मोक्षार्थं कृपया देवः क्षेत्रं कल्पितवान्प्रभुः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">1.12.4</span>
+  <span><span class="deva verse-first">परिग्रहाद् ॠषीणां च देवानां च परिग्रहात् । स्वयम्भूतान्यथान्यानि लोकरक्षार्थमेव हि ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">1.12.5</span>
+  <span><span class="deva verse-first">तीर्थे क्षेत्रे सदा कार्यं स्नानदानजपादिकम् । अन्यथा रोगदारिद्र्यमूकत्वाद्याप्नुयान्नरः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">1.12.6</span>
+  <span><span class="deva verse-first">अथास्मिन्भारते वर्षे प्राप्नोति मरणं नरः । स्वयम्भूस्थानवासेन पुनर्मानुष्यमाप्नुयात् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">1.12.7</span>
+  <span><span class="deva verse-first">क्षेत्रे पापस्य करणं दृढं भवति भूसुराः । पुण्यक्षेत्रे निवासे हि पापमण्वपि नाचरेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">1.12.8</span>
+  <span><span class="deva verse-first">येन केनाप्युपायेन पुण्यक्षेत्रे वसेन्नरः । सिन्धोश्शतनदीतीरे सन्ति क्षेत्राण्यनेकशः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">1.12.9</span>
+  <span><span class="deva verse-first">सरस्वती नदी पुण्या प्रोक्ता षष्टिमुखा तथा । तत्तत्तीरे वसेत्प्राज्ञः क्रमाद् ब्रह्मपदं लभेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">1.12.10</span>
+  <span><span class="deva verse-first">हिमवद्गिरिजा गङ्गा पुण्या शतमुखा नदी । तत्तीरे चैव काश्यादिपुण्यक्षेत्राण्यनेकशः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">1.12.11</span>
+  <span><span class="deva verse-first">तत्र तीरं प्रशस्तं हि मृगे मृगबृहस्पतौ । शोणभद्रो दशमुखः पुण्योऽभीष्टफलप्रदः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">1.12.12</span>
+  <span><span class="deva verse-first">तत्र स्नानोपवासेन पदं वैनायकं लभेत् । चतुर्वींशमुखा पुण्या नर्मदा च महानदी ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">1.12.13</span>
+  <span><span class="deva verse-first">तस्यां स्नानेन वासेन पदं वैष्णवमाप्नुयात् । तमसा द्वादशमुखा रेवा दशमुखा नदी ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">1.12.14</span>
+  <span><span class="deva verse-first">गोदावरी महापुण्या ब्रह्मगोवधनाशिनी । एकविंशमुखा प्रोक्ता रुद्रलोकप्रदायिनी ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">1.12.15</span>
+  <span><span class="deva verse-first">कृष्ण वेणी पुण्यनदी सर्वपापक्षयावहा । साष्टादशमुखा प्रोक्ता विष्णुलोकप्रदायिनी ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">1.12.16</span>
+  <span><span class="deva verse-first">तुङ्गभद्रा दशमुखा ब्रह्मलोकप्रदायिनी । सुवर्णमुखरी पुण्या प्रोक्ता नवमुखा तथा ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">1.12.17</span>
+  <span><span class="deva verse-first">तत्रैव सुप्रजायन्ते ब्रह्मलोकच्युतास्तथा । सरस्वती च पम्पा च कन्या श्वेतनदी शुभा ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">1.12.18</span>
+  <span><span class="deva verse-first">एतासां तीरवासेन इन्द्रलोकमवाप्नुयात् । सह्याद्रिजा महापुण्या कावेरीति महानदी ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">1.12.19</span>
+  <span><span class="deva verse-first">सप्तविंशमुखा प्रोक्ता सर्वाभीष्टप्रदायिनी । तत्तीरास्स्वर्गदाश्चैव ब्रह्मविष्णुपदप्रदाः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">1.12.20</span>
+  <span><span class="deva verse-first">शिवलोकप्रदाश्शैवास्तथाभीष्टफलप्रदाः । नैमिषे बदरे स्नायान्मेषगे च गुरौ रवौ ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">1.12.21</span>
+  <span><span class="deva verse-first">ब्रह्मलोकप्रदं विद्यात्ततः पूजादिकं तथा । सिन्धुनद्यां तथा स्नानं सिंहे कर्कटगे रवौ ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">1.12.22</span>
+  <span><span class="deva verse-first">केदारोदकपानं च स्नानं च ज्ञानदं विदुः । गोदावर्यां सिंहमासे स्नायात्सिंहबृहस्पतौ ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">1.12.23</span>
+  <span><span class="deva verse-first">शिवलोकप्रदमिति शिवेनोक्तं तथा पुरा । यमुनाशोणयोस्स्नायाद् गुरौ कन्यागते रवौ ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">1.12.24</span>
+  <span><span class="deva verse-first">धर्मलोके दन्तिलोके महाभोगप्रदं विदुः । कावेर्यां च तथा स्नायात्तुलागे तु रवौ गुरौ ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">1.12.25</span>
+  <span><span class="deva verse-first">विष्णोर्वचनमाहात्म्यात्सर्वाभीष्टप्रदं विदुः । वृश्चिके मासि सम्प्राप्ते तथार्के गुरुवृश्चिके ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">1.12.26</span>
+  <span><span class="deva verse-first">नर्मदायां नदीस्नानाद्विष्णुलोकमवाप्नुयात् । सुवर्णमुखरीस्नानां चापगे च गुरौ रवौ ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">1.12.27</span>
+  <span><span class="deva verse-first">शिवलोकप्रदमिति ब्रह्मणो वचनं यथा । मृगमासि तथा स्नायाज्जाह्नव्यां मृगगे गुरौ ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">1.12.28</span>
+  <span><span class="deva verse-first">शिवलोकप्रदमिति ब्रह्मणो वचनं यथा । ब्रह्मविष्ण्वोः पदे भुक्त्वा तदन्ते ज्ञानमाप्नुयात् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">1.12.29</span>
+  <span><span class="deva verse-first">गङ्गायां माघमासे तु तथा कुम्भगते रवौ । श्राद्धं वा पिण्डदानं वा तिलोदकमथापि वा ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">1.12.30</span>
+  <span><span class="deva verse-first">वंशद्वयपितॄणां च कुलकोट्युद्धरं विदुः । कृष्णवेण्यां प्रशंसन्ति मीनगे च गुरौ रवौ ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">1.12.31</span>
+  <span><span class="deva verse-first">तत्तत्तीर्थे च तन्मासि स्नानमिन्द्रपदप्रदम् । गङ्गां वा सह्यजां वापि समाश्रित्य वसेद् बुधः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">1.12.32</span>
+  <span><span class="deva verse-first">तत्कालकृतपापस्य क्षयो भवति निश्चितम् । रुद्रलोकप्रदान्येव सन्ति क्षेत्राण्यनेकशः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">1.12.33</span>
+  <span><span class="deva verse-first">ताम्रपर्णी वेगवती ब्रह्मलोकफलप्रदे । तयोस्तीरे हि सन्त्येव क्षेत्राणि स्वर्गदानि च ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">1.12.34</span>
+  <span><span class="deva verse-first">सन्ति क्षेत्राणि तन्मध्ये पुण्यदानि च भूरिशः । तत्र तत्र वसन्प्राज्ञस्तादृशं च फलं लभेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">1.12.35</span>
+  <span><span class="deva verse-first">सदाचारेण सद्वृत्त्या सदा भावनयापि च । वसेद्दयालुः प्राज्ञो वै नान्यथा तत्फलं लभेत् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">1.12.36</span>
+  <span><span class="deva verse-first">पुण्यक्षेत्रे कृतं पुण्यं बहुधा ऋद्धिमृच्छति । पुण्यक्षेत्रे कृतं पापं महदण्वापि जायते ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">1.12.37</span>
+  <span><span class="deva verse-first">तत्कालं जीवनार्थश्चेत्पुण्येन क्षयमेष्यति । पुण्यमैश्वर्यदं प्राहुः कायिकं वाचिकं तथा ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">1.12.38</span>
+  <span><span class="deva verse-first">मानसं च तथा पापं तादृशं नाशयेद् द्विजाः । मानसं वज्रलेपं तु कल्पकल्पानुगं तथा ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">1.12.39</span>
+  <span><span class="deva verse-first">ध्यानादेव हि तन्नश्येन्नान्यथा नाशमृच्छति । वाचिकं जपजालेन कायिकं कायशोषणात् ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">1.12.40</span>
+  <span><span class="deva verse-first">दानाद्धनकृतं नश्येन्नान्यथा कल्पकोटिभिः । क्वचित्पापेन पुण्यं च वृद्धिपूर्वेण नश्यति ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">1.12.41</span>
+  <span><span class="deva verse-first">बीजांशश्चैव वृद्ध्यंशो भोगांशः पुण्यपापयोः । ज्ञाननाश्यो हि बीजांशो वृद्धिरुक्तप्रकारतः ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">1.12.42</span>
+  <span><span class="deva verse-first">भोगांशो भोगनाश्यस्तु नान्यथा पुण्यकोटिभिः । बीजप्ररोहे नष्टे तु शेषो भोगाय कल्पते ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">1.12.43</span>
+  <span><span class="deva verse-first">देवानां पूजया चैव ब्रह्मणानां च दानतः । तपोधिक्याच्च कालेन भोगस्सह्यो भवेन्नृणाम् । तस्मात्पापमकृत्वैव वस्तव्यं सुखमिच्छता ॥</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-11/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 11 — Śivaliṅgapūjādivarṇana</div></a><a class="next" href="../adhyaya-13/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 13 — Sadācāravarṇana</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
