@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 33 — March of Siva — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Rudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Yuddha Khaṇḍa</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 33 — March of Siva</a><span>&rsaquo;</span><span class="here">Adhyāya 33 — March of Siva</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 33 — March of Siva</span><span class="bl-mr lang-mr">त्रयस्त्रिंशोऽध्यायः — शङ्खचूडवधे महादेवयुद्धयात्रावर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">त्रयस्त्रिंशोऽध्यायः — शङ्खचूडवधे महादेवयुद्धयात्रावर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Śiva marches out with his gaṇas, Bhadrakālī, and the gods</span><span class="bl-mr lang-mr">शिव गण, भद्रकाली आणि देवांसह युद्धयात्रेला निघतात</span> &middot; <span class="bl-en lang-en">49 verses</span><span class="bl-mr lang-mr">49 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>This is the catalogue chapter — the Purāṇa&#x27;s muster-roll of Śiva&#x27;s host. The long lists of names and numbers are not decoration: they measure the scale of the coming war, in which every god and every gaṇa takes the field, and they make Śiva&#x27;s halt beneath the banyan on the Candrabhāgā feel like the stillness before a storm.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा सूची-अध्याय आहे — शिवाच्या सैन्याची पुराणातील हजेरी. नावे आणि संख्यांची प्रदीर्घ यादी ही केवळ सजावट नाही: ती येणाऱ्या युद्धाचे प्रमाण मोजते, ज्यात प्रत्येक देव आणि प्रत्येक गण रणांगणावर उतरतो, आणि चंद्रभागेच्या काठावर वटवृक्षाखाली शिवांचे थांबणे हे वादळापूर्वीची शांतता वाटते.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident print errors are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Śiva orders the gaṇas to march</span><span class="bl-mr lang-mr">शिव गणांना कूच करण्याची आज्ञा देतात</span></li><li><span class="bl-en lang-en">Skanda and Gaṇeśa lead the host</span><span class="bl-mr lang-mr">स्कंद आणि गणेश सैन्याचे नेतृत्व करतात</span></li><li><span class="bl-en lang-en">The muster-roll of the gaṇa chiefs</span><span class="bl-mr lang-mr">गणनायकांची हजेरी</span></li><li><span class="bl-en lang-en">Bhadrakālī rides out with her hosts</span><span class="bl-mr lang-mr">भद्रकाली आपल्या गणांसह निघते</span></li><li><span class="bl-en lang-en">The gods join the march</span><span class="bl-mr lang-mr">देव युद्धयात्रेत सामील होतात</span></li><li><span class="bl-en lang-en">Śiva halts on the Candrabhāgā</span><span class="bl-mr lang-mr">शिव चंद्रभागेवर थांबतात</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 48 verses</a></li><li>Held &mdash; no pill yet &middot; 1 verse</li></ul><p class="meta"><a href="../../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">2.5.33.1</span>
+  <span><span class="deva verse-first">तस्य दूतस्य तद्वाक्यमाकर्ण्य सुरराट् ततः । सक्रोधः प्राह गिरिशो वीरभद्रादिकान्गणान्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">2.5.33.2</span>
+  <span><span class="deva verse-first">हे वीरभद्र हे नन्दिन् क्षेत्रपालष्टभैरवाः । सर्वे गणाश्च सन्नद्धाः सायुधा बलशालिनः</span><span class="verse-spk">रुद्रः &rarr; वीरभद्रनन्दिगणाः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">2.5.33.3</span>
+  <span><span class="deva verse-first">कुमाराभ्यां सहैवाद्य निर्गच्छन्तु ममाज्ञया । स्वसेनया भद्रकाली निर्गच्छतु रणाय च ॥ शङ्खचूडवधार्थाय निर्गच्छाम्यद्य सत्वरम्</span><span class="verse-spk">रुद्रः &rarr; वीरभद्रनन्दिगणाः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">2.5.33.4</span>
+  <span><span class="deva verse-first">इत्याज्ञाप्य महेशानो निर्ययौ सैन्यसंयुतः । सर्वे वीरगणास्तस्यानुययुः सम्प्रहर्षिताः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">2.5.33.5</span>
+  <span><span class="deva verse-first">एतस्मिन्नन्तरे स्कन्दगणेशौ सर्वसैन्यपौ । ययतुर्मुदितौ नद्धौ सायुधौ च शिवान्तिके</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">2.5.33.6</span>
+  <span><span class="deva verse-first">वीरभद्रश्च नन्दी च महाकालः सुभद्रकः । विशालाक्षश्च बाणश्च पिङ्गलाक्षो विकम्पनः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">2.5.33.7</span>
+  <span><span class="deva verse-first">विरूपो विकृतिश्चैव मणिभद्रश्च बाष्कलः । कपिलाख्यो दीर्घदंष्द्रो विकरस्ताम्रलोचनः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">2.5.33.8</span>
+  <span><span class="deva verse-first">कालङ्करो बलीभद्रः कालजिह्वः कुटीचरः । बलोन्मत्तो रणश्लाघ्यो दुर्जयो दुर्गमस्तथा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">2.5.33.9</span>
+  <span><span class="deva verse-first">इत्यादयो गणेशानाः सैन्यानां पतयो वराः । तेषां च गणनां वच्मि सावधानतया शृणु</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">2.5.33.10</span>
+  <span><span class="deva verse-first">शङ्खकर्णः कोटिगणैर्युतः परविमर्दकः । दशभिः केकराक्षश्च विकृतोऽष्टाभिरेव च</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">2.5.33.11</span>
+  <span><span class="deva verse-first">चतुःषष्ट्या विशाखश्च नवभिः पारियात्रिकः । षड्भिः सर्वान्तकः श्रीमांस्तथैव विकृताननः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">2.5.33.12</span>
+  <span><span class="deva verse-first">जालको हि द्वादशभिः कोटिभिर्गणपुङ्गवः । सप्तभिः समदः श्रीमान्दुन्दुभोऽष्टाभिरेव च</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">2.5.33.13</span>
+  <span><span class="deva verse-first">पञ्चभिश्च करालाक्षः षड्भिः सन्दारको वरः । कोटिकोटिभिरेवेह कन्दुकः कुण्डकस्तथा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">2.5.33.14</span>
+  <span><span class="deva verse-first">विष्टम्भोऽष्टाभिरेवेह गणपः सर्वसत्तमः । पिप्पलश्च सहस्रेण सन्नादश्च तथाविधः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">2.5.33.15</span>
+  <span><span class="deva verse-first">आवेशनस्तथाष्टाभिस्त्वष्टभिश्चन्द्रतापनः । महाकेशः सहस्रेण कोटीनां गणपो वृतः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">2.5.33.16</span>
+  <span><span class="deva verse-first">कुण्डी द्वादशभिर्वीरैस्तथा पर्वतकः शुभः । कालश्च कालकश्चैव महाकालशतेन वै</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">2.5.33.17</span>
+  <span><span class="deva verse-first">अग्निकः शतकोट्या च कोट्याग्निमुख एव च । आदित्यो ह्यर्द्धकोट्या च तथा चैव घनावहः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">2.5.33.18</span>
+  <span><span class="deva verse-first">सन्नाहश्च शतेनैव कुमुदः कोटिभिस्तथा । अमोघः कोकिलश्चैव शतकोट्या सुमन्त्रकः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">2.5.33.19</span>
+  <span><span class="deva verse-first">काकपादः कोटिषष्ट्या षष्ट्या सन्तानकस्तथा । महाबलश्च नवभिः पञ्चभिर्मधुपिङ्गलः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">2.5.33.20</span>
+  <span><span class="deva verse-first">नीलो नवत्या देवेशः पूर्णभद्रस्तथैव च । कोटीनां चैव सप्तानां चतुर्वक्त्रो महाबलः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">2.5.33.21</span>
+  <span><span class="deva verse-first">कोटिकोटिसहस्राणां शतैर्विंशतिभिस्तथा । तत्राजग्मुस्तथा वीरास्ते सर्वे सङ्गरोत्सवे</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">2.5.33.22</span>
+  <span><span class="deva verse-first">भूतकोटिसहस्रेण प्रमथैर्कोटिभिस्त्रिभिः । वीरभद्रश्चतुःषष्ट्या लोमजानां त्रिकोटिभिः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">2.5.33.23</span>
+  <span><span class="deva verse-first">काष्ठारूढश्चतुःषष्ट्या सुकेशो वृषभस्तथा । विरूपाक्षश्च भगवांश्चतुःषष्ट्या सनातनः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">2.5.33.24</span>
+  <span><span class="deva verse-first">तालकेतुः षडास्यश्च पञ्चास्यश्च प्रतापवान् । संवर्तकस्तथा चैत्रो लङ्कुलीशः स्वयं प्रभुः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">2.5.33.25</span>
+  <span><span class="deva verse-first">लोकान्तकश्च दीप्तात्मा तथा दैत्यान्तकः प्रभुः । देवो भृङ्गीरिटिः श्रीमान्देवदेवप्रियस्तथा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">2.5.33.26</span>
+  <span><span class="deva verse-first">अशनिर्भानुकश्चैव चतुःषष्ट्या सहस्रशः । कङ्कालः कालकः कालो नन्दी सर्वान्तकस्तथा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">2.5.33.27</span>
+  <span><span class="deva verse-first">एते चान्ये च गणपा असङ्ख्याता महाबलाः । युद्धार्थं निर्ययुः प्रीत्या शङ्खचूडेन निर्भयाः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">2.5.33.28</span>
+  <span><span class="deva verse-first">सर्वे सहस्रहस्ताश्च जटामुकुटधारिणः । चन्द्ररेखावतंसाश्च नीलकण्ठास्त्रिलोचनाः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">2.5.33.29</span>
+  <span><span class="deva verse-first">रुद्राक्षाभरणाः सर्वे तथा सद्भस्मधारिणः । हारकुण्डलकेयूरमुकुटाद्यैरलङ्कृताः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">2.5.33.30</span>
+  <span><span class="deva verse-first">ब्रह्मेन्द्रविष्णुसङ्काशा अणिमादिगुणैर्वृताः । सूर्यकोटिप्रतीकाशाः प्रवीणा युद्धकर्मणि</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">2.5.33.31</span>
+  <span><span class="deva verse-first">पृथिवीचारिणः केचित्केचित्पातालचारिणः । केचिद् व्योमचराः केचित्सप्तस्वर्गचरा मुने</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">2.5.33.32</span>
+  <span><span class="deva verse-first">किं बहूक्तेन देवर्षे सर्वलोकनिवासिनः । ययुः शिवगणाः सर्वे युद्धार्थं दानवैः सह</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">2.5.33.33</span>
+  <span><span class="deva verse-first">अष्टौ च भैरवा रौद्रा रुद्राश्चैकादशाशु ये । वसवोऽष्टौ वासवश्चादित्या द्वादश ते द्रुतम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">2.5.33.34</span>
+  <span><span class="deva verse-first">हुताशनश्च चन्द्रश्च विश्वकर्माश्विनौ च तौ । कुबेरश्च यमश्चैव निरृतिर्नलकूबरः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">2.5.33.35</span>
+  <span><span class="deva verse-first">वायुश्च वरुणश्चैव बुधश्च मङ्गलश्च वै । ग्रहाश्चान्ये महेशेन कामदेवश्च वीर्यवान्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">2.5.33.36</span>
+  <span><span class="deva verse-first">उग्रदंष्ट्रश्चोग्रदण्डः कोरटः कोटभस्तथा । स्वयं शतभुजा देवी भद्रकाली महेश्वरी</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">2.5.33.37</span>
+  <span><span class="deva verse-first">रत्नेन्द्रसारनिर्माणविमानोपरि संस्थिता । रक्तवस्त्रपरीधाना रक्तमाल्यानुलेपना</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">2.5.33.38</span>
+  <span><span class="deva verse-first">नृत्यन्ती च हसन्ती च गायन्ती सुस्वरं मुदा । अभयं ददती स्वेभ्यो भयं चारिभ्य एव सा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">2.5.33.39</span>
+  <span><span class="deva verse-first">बिभ्रती विकटां जिह्वां सुलीलां योजनायताम् । शङ्खचक्रगदापद्मखड्गचर्मधनुः शरान्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">2.5.33.40</span>
+  <span><span class="deva verse-first">खर्परं वर्तुलाकारं गम्भीरं योजनायतम् । त्रिशूलं गगनस्पर्शि शक्तिं च योजनायताम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">2.5.33.41</span>
+  <span><span class="deva verse-first">मुद्गरं मुसलं वज्रं खड्गं फलकमुल्बणम् । वैष्णवास्त्रं वारुणास्त्रं वायव्यं नागपाशकम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">2.5.33.42</span>
+  <span><span class="deva verse-first">नारायणास्त्रं गान्धर्वं ब्रह्मास्त्रं गारुडं तथा । पार्जन्यं च पाशुपतं जृम्भणास्त्रं च पार्वतम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">2.5.33.43</span>
+  <span><span class="deva verse-first">महावीरं च सौरं च कालकालं महानलम् । माहेश्वरास्त्रं याम्यं च दण्डं सम्मोहनं तथा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">2.5.33.44</span>
+  <span><span class="deva verse-first">समर्थमस्त्रकं दिव्यं दिव्यास्त्रं शतकं परम् । बिभ्रती च करैः सर्वैरन्यान्यपि च सा तदा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">2.5.33.45</span>
+  <span><span class="deva verse-first">आगत्य तस्थौ सा तत्र योगिनीनां त्रिकोटिभिः । सार्धं च डाकिनीनां वै विकटानां त्रिकोटिभिः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">2.5.33.46</span>
+  <span><span class="deva verse-first">भूतप्रेतपिशाचाश्च कूष्माण्डा ब्रह्मराक्षसाः । वेताला राक्षसाश्चैव यक्षाश्चैव सकिन्नराः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">2.5.33.47</span>
+  <span><span class="deva verse-first">तश्चैवाभिवृतः स्कन्दः प्रणम्य चन्द्रशेखरम् । पितुः पार्श्वे सहायो यः समुवास तदाज्ञया</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">2.5.33.48</span>
+  <span><span class="deva verse-first">अथ शम्भुः समानीय स्वसैन्यं सकलं तदा । युद्धार्थमगमद् रुद्रः शङ्खचूडेन निर्भयः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">2.5.33.49</span>
+  <span><span class="deva verse-first">चन्द्रभागानदीतीरे वटमूले मनोहरे । तत्र तस्थौ महादेवो देवनिस्तारहेतवे</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-32/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 32 — Siva sends emissary to Sankhacuda</div></a><a class="next" href="../adhyaya-34/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 34 — March of Sankhacuda</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
