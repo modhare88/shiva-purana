@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 3 — Sādhyasādhanavicāra — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Vidyeśvara Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 3 — Sādhyasādhanavicāra</a><span>&rsaquo;</span><span class="here">Adhyāya 3 — Sādhyasādhanavicāra</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 3 — Sādhyasādhanavicāra</span><span class="bl-mr lang-mr">तृतीयोऽध्यायः — साध्यसाधनविचारः</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">तृतीयोऽध्यायः — साध्यसाधनविचारः</div>
+<p class="meta"><span class="bl-en lang-en">Brahmā teaches the six sages: the goal, the means, and the seeker</span><span class="bl-mr lang-mr">ब्रह्मा सहा ऋषींना शिकवतात: साध्य, साधन आणि साधक</span> &middot; <span class="bl-en lang-en">27 verses</span><span class="bl-mr lang-mr">27 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The chapter turns from praise of the book to the path it teaches. Six sages of six families fall into a great dispute — &#x27;this is supreme, this is not&#x27; — and carry their question to Brahmā, the Creator. Brahmā names the highest Person: Śiva, older than all principles, from whom words turn back with the mind; Mahādeva, seen only by supreme devotion, whom even Rudra, Hari and the gods long to see. The way to know the goal and the means, he says, is a thousand-year sattra on earth. And when the sages press him — what is the sādhya, what the sādhana, what kind of sādhaka? — he answers in three words that shape the whole Purāṇa: the goal is Śiva&#x27;s station, the means is serving him, and the great means is the triad of hearing, praise and reflection, with hearing first, for the unseen is known only through the ear.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अध्याय ग्रंथाच्या स्तुतीकडून तो शिकवत असलेल्या मार्गाकडे वळतो. सहा कुलांतील सहा ऋषी मोठ्या वादात पडतात — &#x27;हे सर्वोच्च आहे, हे नाही&#x27; — आणि आपला प्रश्न ब्रह्मदेवाकडे, स्रष्ट्याकडे घेऊन जातात. ब्रह्मा सर्वोच्च पुरुषाचे नाव सांगतात: शिव, सर्व तत्त्वांहून प्राचीन, ज्याच्यापासून वाणी मनासह परत फिरते; महादेव, केवळ परम भक्तीनेच दिसणारे, ज्यांचे दर्शन रुद्र, हरि आणि देवही नित्य इच्छितात. साध्य व साधन जाणण्याचा मार्ग, ते म्हणतात, पृथ्वीवर हजार वर्षांचा सत्र आहे. आणि जेव्हा ऋषी त्यांना विचारतात — साध्य काय, साधन काय, साधक कसा? — तेव्हा ते तीन शब्दांत उत्तर देतात जे संपूर्ण पुराणाला आकार देतात: साध्य म्हणजे शिवपद, साधन म्हणजे त्यांची सेवा, आणि महान साधन म्हणजे श्रवण, कीर्तन व मनन ही त्रयी, श्रवण प्रथम, कारण अदृश्य केवळ कानानेच जाणले जाते.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org ITRANS text; the closing double daṇḍa is supplied at each verse end per the pilot convention. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">The dispute of the six sages</span><span class="bl-mr lang-mr">सहा ऋषींचा वाद</span></li><li><span class="bl-en lang-en">Brahmā as teacher</span><span class="bl-mr lang-mr">शिक्षक म्हणून ब्रह्मा</span></li><li><span class="bl-en lang-en">Śiva supreme above all principles</span><span class="bl-mr lang-mr">सर्व तत्त्वांहून श्रेष्ठ शिव</span></li><li><span class="bl-en lang-en">Supreme devotion as the only seeing</span><span class="bl-mr lang-mr">केवळ परम भक्तीनेच दर्शन</span></li><li><span class="bl-en lang-en">The thousand-year sattra</span><span class="bl-mr lang-mr">हजार वर्षांचा सत्र</span></li><li><span class="bl-en lang-en">Sādhya: attainment of Śiva&#x27;s station</span><span class="bl-mr lang-mr">साध्य: शिवपदाची प्राप्ती</span></li><li><span class="bl-en lang-en">Sādhana: serving him</span><span class="bl-mr lang-mr">साधन: त्यांची सेवा</span></li><li><span class="bl-en lang-en">The triad: śravaṇa, kīrtana, manana</span><span class="bl-mr lang-mr">त्रयी: श्रवण, कीर्तन, मनन</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 24 verses</a></li><li><a href="verse-14.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 6 &middot; 1 verse</a></li><li>Held &mdash; no pill yet &middot; 2 verses</li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">1.3.1</span>
+  <span><span class="deva verse-first">इत्याकर्ण्य वचः सौतं प्रोचुस्ते परमर्षयः । वेदान्तसारसर्वस्वं पुराणं श्रावयाद्भुतम् ॥</span><span class="verse-spk">मुनयः &rarr; सूतः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">1.3.2</span>
+  <span><span class="deva verse-first">इति श्रुत्वा मुनीनां स वचनं सुप्रहर्षितः । संस्मरञ्छङ्करं सूतः प्रोवाच मुनिसत्तमान् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">1.3.3</span>
+  <span><span class="deva verse-first">शृण्वन्तु ऋषयः सर्वे स्मृत्वा शिवमनामयम् । पुराणप्रवणं शैवं पुराणं वेदसारजम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">1.3.4</span>
+  <span><span class="deva verse-first">यत्र गीतं त्रिकं प्रीत्या भक्तिज्ञानविरागकम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">1.3.5</span>
+  <span><span class="deva verse-first">वेदान्तवेद्यं सद्वस्तु विशेषेण प्रवर्णितम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">1.3.6</span>
+  <span><span class="deva verse-first">शृण्वन्तु ऋषयः सर्वे पुराणं वेदसारजम् । पुरा कालेन महता कल्पेऽतीते पुनः पुनः ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">1.3.7</span>
+  <span><span class="deva verse-first">अस्मिन्नुपस्थिते कल्पे प्रवृत्ते सृष्टिकर्मणि । मुनीनां षट्कुलीनानां ब्रुवतामितरेतरम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">1.3.8</span>
+  <span><span class="deva verse-first">इदं परमिदं नेति विवादः सुमहानभूत् । तेऽभिजग्मुर्विधातारं ब्रह्माणं प्रष्टुमव्ययम् ॥</span><span class="verse-spk">सूतः &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">1.3.9</span>
+  <span><span class="deva verse-first">वाग्भिर्विनयगर्भाभिः सर्वे प्राञ्जलयोऽब्रुवन् । त्वं हि सर्वजगद्धाता सर्वकारणकारणम् ॥</span><span class="verse-spk">मुनयः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">1.3.10</span>
+  <span><span class="deva verse-first">कः पुमान् सर्वतत्त्वेभ्यः पुराणः परतः परः । यतो वाचो निवर्तन्ते अप्राप्य मनसा सह ॥</span><span class="verse-spk">ब्रह्मा &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">1.3.11</span>
+  <span><span class="deva verse-first">यस्मात् सर्वमिदं ब्रह्मविष्णुरुद्रेन्द्रपूर्वकम् । सह भूतेन्द्रियैः सर्वैः प्रथमं सम्प्रसूयते ॥</span><span class="verse-spk">ब्रह्मा &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">1.3.12</span>
+  <span><span class="deva verse-first">एष देवो महादेवः सर्वज्ञो जगदीश्वरः । अयं तु परया भक्त्या दृश्यते नान्यथा क्वचित् ॥</span><span class="verse-spk">ब्रह्मा &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">1.3.13</span>
+  <span><span class="deva verse-first">रुद्रो हरिर्हरश्चैव तथान्ये च सुरेश्वराः । भक्त्या परमया तस्य नित्यं दर्शनकाङ्क्षिणः ॥</span><span class="verse-spk">ब्रह्मा &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">1.3.14</span>
+  <span><span class="deva verse-first">बहुनात्र किमुक्तेन शिवे भक्त्या विमुच्यते । प्रसादाद्देवताभक्तिः प्रसादो भक्तिसम्भवः । यथेहाङ्कुरतो बीजं बीजतो वा यथाङ्कुरः ॥</span><span class="verse-spk">ब्रह्मा &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">1.3.15</span>
+  <span><span class="deva verse-first">तस्मादीशप्रसादार्थं यूयं गत्वा भुवं द्विजाः । दीर्घसत्रं समाकृध्वं यूयं वर्षसहस्रकम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">1.3.16</span>
+  <span><span class="deva verse-first">अमुष्यैवाध्वरेशस्य शिवस्यैव प्रसादतः । वेदोक्तविद्यासारं तु ज्ञायते साध्यसाधनम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">1.3.17</span>
+  <span><span class="deva verse-first">अथ किं परमं साध्यं किं वा तत्साधनं परम् । साधकः कीदृशस्तत्र तदिदं ब्रूहि तत्त्वतः ॥</span><span class="verse-spk">मुनयः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">1.3.18</span>
+  <span><span class="deva verse-first">साध्यं शिवपदप्राप्तिः साधनं तस्य सेवनम् । साधकस्तत्प्रसादाद्यो नित्यादिफलनिस्पृहः ॥</span><span class="verse-spk">ब्रह्मा &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">1.3.19</span>
+  <span><span class="deva verse-first">कर्म कृत्वा तु वेदोक्तं तदर्पितमहाफलम् । परमेशपदप्राप्तिः सालोक्यादिक्रमात्ततः ॥</span><span class="verse-spk">ब्रह्मा &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">1.3.20</span>
+  <span><span class="deva verse-first">तत्तद्भक्त्यनुसारेण सर्वेषां परमं फलम् । तत्साधनं बहुविधं साक्षादीशेन बोधितम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">1.3.21</span>
+  <span><span class="deva verse-first">सङ्क्षिप्य तत्र वः सारं साधनं प्रब्रवीम्यहम् । श्रोत्रेण श्रवणं तस्य वचसा कीर्तनं तथा ॥</span><span class="verse-spk">ब्रह्मा &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">1.3.22</span>
+  <span><span class="deva verse-first">मनसा मननं तस्य महासाधनमुच्यते । श्रोतव्यः कीर्तितव्यश्च मन्तव्यश्च महेश्वरः ॥</span><span class="verse-spk">ब्रह्मा &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">1.3.23</span>
+  <span><span class="deva verse-first">इति श्रुतिः प्रमाणं नः साधनेनामुना परम् । साध्यं व्रजत सर्वार्थसाधनैकपरायणाः ॥</span><span class="verse-spk">ब्रह्मा &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">1.3.24</span>
+  <span><span class="deva verse-first">प्रत्यक्षं चक्षुषा दृष्ट्वा तत्र लोकः प्रवर्तते । अप्रत्यक्षं हि सर्वत्र ज्ञात्वा श्रोत्रेण चेष्टते ॥</span><span class="verse-spk">ब्रह्मा &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">1.3.25</span>
+  <span><span class="deva verse-first">तस्माच्छ्रवणमेवादौ श्रुत्वा गुरुमुखाद् बुधः । ततः संसाधयेदन्यत् कीर्तनं मननं सुधीः ॥</span><span class="verse-spk">ब्रह्मा &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">1.3.26</span>
+  <span><span class="deva verse-first">क्रमान्मननपर्यन्ते साधनेऽस्मिन् सुसाधिते । शिवयोगो भवेत्तेन सालोक्यादिक्रमाच्छनैः ॥</span><span class="verse-spk">ब्रह्मा &rarr; मुनयः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">1.3.27</span>
+  <span><span class="deva verse-first">सर्वाङ्गव्याधयः पश्चात् सर्वानन्दश्च लीयते । अभ्यासात् क्लेशमेतद् वै पश्चादाद्यन्तमङ्गलम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; मुनयः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-02/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 2 — Muniprashnottaravarṇana</div></a><a class="next" href="../adhyaya-04/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 4 — Śravaṇakīrtanamananāṁ Śreṣṭhatvam</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

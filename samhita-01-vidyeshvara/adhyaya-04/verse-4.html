@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verse 1.4.4 — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Vidyeśvara Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 4 — Śravaṇakīrtanamananāṁ Śreṣṭhatvam</a><span>&rsaquo;</span><span class="here">Verse 1.4.4</span>
+</div>
+<h1><span class="bl-en lang-en">Verse 1.4.4</span><span class="bl-mr lang-mr">श्लोक 1.4.4</span></h1>
+<p class="meta">Vidyeśvara Saṁhitā &middot; Adhyāya 4 — Śravaṇakīrtanamananāṁ Śreṣṭhatvam &middot; <span class="deva">चतुर्थोऽध्यायः — श्रवणकीर्तनमननानां श्रेष्ठत्वम्</span></p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">ब्रह्मा</span> &rarr; <span class="deva">मुनयः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Brahmā &rarr; Munayaḥ (the sages)</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">वसन्ततिलका</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Vasantatilaka</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">येनापि केन करणेन च शब्दपुञ्जं यत्र क्वचिच्छिवपरं श्रवणेन्द्रियेण । स्त्रीकेलिवद् दृढतरं प्रणिधीयते यत् तद्वै बुधाः श्रवणमत्र जगत्प्रसिद्धम् ॥</div>
+  <div class="verse-iast">yenāpi kena karaṇena ca śabdapuñjaṃ yatra kvacic chivaparaṃ śravaṇendriyeṇa | strīkelivad dṛḍhataraṃ praṇidhīyate yat tad vai budhāḥ śravaṇam atra jagatprasiddham ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">येन अपि केन करणेन च शब्द-पुञ्जं यत्र क्वचित् शिव-परं श्रवण-इन्द्रियेण । स्त्री-केलिवत् दृढ-तरं प्रणिधीयते यत् तत् वै बुधाः श्रवणम् अत्र जगत्-प्रसिद्धम् ॥</div><div class="vig-iast">yena api kena karaṇena ca śabda-puñjaṃ yatra kvacit śiva-paraṃ śravaṇa-indriyeṇa | strī-kelivat dṛḍha-taraṃ praṇidhīyate yat tat vai budhāḥ śravaṇam atra jagat-prasiddham ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">येन अपि केन करणेन च यत्र क्वचित् शिव-परं शब्द-पुञ्जं श्रवण-इन्द्रियेण स्त्री-केलिवत् दृढ-तरं प्रणिधीयते, यत् तत् वै बुधाः अत्र श्रवणं जगत्-प्रसिद्धम् ॥</div><div class="vig-iast">yena api kena karaṇena ca yatra kvacit śiva-paraṃ śabda-puñjaṃ śravaṇa-indriyeṇa strī-kelivat dṛḍha-taraṃ praṇidhīyate, yat tat vai budhāḥ atra śravaṇaṃ jagat-prasiddham ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Whatever mass of words about Śiva, wherever, is fixed most firmly upon the ear by whatever means — with the absorbed attention of a woman at play — that, say the wise, is śravaṇa here, famed in the world.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शिवाविषयीच्या शब्दांचा कोणताही समूह, कोठेही, कोणत्याही साधनाने कानावर अत्यंत दृढपणे लावला जातो — खेळातील स्त्रीच्या तल्लीन लक्षाप्रमाणे — तेच, ज्ञानी म्हणतात, येथील श्रवण आहे, जगात प्रसिद्ध.</p></div></div>
+</div>
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यद्</span>
+    <span class="word-iast">yad</span>
+  </div>
+  <div><span class="word-grammar">pronoun, neuter instrumental singular; relative pronoun, neuter nominative singular</span></div>
+  <div class="word-form">In this verse: येन; यत्</div>
+  <p class="word-meaning lang-en">by whatever; which, that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणत्याही; जे</p>
+  <div class="word-usage">
+    <div class="deva">येनापि केन करणेन ।</div>
+    <div class="usage-iast">yenāpi kena karaṇena |</div>
+    <div class="usage-meaning lang-en">By whatever means.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणत्याही साधनाने.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (particle)</span></div>
+  <div class="word-form">In this verse: अपि</div>
+  <p class="word-meaning lang-en">even, also</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही</p>
+  <div class="word-usage">
+    <div class="deva">येनापि केन करणेन ।</div>
+    <div class="usage-iast">yenāpi kena karaṇena |</div>
+    <div class="usage-meaning lang-en">By whatever means.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणत्याही साधनाने.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किम्</span>
+    <span class="word-iast">kim</span>
+  </div>
+  <div><span class="word-grammar">interrogative pronoun, neuter instrumental singular</span></div>
+  <div class="word-form">In this verse: केन</div>
+  <p class="word-meaning lang-en">what, whatever</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणते</p>
+  <div class="word-usage">
+    <div class="deva">केन करणेन प्रणिधीयते ।</div>
+    <div class="usage-iast">kena karaṇena praṇidhīyate |</div>
+    <div class="usage-meaning lang-en">By whatever means it is fixed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणत्याही साधनाने ते लावले जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">करण</span>
+    <span class="word-iast">karaṇa</span>
+  </div>
+  <div><span class="word-grammar">neuter noun, instrumental singular</span></div>
+  <div class="word-form">In this verse: करणेन</div>
+  <p class="word-meaning lang-en">by means, by an instrument</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधनाने</p>
+  <div class="word-usage">
+    <div class="deva">केन करणेन श्रवणेन्द्रियेण ।</div>
+    <div class="usage-iast">kena karaṇena śravaṇendriyeṇa |</div>
+    <div class="usage-meaning lang-en">By whatever means, upon the ear.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणत्याही साधनाने, कानावर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (conjunction)</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">करणेन च शब्दपुञ्जम् ।</div>
+    <div class="usage-iast">karaṇena ca śabdapuñjam |</div>
+    <div class="usage-meaning lang-en">And the mass of words, by whatever means.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि शब्दांचा समूह, कोणत्याही साधनाने.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शब्दपुञ्ज</span>
+    <span class="word-iast">śabdapuñja</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, accusative singular; tatpuruṣa (śabda + puñja)</span></div>
+  <div class="word-form">In this verse: शब्दपुञ्जं</div>
+  <p class="word-meaning lang-en">mass of words</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शब्दांचा समूह</p>
+  <div class="word-usage">
+    <div class="deva">शब्दपुञ्जं शिवपरं प्रणिधीयते ।</div>
+    <div class="usage-iast">śabdapuñjaṃ śivaparaṃ praṇidhīyate |</div>
+    <div class="usage-meaning lang-en">The mass of words about Śiva is fixed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिवाविषयीच्या शब्दांचा समूह लावला जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्र</span>
+    <span class="word-iast">yatra</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (relative adverb)</span></div>
+  
+  <p class="word-meaning lang-en">wherever</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोठेही</p>
+  <div class="word-usage">
+    <div class="deva">यत्र क्वचित् शब्दपुञ्जम् ।</div>
+    <div class="usage-iast">yatra kvacit śabdapuñjam |</div>
+    <div class="usage-meaning lang-en">Wherever the mass of words.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोठेही शब्दांचा समूह.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्वचित्</span>
+    <span class="word-iast">kvacit</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (adverb)</span></div>
+  <div class="word-form">In this verse: क्वचित्</div>
+  <p class="word-meaning lang-en">anywhere, at any time</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोठेही</p>
+  <div class="word-usage">
+    <div class="deva">यत्र क्वचित् शिवपरम् ।</div>
+    <div class="usage-iast">yatra kvacit śivaparam |</div>
+    <div class="usage-meaning lang-en">Wherever, about Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोठेही, शिवाविषयी.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवपर</span>
+    <span class="word-iast">śivapara</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter accusative singular; tatpuruṣa (śiva + para)</span></div>
+  <div class="word-form">In this verse: शिवपरं</div>
+  <p class="word-meaning lang-en">about Śiva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिवाविषयी</p>
+  <div class="word-usage">
+    <div class="deva">शिवपरं शब्दपुञ्जम् ।</div>
+    <div class="usage-iast">śivaparaṃ śabdapuñjam |</div>
+    <div class="usage-meaning lang-en">The mass of words about Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिवाविषयीच्या शब्दांचा समूह.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रवणेन्द्रिय</span>
+    <span class="word-iast">śravaṇendriya</span>
+  </div>
+  <div><span class="word-grammar">neuter noun, instrumental singular; tatpuruṣa (śravaṇa + indriya)</span></div>
+  <div class="word-form">In this verse: श्रवणेन्द्रियेण</div>
+  <p class="word-meaning lang-en">upon the ear</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कानावर</p>
+  <div class="word-usage">
+    <div class="deva">श्रवणेन्द्रियेण प्रणिधीयते ।</div>
+    <div class="usage-iast">śravaṇendriyeṇa praṇidhīyate |</div>
+    <div class="usage-meaning lang-en">It is fixed upon the ear.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते कानावर लावले जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्त्रीकेलिवत्</span>
+    <span class="word-iast">strīkelivat</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (adverb)</span></div>
+  <div class="word-form">In this verse: स्त्रीकेलिवत्</div>
+  <p class="word-meaning lang-en">like a woman at play</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खेळातील स्त्रीप्रमाणे</p>
+  <div class="word-usage">
+    <div class="deva">स्त्रीकेलिवद् दृढतरं प्रणिधीयते ।</div>
+    <div class="usage-iast">strīkelivad dṛḍhataraṃ praṇidhīyate |</div>
+    <div class="usage-meaning lang-en">It is fixed most firmly, like a woman at play.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते खेळातील स्त्रीप्रमाणे अत्यंत दृढपणे लावले जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दृढतर</span>
+    <span class="word-iast">dṛḍhatara</span>
+  </div>
+  <div><span class="word-grammar">adjective (comparative), neuter nominative singular</span></div>
+  <div class="word-form">In this verse: दृढतरं</div>
+  <p class="word-meaning lang-en">most firmly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अत्यंत दृढपणे</p>
+  <div class="word-usage">
+    <div class="deva">दृढतरं प्रणिधीयते ।</div>
+    <div class="usage-iast">dṛḍhataraṃ praṇidhīyate |</div>
+    <div class="usage-meaning lang-en">It is fixed most firmly.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते अत्यंत दृढपणे लावले जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धा</span>
+    <span class="word-iast">dhā</span>
+  </div>
+  <div><span class="word-grammar">root √dhā with pra and ni, present passive 3rd person singular</span></div>
+  <div class="word-form">In this verse: प्रणिधीयते</div>
+  <p class="word-meaning lang-en">is fixed, is placed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लावले जाते</p>
+  <div class="word-usage">
+    <div class="deva">शब्दपुञ्जं प्रणिधीयते ।</div>
+    <div class="usage-iast">śabdapuñjaṃ praṇidhīyate |</div>
+    <div class="usage-meaning lang-en">The mass of words is fixed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शब्दांचा समूह लावला जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">pronoun, neuter nominative singular</span></div>
+  <div class="word-form">In this verse: तत्</div>
+  <p class="word-meaning lang-en">that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते</p>
+  <div class="word-usage">
+    <div class="deva">तद्वै श्रवणं जगत्प्रसिद्धम् ।</div>
+    <div class="usage-iast">tadvai śravaṇaṃ jagatprasiddham |</div>
+    <div class="usage-meaning lang-en">That indeed is śravaṇa, famed in the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेच खरोखर श्रवण आहे, जगात प्रसिद्ध.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वै</span>
+    <span class="word-iast">vai</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (particle)</span></div>
+  
+  <p class="word-meaning lang-en">indeed, surely</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर</p>
+  <div class="word-usage">
+    <div class="deva">तद्वै श्रवणम् ।</div>
+    <div class="usage-iast">tadvai śravaṇam |</div>
+    <div class="usage-meaning lang-en">That indeed is śravaṇa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेच खरोखर श्रवण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुध</span>
+    <span class="word-iast">budha</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, nominative plural</span></div>
+  <div class="word-form">In this verse: बुधाः</div>
+  <p class="word-meaning lang-en">the wise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी</p>
+  <div class="word-usage">
+    <div class="deva">बुधाः श्रवणमत्र जगत्प्रसिद्धम् ।</div>
+    <div class="usage-iast">budhāḥ śravaṇamatra jagatprasiddham |</div>
+    <div class="usage-meaning lang-en">The wise say śravaṇa here is famed in the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी म्हणतात की येथील श्रवण जगात प्रसिद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रवण</span>
+    <span class="word-iast">śravaṇa</span>
+  </div>
+  <div><span class="word-grammar">neuter noun, nominative singular</span></div>
+  <div class="word-form">In this verse: श्रवणम्</div>
+  <p class="word-meaning lang-en">śravaṇa, hearing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रवण</p>
+  <div class="word-usage">
+    <div class="deva">श्रवणमत्र जगत्प्रसिद्धम् ।</div>
+    <div class="usage-iast">śravaṇamatra jagatprasiddham |</div>
+    <div class="usage-meaning lang-en">Śravaṇa here is famed in the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>येथील श्रवण जगात प्रसिद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अत्र</span>
+    <span class="word-iast">atra</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (adverb)</span></div>
+  <div class="word-form">In this verse: अत्र</div>
+  <p class="word-meaning lang-en">here, in this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>येथे</p>
+  <div class="word-usage">
+    <div class="deva">अत्र श्रवणं जगत्प्रसिद्धम् ।</div>
+    <div class="usage-iast">atra śravaṇaṃ jagatprasiddham |</div>
+    <div class="usage-meaning lang-en">Śravaṇa here is famed in the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>येथील श्रवण जगात प्रसिद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जगत्प्रसिद्ध</span>
+    <span class="word-iast">jagatprasiddha</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter nominative singular; tatpuruṣa (jagat + prasiddha)</span></div>
+  <div class="word-form">In this verse: जगत्प्रसिद्धम्</div>
+  <p class="word-meaning lang-en">famed in the world</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जगात प्रसिद्ध</p>
+  <div class="word-usage">
+    <div class="deva">श्रवणं जगत्प्रसिद्धम् ।</div>
+    <div class="usage-iast">śravaṇaṃ jagatprasiddham |</div>
+    <div class="usage-meaning lang-en">Śravaṇa is famed in the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रवण जगात प्रसिद्ध आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Śravaṇa is the ear fixed most firmly on words about Śiva — by whatever means, wherever — with the absorbed attention of a lover at play. Hearing is not passive: it is the ear held fast, as a lover&#x27;s mind is held fast on the beloved.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रवण म्हणजे कान शिवाविषयीच्या शब्दांवर अत्यंत दृढपणे लावणे — कोणत्याही साधनाने, कोठेही — खेळातील प्रियेच्या तल्लीन लक्षाप्रमाणे. श्रवण निष्क्रिय नाही: ते कान दृढपणे धरून ठेवणे आहे, जसे प्रियकराचे मन प्रियेवर दृढपणे धरले जाते.</p></div>
+
+
+<div class="pagenav"><a href="verse-3.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 1.4.3</div></a><a class="next" href="verse-5.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 1.4.5</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

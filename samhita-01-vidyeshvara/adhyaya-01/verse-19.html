@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verse 1.1.19 — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Vidyeśvara Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 1 — Munipraśnavarṇana</a><span>&rsaquo;</span><span class="here">Verse 1.1.19</span>
+</div>
+<h1><span class="bl-en lang-en">Verse 1.1.19</span><span class="bl-mr lang-mr">श्लोक 1.1.19</span></h1>
+<p class="meta">Vidyeśvara Saṁhitā &middot; Adhyāya 1 — Munipraśnavarṇana &middot; <span class="deva">प्रथमोऽध्यायः — मुनिप्रश्नवर्णनम्</span></p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">मुनयः</span> &rarr; <span class="deva">सूत</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Munayaḥ (the sages) &rarr; Sūta</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">अनुष्टुभ्</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Anuṣṭubh</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">अशूरा अरणप्रीताः पलायनपरायणाः । कुचौरवृत्तयः शूद्राः कामकिङ्करचेतसः ॥</div>
+  <div class="verse-iast">aśūrā araṇaprītāḥ palāyanaparāyaṇāḥ | kucauravṛttayaḥ śūdrāḥ kāmakiṅkaracetasaḥ ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अशूराः अरण-प्रीताः पलायन-परायणाः । कु-चौर-वृत्तयः शूद्राः काम-किङ्कर-चेतसः ॥</div><div class="vig-iast">aśūrāḥ araṇa-prītāḥ palāyana-parāyaṇāḥ | ku-caura-vṛttayaḥ śūdrāḥ kāma-kiṅkara-cetasaḥ ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">(क्षत्रियाः) अशूराः अरण-प्रीताः पलायन-परायणाः (सन्ति) । (ते) कु-चौर-वृत्तयः शूद्राः काम-किङ्कर-चेतसः (सन्ति) ॥</div><div class="vig-iast">(kṣatriyāḥ) aśūrāḥ araṇa-prītāḥ palāyana-parāyaṇāḥ (santi) | (te) ku-caura-vṛttayaḥ śūdrāḥ kāma-kiṅkara-cetasaḥ (santi) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>They are no longer brave; they delight in avoiding battle and are devoted to flight; they follow the low ways of thieves and śūdras, their minds enslaved by lust.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ते शूर राहिलेले नाहीत; ते लढाई टाळण्यात आनंद मानतात आणि पळण्यात तत्पर असतात; ते चोर आणि शूद्र यांच्या हलक्या वृत्तीचे अनुसरण करतात, त्यांची मने कामाची गुलाम आहेत.</p></div></div>
+</div>
+<div class="recnote"><b>Textual note.</b> &#x27;अरणप्रीताः&#x27; is read as a-raṇa-prītāḥ, &#x27;delighting in the absence of battle, averse to fighting&#x27;, following Shastri&#x27;s &#x27;they never take interest in virtuous warfare&#x27;. &#x27;शूद्राः&#x27; is taken adjectivally (śūdra-like, base conduct), after Shastri&#x27;s &#x27;they follow the mean tactics of thieves and Shudras&#x27;.</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अशूर</span>
+    <span class="word-iast">aśūra</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine nominative plural (a + śūra)</span></div>
+  <div class="word-form">In this verse: अशूराः</div>
+  <p class="word-meaning lang-en">not brave, cowardly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शूर नसलेले</p>
+  <div class="word-usage">
+    <div class="deva">अशूराः वीराः युद्धात् पलायन्ते ।</div>
+    <div class="usage-iast">aśūrāḥ vīrāḥ yuddhāt palāyante |</div>
+    <div class="usage-meaning lang-en">Unbrave warriors flee from battle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शूर नसलेले योद्धे युद्धातून पळतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अरणप्रीत</span>
+    <span class="word-iast">araṇaprīta</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine nominative plural (a + raṇa + prīta)</span></div>
+  <div class="word-form">In this verse: अरणप्रीताः</div>
+  <p class="word-meaning lang-en">delighting in the absence of battle, averse to fighting</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लढाई टाळण्यात आनंद मानणारे</p>
+  <div class="word-usage">
+    <div class="deva">अरणप्रीताः क्षत्रियाः युद्धं त्यजन्ति ।</div>
+    <div class="usage-iast">araṇaprītāḥ kṣatriyāḥ yuddhaṁ tyajanti |</div>
+    <div class="usage-meaning lang-en">Kṣatriyas averse to battle abandon war.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लढाई टाळण्यात आनंद मानणारे क्षत्रिय युद्ध सोडतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पलायनपरायण</span>
+    <span class="word-iast">palāyanaparāyaṇa</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine nominative plural</span></div>
+  <div class="word-form">In this verse: पलायनपरायणाः</div>
+  <p class="word-meaning lang-en">devoted to fleeing, given to flight</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पळण्यात तत्पर</p>
+  <div class="word-usage">
+    <div class="deva">पलायनपरायणाः सैनिकाः पराजयं लभन्ते ।</div>
+    <div class="usage-iast">palāyanaparāyaṇāḥ sainikāḥ parājayaṁ labhante |</div>
+    <div class="usage-meaning lang-en">Soldiers given to flight meet defeat.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पळण्यात तत्पर सैनिक पराभव मिळवतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कुचौरवृत्ति</span>
+    <span class="word-iast">kucauravṛtti</span>
+  </div>
+  <div><span class="word-grammar">adjective, nominative plural; bahuvrīhi (ku + caura + vṛtti)</span></div>
+  <div class="word-form">In this verse: कुचौरवृत्तयः</div>
+  <p class="word-meaning lang-en">of low, thievish conduct</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हलक्या चोरवृत्तीचे</p>
+  <div class="word-usage">
+    <div class="deva">कुचौरवृत्तयः जनाः धनं हरन्ति ।</div>
+    <div class="usage-iast">kucauravṛttayaḥ janāḥ dhanaṁ haranti |</div>
+    <div class="usage-meaning lang-en">People of thievish conduct steal wealth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चोरवृत्तीचे लोक धन चोरतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शूद्र</span>
+    <span class="word-iast">śūdra</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, nominative plural; here adjectival, śūdra-like (conduct)</span></div>
+  <div class="word-form">In this verse: शूद्राः</div>
+  <p class="word-meaning lang-en">śūdras; here: śūdra-like, base (conduct)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शूद्र (येथे: शूद्रासारखे आचरण)</p>
+  <div class="word-usage">
+    <div class="deva">शूद्राः सेवया जीवन्ति इति धर्मशास्त्रं वदति ।</div>
+    <div class="usage-iast">śūdrāḥ sevayā jīvanti iti dharmaśāstraṁ vadati |</div>
+    <div class="usage-meaning lang-en">The law-books say śūdras live by service.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शूद्र सेवेमुळे जगतात असे धर्मशास्त्र सांगते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कामकिङ्करचेतस्</span>
+    <span class="word-iast">kāmakiṅkaracetas</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine nominative plural; bahuvrīhi (kāma + kiṅkara + cetas)</span></div>
+  <div class="word-form">In this verse: कामकिङ्करचेतसः</div>
+  <p class="word-meaning lang-en">with minds enslaved by lust</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कामाची गुलाम झालेली मने असलेले</p>
+  <div class="word-usage">
+    <div class="deva">कामकिङ्करचेतसः जनाः शान्तिं न लभन्ते ।</div>
+    <div class="usage-iast">kāmakiṅkaracetasaḥ janāḥ śāntiṁ na labhante |</div>
+    <div class="usage-meaning lang-en">People with minds enslaved by lust do not gain peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कामाची गुलाम झालेली मने असलेले लोक शांती मिळवत नाहीत.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The kṣatriya&#x27;s fall is measured by his own standard: valour gone, battle shunned, flight embraced, and the warrior imitating the thief. Dharma is not one rule for all — each class is judged by the virtue proper to it, and the tragedy is the same in every case: the person becomes the opposite of what he was made to be.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>क्षत्रियाचा पडझड त्याच्या स्वतःच्या मानकाने मोजली जाते: शौर्य गेले, लढाई टाळली, पलायन स्वीकारले, आणि योद्धा चोराचे अनुकरण करतो. धर्म सर्वांसाठी एक नियम नाही — प्रत्येक वर्ग त्याला योग्य अशा गुणाने जोखला जातो, आणि प्रत्येक बाबतीत शोकांतिका तीच आहे: व्यक्ती जे बनण्यासाठी बनली होती त्याच्या विरुद्ध बनते.</p></div>
+
+
+<div class="pagenav"><a href="verse-18.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 1.1.18</div></a><a class="next" href="verse-20.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 1.1.20</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
