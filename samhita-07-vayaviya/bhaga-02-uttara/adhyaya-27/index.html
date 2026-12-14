@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 27 — The Fire Rite — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Vāyavīya Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Uttara Bhāga</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 27 — The Fire Rite</a><span>&rsaquo;</span><span class="here">Adhyāya 27 — The Fire Rite</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 27 — The Fire Rite</span><span class="bl-mr lang-mr">सप्तविंशोऽध्यायः — अग्निकार्यवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">सप्तविंशोऽध्यायः — अग्निकार्यवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Upamanyu describes the kuṇḍa, kindling and consecrating Śiva&#x27;s fire, its seven tongues, oblations and full oblation, the gathering of sacred ash, and the rest of the day until the morning worship</span><span class="bl-mr lang-mr">उपमन्यु कुण्ड, शिवाग्नीचे प्रज्वलन व संस्कार, त्याच्या सप्तजिह्वा, आहुत्या व पूर्णाहुती, भस्मसंग्रह आणि सकाळच्या पूजेपर्यंतचा दिवसक्रम वर्णितात</span> &middot; <span class="bl-en lang-en">75 verses</span><span class="bl-mr lang-mr">75 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>This is the most technical chapter of the group: kuṇḍa geometry, fire consecration, the seven tongues, oblation measures, ash discipline and the remainder of the worshipper&#x27;s day. Verses 28 and 60 are three pāda-pairs as printed and verse 8 scans irregularly; all three are held for metre. Verse 8 begins with an unexplained झ before मेखलामध्यतः and verse 15 prints बह्निबीजं for वह्निबीजम्; both are kept in the Devanagari and noted. The census counted 74 verses; the ITRANS text numbering runs to 75 and is followed.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा या गटातील सर्वात तांत्रिक अध्याय आहे: कुण्डाची भूमिती, अग्निसंस्कार, सप्तजिह्वा, आहुतींची मापे, भस्मशिस्त आणि पूजकाच्या दिवसाचा उर्वरित क्रम. २८ व ६० हे श्लोक तीन पादयुग्मांचे असून ८ व्या श्लोकाचा छंद अनियमित आहे; तिन्ही छंदाबाबत धरले आहेत. ८ व्या श्लोकाची सुरुवात मेखलामध्यतःपूर्वी अस्पष्ट झ ने होते आणि १५ व्या श्लोकात वह्निबीजम्ऐवजी बह्निबीजं छापले आहे; दोन्ही देवनागरीत तसेच ठेवून नोंदवले आहेत. गणनेत ७४ श्लोक होते; ITRANS text क्रमांकन ७५ पर्यंत जाते व तेच अनुसरले आहे.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident print/OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Kuṇḍa and fire consecration</span><span class="bl-mr lang-mr">कुण्ड व अग्निसंस्कार</span></li><li><span class="bl-en lang-en">Seven tongues of fire</span><span class="bl-mr lang-mr">अग्नीच्या सप्तजिह्वा</span></li><li><span class="bl-en lang-en">Sacred ash</span><span class="bl-mr lang-mr">भस्म</span></li><li><span class="bl-en lang-en">The worshipper&#x27;s day</span><span class="bl-mr lang-mr">पूजकाचा दिवसक्रम</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 72 verses</a></li><li>Held &mdash; no pill yet &middot; 3 verses</li></ul><p class="meta"><a href="../../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">7.2.27.1</span>
+  <span><span class="deva verse-first">अथाग्निकार्यं वक्ष्यामि कुण्डे वा स्थण्डिलेऽपि वा । वेद्यां वा ह्यायसे पात्रे मृण्मये वा नवे शुभे</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">7.2.27.2</span>
+  <span><span class="deva verse-first">आधायाग्निं विधानेन संस्कृत्य च ततः परम् । तत्राराध्य महादेवं होमकर्मसमाचरेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">7.2.27.3</span>
+  <span><span class="deva verse-first">कुण्डं द्विहस्तमानं वा हस्तमात्रमथापि वा । वृत्तं वा चतुरस्रं वा कुर्याद्वेदिं च मण्डलम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">7.2.27.4</span>
+  <span><span class="deva verse-first">कुण्डं विस्तारवन्निम्नं तन्मध्येऽष्टदलाम्बुजम् । चतुरङ्गुलमुत्सेधं तस्य द्व्यङ्गुलमेव वा</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">7.2.27.5</span>
+  <span><span class="deva verse-first">वितस्तिद्विगुणोन्नत्या नाभिमन्तः प्रचक्षते । मध्ये च मध्यमाङ्गुल्या मध्यमोत्तमपर्वणोः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">7.2.27.6</span>
+  <span><span class="deva verse-first">अङ्गुलैः कथ्यते सद्भिश्चतुर्विंशतिभिः करः । मेखलानां त्रयं वापि द्वयमेकमथापि वा</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">7.2.27.7</span>
+  <span><span class="deva verse-first">यथाशोभं प्रकुर्वीत श्लक्ष्णमिष्टं मृदा स्थिरम् । अश्वत्थपत्रवद्योनिं गजाधरवदेव वा</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">7.2.27.8</span>
+  <span><span class="deva verse-first">झमेखलामध्यतः कुर्यात् पश्चिमे दक्षिणेऽपि वा । शोभनामग्रतः किञ्चिन्निम्नामुन्मीलिकां शनैः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">7.2.27.9</span>
+  <span><span class="deva verse-first">अग्रेण कुण्डाभिमुखीं किञ्चिदुत्सृज्य मेखलाम् । नोत्सेधनियमो वेद्याः सा मार्दी वाथ सैकती</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">7.2.27.10</span>
+  <span><span class="deva verse-first">मण्डलं गोशकृत्तोयैर्मानं पात्रस्य नोदितम् । कुण्डं च मृण्मयं वेदिमालिम्पेद् गोमयाम्बुना</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">7.2.27.11</span>
+  <span><span class="deva verse-first">प्रक्षाल्य तापयेत्पात्रं प्रोक्षयेदन्यदम्भसा । स्वसूत्रोक्तप्रकारेण कुण्डादौ विलिखेत्ततः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">7.2.27.12</span>
+  <span><span class="deva verse-first">सम्प्रोक्ष्य कल्पयेद्दर्भैः पुष्पैर्वा वह्निविष्टरम् । अर्चनार्थं च होमार्थं सर्वद्रव्याणि साधयेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">7.2.27.13</span>
+  <span><span class="deva verse-first">प्रक्षाल्य क्षालनीयानि प्रोक्षण्या प्रोक्ष्य शोधयेत् । मणिजं काष्ठजं वाथ श्रोत्रियागारसम्भवम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">7.2.27.14</span>
+  <span><span class="deva verse-first">अन्यं वाभ्यर्हितं वह्निं ततः साधारमानयेत् । त्रिःप्रदक्षिणमावृत्य कुण्डादेरुपरि क्रमात्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">7.2.27.15</span>
+  <span><span class="deva verse-first">बह्निबीजं समुच्चार्य त्वादधीताग्निमासने । योनिमार्गेण वा तद्वदात्मनः सम्मुखेन वा</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">7.2.27.16</span>
+  <span><span class="deva verse-first">योनिप्रदेशगः सर्वं कुण्डं कुर्याद्विचक्षणः । स्वनाभ्यन्तःस्थितं वह्निं तद्रन्ध्नाद्विस्फुलिङ्गवत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">7.2.27.17</span>
+  <span><span class="deva verse-first">निर्गम्य पावके बाह्ये लीनं बिम्बाकृतिं स्मरेत् । आज्यसंस्कारपर्यन्तमन्वाधानपुरःसरम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">7.2.27.18</span>
+  <span><span class="deva verse-first">स्वसूत्रोक्तक्रमात्कुर्यात् मूलमन्त्रेण मन्त्रवित् । शिवमूर्तिं समभ्यर्च्य ततो दक्षिणपार्श्वतः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">7.2.27.19</span>
+  <span><span class="deva verse-first">न्यस्य मन्त्रं घृते मुद्रां दर्शयेद्धेनुसञ्ज्ञिताम् । स्रुक्स्रुवौ तैजसौ ग्राह्यौ न कांस्यायससैसकौ</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">7.2.27.20</span>
+  <span><span class="deva verse-first">यज्ञदारुमयौ वापि स्मार्तौ वा शिल्पसम्मतौ । पर्णे वा ब्रह्मवृक्षादेरच्छिद्रे मध्य उत्थिते</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">7.2.27.21</span>
+  <span><span class="deva verse-first">सम्मृज्य दर्भैस्तौ वह्नौ सन्ताप्य प्रोक्षयेत्पुनः । परिषिच्य स्वसूत्रोक्तक्रमेण शिवपूर्वकैः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">7.2.27.22</span>
+  <span><span class="deva verse-first">जुहुयादष्टभिर्बीजैरग्निसंस्कारसिद्धये । भ्रुं स्तुं ब्रुं श्रुं क्रमेणैव पुं ड्रुं द्रुं इत्यतः परम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">7.2.27.23</span>
+  <span><span class="deva verse-first">बीजानि सप्त सप्तानां जिह्वानामनुपूर्वशः । त्रिशिखा मध्यमा जिह्वा बहुरूपसमाह्वया</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">7.2.27.24</span>
+  <span><span class="deva verse-first">तस्याः शिखा दक्षिणतो ज्वलन्ती वामतः परा । हिरण्या प्रागुदग्जिह्वा कनका पूर्वतः स्थिता</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">7.2.27.25</span>
+  <span><span class="deva verse-first">रक्ताग्नेयी नैरृती च कृष्णान्या सुप्रभा मता । अतिरिक्ता मरुज्जिह्वा स्वनामानुगुणप्रभा</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">7.2.27.26</span>
+  <span><span class="deva verse-first">स्वबीजानन्तरं वाच्या स्वाहान्तञ्च यथाक्रमम् । जिह्वामन्त्रैस्तु हुत्वाज्यं जिह्वास्त्वेकैकशः क्रमात्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">7.2.27.27</span>
+  <span><span class="deva verse-first">रं वह्नयेति स्वाहेति मध्ये हुत्वाहुतित्रयम् । सर्पिषा वा समिद्भिर्वा परिषेचनमाचरेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">7.2.27.28</span>
+  <span><span class="deva verse-first">एवं कृते शिवाग्निः स्यात्स्मरेत्तत्र शिवासनम् । तत्रावाह्य यजेद्देवमर्धनारीश्वरं शिवम् । दीपान्तं परिषिच्याथ समिद्धोमं समाचरेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">7.2.27.29</span>
+  <span><span class="deva verse-first">ताः पालाश्यः परा वापि यज्ञिया द्वादशाङ्गुलाः । अवक्रा न स्वयं शुष्काः सत्वचो निर्व्रणाः समाः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">7.2.27.30</span>
+  <span><span class="deva verse-first">दशाङ्गुला वा विहिताः कनिष्ठाङ्गुलिसम्मिताः । प्रादेशमात्रा वालाभे होतव्याः सकला अपि</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">7.2.27.31</span>
+  <span><span class="deva verse-first">दूर्वापत्रसमाकारां चतुरङ्गुलमायताम् । दद्यादाज्याहुतिं पश्चादन्नमक्षप्रमाणतः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">7.2.27.32</span>
+  <span><span class="deva verse-first">लाजांस्तथा सर्षपांश्च यवांश्चैव तिलांस्तथा । सर्पिषाक्तानि भक्ष्याणि लेह्यचोष्याणि सम्भवे</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">7.2.27.33</span>
+  <span><span class="deva verse-first">दशैवाहुतयस्तत्र पञ्च वा त्रितयं च वा । होतव्याः शक्तितो दद्यादेकमेवाथ वाहुतिम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">7.2.27.34</span>
+  <span><span class="deva verse-first">स्रुवेणाज्यं समित्याद्यास्रुचा शेषात्करेण वा । तत्र दिव्येन होतव्यं तीर्थेनार्षेण वा तथा</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">7.2.27.35</span>
+  <span><span class="deva verse-first">द्रव्येणैकेन वालाभे जुहुयात् श्रद्धया पुनः । प्रायश्चित्ताय जुहुयान्मन्त्रयित्वाहुतित्रयम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">7.2.27.36</span>
+  <span><span class="deva verse-first">ततो होमावशिष्टेन घृतेनापूर्य वै स्रुचम् । निधाय पुष्पं तस्याग्रे स्रुवेणाधोमुखेन ताम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">7.2.27.37</span>
+  <span><span class="deva verse-first">सदर्भेण समाच्छाद्य मूलेनाञ्जलिनोत्थितः । वौषडन्तेन जुहुयाद्धारां तु यवसम्मिताम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">7.2.27.38</span>
+  <span><span class="deva verse-first">इत्थं पूर्णाहुतिं कृत्वा परिषिञ्चेच्च पूर्ववत् । तत उद्वास्य देवेशं गोपयेत्तु हुताशनम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">7.2.27.39</span>
+  <span><span class="deva verse-first">तमप्युद्वास्य वा नाभौ यजेत्सन्धाय नित्यशः । अथवा वह्निमानीय शिवशास्त्रोक्तवर्त्मना</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">7.2.27.40</span>
+  <span><span class="deva verse-first">वागीशीगर्भसम्भूतं संस्कृत्य विधिवद्यजेत् । अन्वाधानं पुनः कृत्वा परिधीन् परिधाय च</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">7.2.27.41</span>
+  <span><span class="deva verse-first">पात्राणि द्वन्द्वरूपेण निक्षिप्येष्ट्वा शिवं ततः । संशोध्य प्रोक्षणीपात्रं प्रोक्ष्य तानि तदम्भसा</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">7.2.27.42</span>
+  <span><span class="deva verse-first">प्रणीतापात्रमैशान्यां विन्यस्यापूरितं जलैः । आज्यसंस्कारपर्यन्तं कृत्वा संशोध्य स्रक्स्रुवौ</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">7.2.27.43</span>
+  <span><span class="deva verse-first">गर्भाधानं पुंसवनं सीमन्तोन्नयनं ततः । कृत्वा पृथक् पृथग्घुत्वा जातमग्निं विचिन्तयेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">7.2.27.44</span>
+  <span><span class="deva verse-first">त्रिपादं सप्तहस्तं च चतुःशृङ्गं द्विशीर्षकम् । मधुपिङ्गं त्रिनयनं सकपर्देन्दुशेखरम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">7.2.27.45</span>
+  <span><span class="deva verse-first">रक्तं रक्ताम्बरालेपं माल्यभूषनभूषितम् । सर्वलक्षणसम्पन्नं सोपवीतं त्रिमेखलम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">7.2.27.46</span>
+  <span><span class="deva verse-first">शक्तिमन्तं स्रुक्स्रुवौ च दधानं दक्षिणे करे । तोमरं तालवृन्तं च घृतपात्रं तथेतरैः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">7.2.27.47</span>
+  <span><span class="deva verse-first">जातं ध्यात्वैवमाकारं जातकर्म समाचरेत् । नालापनयनं कृत्वा ततः संशोध्य सूतकम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">7.2.27.48</span>
+  <span><span class="deva verse-first">शिवाग्निरुचिनामास्य कृत्वाहुतिपुरःसरम् । पित्रोर्विसर्जनं कृत्वा चौलोपनयनादिकम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">7.2.27.49</span>
+  <span><span class="deva verse-first">आप्तोर्यामावसानान्तं कृत्वा संस्कारमस्य तु । आज्यधारादिहोमं च कृत्वा स्विष्टकृतं ततः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">7.2.27.50</span>
+  <span><span class="deva verse-first">रमित्यनेन बीजेन परिषिञ्चेत्ततः परम् । ब्रह्मविष्णुशिवेशानां लोकेशानां तथैव च</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">7.2.27.51</span>
+  <span><span class="deva verse-first">तदस्त्राणां च परितः कृत्वा पूजां यथाक्रमम् । धूपदीपादिसिद्ध्यर्थं वह्निमुद्धृत्य कृत्यवित्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">7.2.27.52</span>
+  <span><span class="deva verse-first">साधयित्वाज्यपूर्वाणि द्रव्याणि पुनरेव च । कल्पयित्वासनं वह्नौ तत्रावाह्य यथापुरा</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">7.2.27.53</span>
+  <span><span class="deva verse-first">सम्पूज्य देवं देवीं च ततः पूर्णान्तमाचरेत् । अथवा स्वाश्रमोक्तं तु वह्निकर्म शिवार्पणम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">7.2.27.54</span>
+  <span><span class="deva verse-first">बुद्ध्वा शिवाश्रमी कुर्यान्न च तत्रापरो विधिः । शिवाग्नेर्भस्म सङ्ग्राह्यमग्निहोत्रोद्भवं तु वा</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">7.2.27.55</span>
+  <span><span class="deva verse-first">वैवाहाग्निभवं वापि पक्वं शुचि सुगन्धि च । कपिलायाः शकृच्छस्तं गृहीतं गगने पतत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">7.2.27.56</span>
+  <span><span class="deva verse-first">न क्लिन्नं नातिकठिनं न दुर्गन्धं न शोषितम् । उपर्यधः परित्यज्य गृह्णीयात्पतितं यदि</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">7.2.27.57</span>
+  <span><span class="deva verse-first">पिण्डीकृत्य शिवाग्न्यादौ तत्क्षिपेन्मूलमन्त्रतः । अपक्वमतिपक्वं च सन्त्यज्य भसितं सितम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">7.2.27.58</span>
+  <span><span class="deva verse-first">आदाय वा समालोड्य भस्माधारे विनिःक्षिपेत् । तैजसं दारवं वापि मृण्मयं शैलमेव च</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">7.2.27.59</span>
+  <span><span class="deva verse-first">अन्यद्वा शोभनं शुद्धं भस्माधारं प्रकल्पयेत् । समे देशे शुभे शुद्धे धनवद्भस्म निःक्षिपेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num">7.2.27.60</span>
+  <span><span class="deva verse-first">प्रस्थितो भस्म गृह्णीयात् स्वयं चानुचरोऽपि वा । न चायुक्तकरे दद्यान्नैवाशुचितले क्षिपेत् । न संस्पृशेच्च नीचाङ्गैर्नोपेक्षेत न लङ्घयेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num">7.2.27.61</span>
+  <span><span class="deva verse-first">तस्माद्भसितमादाय विनियुञ्जीत मन्त्रतः । कालेषूक्तेषु नान्यत्र नायोग्येभ्यः प्रदापयेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num">7.2.27.62</span>
+  <span><span class="deva verse-first">भस्मसङ्ग्रहणं कुर्याद्देवेऽनुद्वासिते सति । उद्वासने कृते यस्माच्चण्डभस्म प्रजायते</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num">7.2.27.63</span>
+  <span><span class="deva verse-first">अग्निकार्ये कृते पश्चात् शिवशास्त्रोक्तमार्गतः । स्वसूत्रोक्तप्रकाराद्वा बलिकर्म समाचरेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-64.html">
+  <span class="verse-num">7.2.27.64</span>
+  <span><span class="deva verse-first">अथ विद्यासनं न्यस्य सुप्रलिप्ते तु मण्डले । विद्याकोशं प्रतिष्ठाप्य यजेत्पुष्पादिभिः क्रमात्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-65.html">
+  <span class="verse-num">7.2.27.65</span>
+  <span><span class="deva verse-first">विद्यायाः पुरतः कृत्वा गुरोरपि च मण्डलम् । तत्रासनवरं कृत्वा पुष्पाद्यैर्गुरुमर्चयेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-66.html">
+  <span class="verse-num">7.2.27.66</span>
+  <span><span class="deva verse-first">ततोऽनुपूजयेत् पूज्यान् भोजयेच्च बुभुक्षितान् । ततः स्वयं च भुञ्जीत शुद्धमन्नं यथासुखम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-67.html">
+  <span class="verse-num">7.2.27.67</span>
+  <span><span class="deva verse-first">निवेदितं च वा देवे तच्छेषं चात्मशुद्धये । श्रद्दधानो न लोभेन न चण्डाय समर्पितम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-68.html">
+  <span class="verse-num">7.2.27.68</span>
+  <span><span class="deva verse-first">गन्धमाल्यादि यच्चान्यत्तत्राप्येष समो विधिः । न तु तत्र शिवोऽस्मीति बुद्धिं कुर्याद्विचक्षणः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-69.html">
+  <span class="verse-num">7.2.27.69</span>
+  <span><span class="deva verse-first">भुक्त्वाचम्य शिवं ध्यात्वा हृदये मूलमुच्चरेत् । कालशेषं नयेद्योग्यैः शिवशास्त्रकथादिभिः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-70.html">
+  <span class="verse-num">7.2.27.70</span>
+  <span><span class="deva verse-first">रात्रौ व्यतीते पूर्वांशे कृत्वा पूजां मनोहराम् । शिवयोः शयनं त्वेकं कल्पयेदतिशोभनम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-71.html">
+  <span class="verse-num">7.2.27.71</span>
+  <span><span class="deva verse-first">भक्ष्यभोज्याम्बरालेपपुष्पमालादिकं तथा । मनसा कर्मणा वापि कृत्वा सर्वं मनोहरम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-72.html">
+  <span class="verse-num">7.2.27.72</span>
+  <span><span class="deva verse-first">ततो देवस्य देव्याश्च पादमूले शुचिः स्वपेत् । गृहस्थो भार्यया सार्द्धं तदन्येऽपि तु केवलाः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-73.html">
+  <span class="verse-num">7.2.27.73</span>
+  <span><span class="deva verse-first">प्रत्यूषसमयं बुद्ध्वा मन्त्रमाद्यमुदीरयेत् । प्रणम्य मनसा देवं साम्बं सगणमव्ययम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-74.html">
+  <span class="verse-num">7.2.27.74</span>
+  <span><span class="deva verse-first">देशकालोचितं कृत्वा शौचाद्यमपि शक्तितः । शङ्खादिनिनदैर्दिव्यैर्देवं देवीं च बोधयेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-75.html">
+  <span class="verse-num">7.2.27.75</span>
+  <span><span class="deva verse-first">ततस्तत्समयोन्निद्रैः पुष्पैरतिसुगन्धिभिः । निर्वर्त्य शिवयोः पूजां प्रारभेत पुरोदितम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-26/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 26 — Worship with All Its Limbs and Sub-limbs</div></a><a class="next" href="../adhyaya-28/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 28 — The Occasional Rites</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
