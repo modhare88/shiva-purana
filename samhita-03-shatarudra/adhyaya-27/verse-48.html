@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verse 3.27.48 — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Śatarudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 27 — Dvijeśvara</a><span>&rsaquo;</span><span class="here">Verse 3.27.48</span>
+</div>
+<h1><span class="bl-en lang-en">Verse 3.27.48</span><span class="bl-mr lang-mr">श्लोक 3.27.48</span></h1>
+<p class="meta">Śatarudra Saṁhitā &middot; Adhyāya 27 — Dvijeśvara &middot; <span class="deva">सप्तविंशोऽध्यायः — द्विजेशाख्यशिवावतारवर्णनम्</span></p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">नन्दीश्वरः</span> &rarr; <span class="deva">सनत्कुमारः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Nandīśvara &rarr; Sanatkumāra</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">जगती</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Jagatī</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">मृणालगौरं गजचर्मवाससं गङ्गातरङ्गोक्षितमौलिदेशकम् । नागेन्द्रहारावलिकण्ठभूषणं किरीटकाञ्च्यङ्गदकङ्कणोज्ज्वलम् ॥</div>
+  <div class="verse-iast">mṛṇālagauraṁ gajacarmavāsasaṁ gaṅgātaraṅgokṣitamaulideśakam | nāgendrahārāvalikaṇṭhabhūṣaṇaṁ kirīṭakāñcyaṅgadakaṅkaṇojjvalam ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">मृणाल गौरम् गज चर्म वाससम् गङ्गा तरङ्ग उक्षित मौलिदेशकम् । नाग इन्द्र हार आवलि कण्ठ भूषणम् किरीट काञ्ची अङ्गद कङ्कण उज्ज्वलम् ॥</div><div class="vig-iast">mṛṇāla gauram gaja carma vāsasam gaṅgā taraṅga ukṣita maulideśakam | nāga indra hāra āvali kaṇṭha bhūṣaṇam kirīṭa kāñcī aṅgada kaṅkaṇa ujjvalam ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">मृणाल गौरम् गज चर्म वाससम् गङ्गा तरङ्ग उक्षित मौलिदेशकम् नाग इन्द्र हार आवलि कण्ठ भूषणम् किरीट काञ्ची अङ्गद कङ्कण उज्ज्वलम् ॥</div><div class="vig-iast">mṛṇāla gauram gaja carma vāsasam gaṅgā taraṅga ukṣita maulideśakam nāga indra hāra āvali kaṇṭha bhūṣaṇam kirīṭa kāñcī aṅgada kaṅkaṇa ujjvalam ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>White as a lotus-stalk, wearing an elephant-hide, his crown-region sprinkled with the waves of the Gaṅgā, his throat adorned with a garland of the king of serpents, shining with crown, girdle, armlets and bracelets.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मृणालासारखा गौर, गजचर्म परिधान केलेला, त्याच्या मुकुटाचा भाग गंगेच्या लाटांनी शिंपलेला, त्याचा कंठ नागेंद्रांच्या हारावलीने भूषित, मुकुट, कंबरपट्टा, बाजूबंद आणि कंकण यांनी तेजस्वी.</p></div></div>
+</div>
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मृणाल</span>
+    <span class="word-iast">mṛṇāla</span>
+  </div>
+  <div><span class="word-grammar">neuter noun, vocative singular</span></div>
+  <div class="word-form">In this verse: मृणाल</div>
+  <p class="word-meaning lang-en">a lotus-stalk</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कमळाची दांडी</p>
+  <div class="word-usage">
+    <div class="deva">हे मृणाल, शृणु।</div>
+    <div class="usage-iast">he mṛṇāla, śṛṇu |</div>
+    <div class="usage-meaning lang-en">O lotus-stalk, listen.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे कमळाची दांडी, ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गौर</span>
+    <span class="word-iast">gaura</span>
+  </div>
+  <div><span class="word-grammar">masculine adjective, accusative singular</span></div>
+  <div class="word-form">In this verse: गौरम्</div>
+  <p class="word-meaning lang-en">fair, white</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गोरा</p>
+  <div class="word-usage">
+    <div class="deva">सः गौरम् पश्यति।</div>
+    <div class="usage-iast">saḥ gauram paśyati |</div>
+    <div class="usage-meaning lang-en">He sees the fair, white one.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो गोरा असलेल्याला पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गज</span>
+    <span class="word-iast">gaja</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, vocative singular</span></div>
+  <div class="word-form">In this verse: गज</div>
+  <p class="word-meaning lang-en">an elephant</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हत्ती</p>
+  <div class="word-usage">
+    <div class="deva">हे गज, शृणु।</div>
+    <div class="usage-iast">he gaja, śṛṇu |</div>
+    <div class="usage-meaning lang-en">O elephant, listen.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे हत्ती, ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चर्मन्</span>
+    <span class="word-iast">carman</span>
+  </div>
+  <div><span class="word-grammar">neuter noun, nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: चर्म</div>
+  <p class="word-meaning lang-en">a hide, a skin</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चर्म</p>
+  <div class="word-usage">
+    <div class="deva">चर्म शोभते।</div>
+    <div class="usage-iast">carma śobhate |</div>
+    <div class="usage-meaning lang-en">The hide, a skin shines.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चर्म शोभून दिसते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वासस</span>
+    <span class="word-iast">vāsasa</span>
+  </div>
+  <div><span class="word-grammar">neuter noun, nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: वाससम्</div>
+  <p class="word-meaning lang-en">a garment, clothing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वस्त्र</p>
+  <div class="word-usage">
+    <div class="deva">वाससम् शोभते।</div>
+    <div class="usage-iast">vāsasam śobhate |</div>
+    <div class="usage-meaning lang-en">The garment, clothing shines.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वस्त्र शोभून दिसते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गङ्गा</span>
+    <span class="word-iast">gaṅgā</span>
+  </div>
+  <div><span class="word-grammar">feminine noun, nominative singular</span></div>
+  <div class="word-form">In this verse: गङ्गा</div>
+  <p class="word-meaning lang-en">the Gaṅgā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंगा</p>
+  <div class="word-usage">
+    <div class="deva">गङ्गा शोभते।</div>
+    <div class="usage-iast">gaṅgā śobhate |</div>
+    <div class="usage-meaning lang-en">The Gaṅgā shines.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंगा शोभून दिसते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तरङ्ग</span>
+    <span class="word-iast">taraṅga</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, vocative singular</span></div>
+  <div class="word-form">In this verse: तरङ्ग</div>
+  <p class="word-meaning lang-en">a wave</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लाट</p>
+  <div class="word-usage">
+    <div class="deva">हे तरङ्ग, शृणु।</div>
+    <div class="usage-iast">he taraṅga, śṛṇu |</div>
+    <div class="usage-meaning lang-en">O wave, listen.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे लाट, ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उक्षित</span>
+    <span class="word-iast">ukṣita</span>
+  </div>
+  <div><span class="word-grammar">masculine adjective, vocative singular</span></div>
+  <div class="word-form">In this verse: उक्षित</div>
+  <p class="word-meaning lang-en">sprinkled</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिंपलेला</p>
+  <div class="word-usage">
+    <div class="deva">हे उक्षित, शृणु।</div>
+    <div class="usage-iast">he ukṣita, śṛṇu |</div>
+    <div class="usage-meaning lang-en">O sprinkled, listen.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे शिंपलेला, ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मौलिदेशक</span>
+    <span class="word-iast">maulideśaka</span>
+  </div>
+  <div><span class="word-grammar">masculine adjective, accusative singular</span></div>
+  <div class="word-form">In this verse: मौलिदेशकम्</div>
+  <p class="word-meaning lang-en">of the crown-region, on the head</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मस्तकाच्या भागाचा</p>
+  <div class="word-usage">
+    <div class="deva">सः मौलिदेशकम् पश्यति।</div>
+    <div class="usage-iast">saḥ maulideśakam paśyati |</div>
+    <div class="usage-meaning lang-en">He sees the of the crown-region, on the head one.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो मस्तकाच्या भागाचा असलेल्याला पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नाग</span>
+    <span class="word-iast">nāga</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, vocative singular</span></div>
+  <div class="word-form">In this verse: नाग</div>
+  <p class="word-meaning lang-en">a serpent, a nāga</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाग</p>
+  <div class="word-usage">
+    <div class="deva">हे नाग, शृणु।</div>
+    <div class="usage-iast">he nāga, śṛṇu |</div>
+    <div class="usage-meaning lang-en">O serpent, a nāga, listen.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे नाग, ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इन्द्र</span>
+    <span class="word-iast">indra</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, vocative singular</span></div>
+  <div class="word-form">In this verse: इन्द्र</div>
+  <p class="word-meaning lang-en">Indra</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्र</p>
+  <div class="word-usage">
+    <div class="deva">हे इन्द्र, शृणु।</div>
+    <div class="usage-iast">he indra, śṛṇu |</div>
+    <div class="usage-meaning lang-en">O Indra, listen.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे इंद्र, ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हार</span>
+    <span class="word-iast">hāra</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, vocative singular</span></div>
+  <div class="word-form">In this verse: हार</div>
+  <p class="word-meaning lang-en">a garland, a necklace</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हार</p>
+  <div class="word-usage">
+    <div class="deva">हे हार, शृणु।</div>
+    <div class="usage-iast">he hāra, śṛṇu |</div>
+    <div class="usage-meaning lang-en">O garland, a necklace, listen.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे हार, ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आवलि</span>
+    <span class="word-iast">āvali</span>
+  </div>
+  <div><span class="word-grammar">feminine noun, stem form</span></div>
+  <div class="word-form">In this verse: आवलि</div>
+  <p class="word-meaning lang-en">a row, a line</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रांग</p>
+  <div class="word-usage">
+    <div class="deva">आवलि शोभते।</div>
+    <div class="usage-iast">āvali śobhate |</div>
+    <div class="usage-meaning lang-en">The row, a line shines.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रांग शोभून दिसते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कण्ठ</span>
+    <span class="word-iast">kaṇṭha</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, vocative singular</span></div>
+  <div class="word-form">In this verse: कण्ठ</div>
+  <p class="word-meaning lang-en">the throat, the neck</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कंठ</p>
+  <div class="word-usage">
+    <div class="deva">हे कण्ठ, शृणु।</div>
+    <div class="usage-iast">he kaṇṭha, śṛṇu |</div>
+    <div class="usage-meaning lang-en">O throat, the neck, listen.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे कंठ, ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूषण</span>
+    <span class="word-iast">bhūṣaṇa</span>
+  </div>
+  <div><span class="word-grammar">neuter noun, nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: भूषणम्</div>
+  <p class="word-meaning lang-en">an ornament</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अलंकार</p>
+  <div class="word-usage">
+    <div class="deva">भूषणम् शोभते।</div>
+    <div class="usage-iast">bhūṣaṇam śobhate |</div>
+    <div class="usage-meaning lang-en">The ornament shines.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अलंकार शोभून दिसते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किरीट</span>
+    <span class="word-iast">kirīṭa</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, vocative singular</span></div>
+  <div class="word-form">In this verse: किरीट</div>
+  <p class="word-meaning lang-en">a crown, a diadem</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुकुट</p>
+  <div class="word-usage">
+    <div class="deva">हे किरीट, शृणु।</div>
+    <div class="usage-iast">he kirīṭa, śṛṇu |</div>
+    <div class="usage-meaning lang-en">O crown, a diadem, listen.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे मुकुट, ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">काञ्ची</span>
+    <span class="word-iast">kāñcī</span>
+  </div>
+  <div><span class="word-grammar">feminine noun, stem form</span></div>
+  <div class="word-form">In this verse: काञ्ची</div>
+  <p class="word-meaning lang-en">a girdle</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कंबरपट्टा</p>
+  <div class="word-usage">
+    <div class="deva">काञ्ची शोभते।</div>
+    <div class="usage-iast">kāñcī śobhate |</div>
+    <div class="usage-meaning lang-en">The girdle shines.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कंबरपट्टा शोभून दिसते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अङ्गद</span>
+    <span class="word-iast">aṅgada</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, vocative singular</span></div>
+  <div class="word-form">In this verse: अङ्गद</div>
+  <p class="word-meaning lang-en">Aṅgada</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंगद</p>
+  <div class="word-usage">
+    <div class="deva">हे अङ्गद, शृणु।</div>
+    <div class="usage-iast">he aṅgada, śṛṇu |</div>
+    <div class="usage-meaning lang-en">O Aṅgada, listen.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे अंगद, ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कङ्कण</span>
+    <span class="word-iast">kaṅkaṇa</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, vocative singular</span></div>
+  <div class="word-form">In this verse: कङ्कण</div>
+  <p class="word-meaning lang-en">a bracelet, a bangle</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कंकण</p>
+  <div class="word-usage">
+    <div class="deva">हे कङ्कण, शृणु।</div>
+    <div class="usage-iast">he kaṅkaṇa, śṛṇu |</div>
+    <div class="usage-meaning lang-en">O bracelet, a bangle, listen.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे कंकण, ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उज्ज्वल</span>
+    <span class="word-iast">ujjvala</span>
+  </div>
+  <div><span class="word-grammar">masculine adjective, accusative singular</span></div>
+  <div class="word-form">In this verse: उज्ज्वलम्</div>
+  <p class="word-meaning lang-en">bright, radiant</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उज्ज्वल</p>
+  <div class="word-usage">
+    <div class="deva">सः उज्ज्वलम् पश्यति।</div>
+    <div class="usage-iast">saḥ ujjvalam paśyati |</div>
+    <div class="usage-meaning lang-en">He sees the bright, radiant one.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो उज्ज्वल असलेल्याला पाहतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The second verse of the vision is in Jagatī, longer still — the description overflows its measure, as if no single metre could hold the Lord.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दर्शनाचा दुसरा श्लोक जगतीत आहे, आणखी दीर्घ — वर्णन आपले माप ओलांडते, जणू एकही छंद प्रभूला धरू शकत नाही.</p></div>
+
+
+<div class="pagenav"><a href="verse-47.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 3.27.47</div></a><a class="next" href="verse-49.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 3.27.49</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
