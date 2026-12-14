@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 39 — Tapas / mantra-japa / dhyāna protocol — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Śatarudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 39 — Tapas / mantra-japa / dhyāna protocol</a><span>&rsaquo;</span><span class="here">Adhyāya 39 — Tapas / mantra-japa / dhyāna protocol</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 39 — Tapas / mantra-japa / dhyāna protocol</span><span class="bl-mr lang-mr">एकोनचत्वारिंशोऽध्यायः — किरातावतारवर्णने मूकदैत्यवधः</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">एकोनचत्वारिंशोऽध्यायः — किरातावतारवर्णने मूकदैत्यवधः</div>
+<p class="meta"><span class="bl-en lang-en">Arjuna&#x27;s tapas, the gods&#x27; plea, and the slaying of the boar-demon Mūka</span><span class="bl-mr lang-mr">अर्जुनाचे तप, देवांची विनंती आणि डुक्कर-दैत्य मूकाचा वध</span> &middot; <span class="bl-en lang-en">53 verses</span><span class="bl-mr lang-mr">53 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>This chapter is a manual of tapas set inside a hunt. Arjuna&#x27;s practice is given in order — bath, nyāsa, meditation, the one-foot stance, the gaze on the sun, the five-syllabled mantra — as if the Purāṇa were teaching the reader how to practise. But the practice is interrupted by a charging boar, and Arjuna&#x27;s long reflection on how to read a stranger&#x27;s heart — by conduct, form, speech and the eye — is itself part of the discipline: the tapasvin must learn to see truly before he shoots truly. Śiva answers the gods, answers the demon&#x27;s charge, and answers Arjuna&#x27;s steadiness by coming himself, bow in hand.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा अध्याय शिकारीत मांडलेले तपाचे हस्तपुस्तक आहे. अर्जुनाची साधना क्रमाने दिली आहे — स्नान, न्यास, ध्यान, एकपाद स्थिती, सूर्यावर दृष्टी, पंचाक्षर मंत्र — जणू पुराण वाचकाला साधना कशी करावी हे शिकवत आहे. पण साधनेत धावणाऱ्या डुकराने व्यत्यय येतो आणि अनोळखी व्यक्तीचे हृदय कसे वाचावे — आचार, रूप, वचन आणि डोळा यांवरून — यावर अर्जुनाचे दीर्घ चिंतन हीच शिस्तीचा भाग आहे: तपस्व्याने बरोबर नेम धरण्यापूर्वी खरे पाहायला शिकले पाहिजे. शिव देवांना उत्तर देतात, दैत्याच्या हल्ल्याला उत्तर देतात आणि अर्जुनाच्या दृढतेला स्वतः धनुष्य हातात घेऊन येऊन उत्तर देतात.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident misprints are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Bath, nyāsa and meditation as taught by Vyāsa</span><span class="bl-mr lang-mr">व्यासांनी शिकवलेले स्नान, न्यास आणि ध्यान</span></li><li><span class="bl-en lang-en">Standing on one foot, gaze on the sun</span><span class="bl-mr lang-mr">एका पायावर उभे राहणे, सूर्यावर दृष्टी</span></li><li><span class="bl-en lang-en">The five-syllabled mantra</span><span class="bl-mr lang-mr">पंचाक्षर मंत्र</span></li><li><span class="bl-en lang-en">The gods amazed by the blaze of tapas</span><span class="bl-mr lang-mr">तपाच्या तेजाने आश्चर्यचकित देव</span></li><li><span class="bl-en lang-en">Śiva&#x27;s reassurance to the gods</span><span class="bl-mr lang-mr">देवांना शिवाचे आश्वासन</span></li><li><span class="bl-en lang-en">Mūka the boar-demon sent by Duryodhana</span><span class="bl-mr lang-mr">दुर्योधनाने पाठवलेला मूक डुक्कर-दैत्य</span></li><li><span class="bl-en lang-en">How friend and foe are known: conduct, body, speech, eye</span><span class="bl-mr lang-mr">मित्र आणि शत्रू कसे ओळखले जातात: आचार, शरीर, वचन, डोळा</span></li><li><span class="bl-en lang-en">Śiva comes as a hunter with his gaṇas</span><span class="bl-mr lang-mr">शिव गणांसह शिकारी म्हणून येतात</span></li><li><span class="bl-en lang-en">The two arrows and the slaying of Mūka</span><span class="bl-mr lang-mr">दोन बाण आणि मूकाचा वध</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 52 verses</a></li><li>Held &mdash; no pill yet &middot; 1 verse</li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">3.39.1</span>
+  <span><span class="deva verse-first">स्नानं स विधिवत्कृत्वा न्यासादि विधिवत्तथा । ध्यानं शिवस्य सद्भक्त्या व्यासोक्तं यत्तथाकरोत् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">3.39.2</span>
+  <span><span class="deva verse-first">एकपादतलेनैव तिष्ठन्मुनिवरो यथा । सूर्ये दृष्टिं निबध्यैकां मन्त्रमावर्तयन् स्थितः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">3.39.3</span>
+  <span><span class="deva verse-first">तपस्तेपेति सम्प्रीत्या संस्मरन्मनसा शिवम् । पञ्चाक्षरं मनुं शम्भोर्जपन्सर्वोत्तमोत्तमम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">3.39.4</span>
+  <span><span class="deva verse-first">तपसस्तेज एवासीद्यथा देवा विसिस्मियुः । पुनश्चैव शिवं याताः प्रत्यूचुस्ते समाहिताः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">3.39.5</span>
+  <span><span class="deva verse-first">नरेणैकेन सर्वेश त्वदर्थे तप आहितम् । यदिच्छति नरः सोऽयं किन्न यच्छति तत्प्रभो ॥</span><span class="verse-spk">देवाः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">3.39.6</span>
+  <span><span class="deva verse-first">इत्युक्त्वा तु स्तुतिं चक्रुर्विविधां ते तदा सुराः । तत्पादयोर्दृशः कृत्वा तत्र तस्थुः स्थिराधयः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">3.39.7</span>
+  <span><span class="deva verse-first">शिवस्तु तद्वचः श्रुत्वा महाप्रभुरुदारधीः । सुविहस्य प्रसन्नात्मा सुरान्वचनमब्रवीत् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">3.39.8</span>
+  <span><span class="deva verse-first">स्वस्थानं गच्छत सुराः सर्वे सत्यं न संशयः । सर्वथाहं करिष्यामि कार्यं वो नात्र संशय ॥</span><span class="verse-spk">शिवः &rarr; देवाः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">3.39.9</span>
+  <span><span class="deva verse-first">तच्छ्रुत्वा शम्भुवचनं निश्चयं परमं गताः । परावृत्य गताः सर्वे स्वस्थानं ते हि निर्जराः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">3.39.10</span>
+  <span><span class="deva verse-first">एतस्मिन्नन्तरे दैत्यो मूकनामागतस्तदा । सौकरं रूपमास्थाय प्रेषितश्च दुरात्मना ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">3.39.11</span>
+  <span><span class="deva verse-first">दुर्योधनेन विप्रेन्द्र मायिना चार्जुनं तदा । यत्रार्जुनः स्थितश्चासीत्तेन मार्गेण वै तदा ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">3.39.12</span>
+  <span><span class="deva verse-first">शृङ्गाणि पर्वतस्यैव च्छिन्दन्वृक्षाननेकशः । शब्दं च विविधं कुर्वन्नतिवेगेन संयुतः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">3.39.13</span>
+  <span><span class="deva verse-first">अर्जुनोऽपि च तं दृष्ट्वा मूकनामासुरं तदा । स्मृत्वा शिवपदाम्भोजं विचारे तत्परोऽभवत् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">3.39.14</span>
+  <span><span class="deva verse-first">कोऽयं वा कुत आयाति क्रूरकर्मा च दृश्यते । ममानिष्टं ध्रुवं कर्तुं समागच्छत्यसंशयम् ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">3.39.15</span>
+  <span><span class="deva verse-first">ममैवं मन आयाति शत्रुरेव न संशयः । मया विनिहताः पूर्वमनेके दैत्यदानवाः ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">3.39.16</span>
+  <span><span class="deva verse-first">तदीयः कश्चिदायाति वैरं साधयितुं पुनः । अथवा च सखा कश्चिद् दुर्योधनहितावहः ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">3.39.17</span>
+  <span><span class="deva verse-first">यस्मिन्दृष्टे प्रसीदेत्स्वं मनः स हितकृद् ध्रुवम् । यस्मिन्दृष्टे तदेव स्यादाकुलं शत्रुरेव सः ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">3.39.18</span>
+  <span><span class="deva verse-first">आचारः कुलमाख्याति वपुराख्याति भोजनम् । वचनं श्रुतमाख्याति स्नेहमाख्याति लोचनम् ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">3.39.19</span>
+  <span><span class="deva verse-first">आकारेण तथा गत्या चेष्टया भाषितैरपि । नेत्रवक्त्रविकाराभ्यां ज्ञायतेऽन्तर्हितं मनः ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">3.39.20</span>
+  <span><span class="deva verse-first">उज्ज्वलं सरसं चैव वक्रमारक्तकं तथा । नेत्रं चतुर्विधं प्रोक्तं तस्य भावं पृथग्बुधाः ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">3.39.21</span>
+  <span><span class="deva verse-first">उज्ज्वलं मित्रसंयोगे सरसं पुत्रदर्शने । वक्रं च कामिनीयोगे आरक्तं शत्रुदर्शने ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">3.39.22</span>
+  <span><span class="deva verse-first">अस्मिन्मम तु सर्वाणि कलुषानीन्द्रियाणि च । अयं शत्रुर्भवेदेव मारणीयो न संशयः ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">3.39.23</span>
+  <span><span class="deva verse-first">गुरोश्च वचनं मेऽद्य वर्तते दुःखदस्त्वया । हन्तव्यः सर्वथा राजन्नात्र कार्या विचारणा ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">3.39.24</span>
+  <span><span class="deva verse-first">एतदर्थं त्वायुधानि मम चैव न संशयः । विचार्येति च तत्रैव बाणं संस्थाय संस्थितः ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">3.39.25</span>
+  <span><span class="deva verse-first">एतस्मिन्नन्तरे तत्र रक्षार्थं ह्यर्जुनस्य वै । तद्भक्तेश्च परीक्षार्थं शङ्करो भक्तवत्सलः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">3.39.26</span>
+  <span><span class="deva verse-first">विदग्धभिल्लरूपं हि गणैः सार्धं महाद्भुतम् । तस्य दैत्यस्य नाशार्थं द्रुतं कृत्वा समागतः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">3.39.27</span>
+  <span><span class="deva verse-first">बद्धकच्छश्च वल्लीभिर्बद्धेवा केशान् हरस्तदा । शरीरे श्वेतरेखाश्च धनुर्बाणयुतः स्वयम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">3.39.28</span>
+  <span><span class="deva verse-first">बाणानां तूणकं पृष्ठे धृत्वा वै स जगाम ह । गणश्चैव तथा जातो भिल्लराजोऽभवच्छिवः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">3.39.29</span>
+  <span><span class="deva verse-first">शब्दांश्च विविधान्कृत्वा निर्ययौ वाहिनीपतिः । सूकरस्य ससाराथ शब्दश्च प्रदिशो दश ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">3.39.30</span>
+  <span><span class="deva verse-first">वनेचरेण शब्देन व्याकुलश्चार्जुनस्तदा । पर्वताद्याश्च तैः शब्दैस्ते सर्वे व्याकुलास्तदा ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">3.39.31</span>
+  <span><span class="deva verse-first">अहो किन्नु भवेदेष शिवः शुभकरस्त्विह । मया चैव श्रुतं पूर्वं कृष्णेन कथितं पुनः ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">3.39.32</span>
+  <span><span class="deva verse-first">व्यासेन कथितं चैव स्मृत्वा देवैस्तथा पुनः । शिवः शुभकरः प्रोक्तः शिवः सुखकरस्तथा ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">3.39.33</span>
+  <span><span class="deva verse-first">मुक्तिदश्च स्वयं प्रोक्तो मुक्तिदानान्न संशयः । तन्नामस्मरणात्पुंसां कल्याणं जायते ध्रुवम् ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">3.39.34</span>
+  <span><span class="deva verse-first">भजतां सर्वभावेन दुःखं स्वप्नेऽपि नो भवेत् । यदा कदाचिज्जायेत तदा कर्मसमुद्भवम् ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">3.39.35</span>
+  <span><span class="deva verse-first">भावितद्बह्वपि ज्ञेयं नूनमल्पं न संशयः । प्रारब्धस्याथ वा दोषो नूनं ज्ञेयो विशेषतः ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">3.39.36</span>
+  <span><span class="deva verse-first">अथवा बहु चाल्पं हि भोग्यं निस्तीर्य शङ्करः । कदाचिदिच्छया तस्य दूरीकुर्यान्न संशयः ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">3.39.37</span>
+  <span><span class="deva verse-first">विषं चैवामृतं कुर्यादमृतं विषमेव वा । यदिच्छति करोत्येव समर्थः किन्निषिध्यते ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">3.39.38</span>
+  <span><span class="deva verse-first">इत्थं विचार्यमाणेऽपि भक्तैरन्यैः पुरातनैः । भाविभिश्च सदा भक्तैरिहानीय मनः स्थिरम् ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">3.39.39</span>
+  <span><span class="deva verse-first">लक्ष्मीर्गच्छेच्चावतिष्ठेन्मरणं निकटे पुरः । निन्दां वाथ प्रकुर्वन्तु स्तुतिं वा दुःखसङ्क्षयम् ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">3.39.40</span>
+  <span><span class="deva verse-first">जायते पुण्यपापाभ्यां शङ्करः सुखदः सदा । कदाचिच्च परीक्षार्थं दुःखं यच्छति वै शिवः ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">3.39.41</span>
+  <span><span class="deva verse-first">अन्ते च सुखदः प्रोक्तो दयालुत्वान्न संशयः । यथा चैव सुवर्णं च शोधितं शुद्धतां व्रजेत् ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">3.39.42</span>
+  <span><span class="deva verse-first">एवं चैव मया पूर्वं श्रुतं मुनिमुखात्तथा । अतस्तद्भजनेनैव लप्स्येऽहं सुखमुत्तमम् ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">3.39.43</span>
+  <span><span class="deva verse-first">इत्येवं तु विचारं स करोति यावदेव हि । तावच्च सूकरः प्राप्तो बाणसम्मोचनावधिः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">3.39.44</span>
+  <span><span class="deva verse-first">शिवोऽपि पृष्ठतो लग्नो ह्यायातः शूकरस्य हि । तयोर्मध्ये तदा सोऽयं दृश्यते शृङ्गमद्भुतम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">3.39.45</span>
+  <span><span class="deva verse-first">तस्य प्रोक्तं च माहात्म्यं शिवः शीघ्रतरं गतः । अर्जुनस्य च रक्षार्थं शङ्करो भक्तवत्सलः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">3.39.46</span>
+  <span><span class="deva verse-first">एतस्मिन्समये ताभ्यां कृतं बाणविमोचनम् । शिवबाणस्तु पुच्छे वै ह्यर्जुनस्य मुखे तथा ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">3.39.47</span>
+  <span><span class="deva verse-first">शिवस्य पुच्छतो गत्वा मुखान्निस्सृत्य शीघ्रतः । भूमौ विलीनः संयातस्तस्य वै पुच्छतो गतः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">3.39.48</span>
+  <span><span class="deva verse-first">पपात पार्श्वतश्चैव बाणश्चैवार्जुनस्य च । सूकरस्तत्क्षणं दैत्यो मृतो भूमौ पपात ह ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">3.39.49</span>
+  <span><span class="deva verse-first">देवा हर्षं परं प्रापुः पुष्पवृष्टिं च चक्रिरे । जयपूर्वं स्तुतिकराः प्रणम्य च पुनः पुनः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">3.39.50</span>
+  <span><span class="deva verse-first">शिवस्तुष्टमना आसीदर्जुनः सुखमागतः । दैत्यस्य च तदा दृष्ट्वा क्रूरं रूपं च तौ तदा ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">3.39.51</span>
+  <span><span class="deva verse-first">अर्जुनस्तु विशेषेण सुखिना प्राह चेतसा । अहो दैत्यवरश्चायं रूपं तु परमाद्भुतम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">3.39.52</span>
+  <span><span class="deva verse-first">कृत्वागतो मद्वधार्थं शिवेनाहं सुरक्षितः । ईश्वरेण ममाद्यैव बुद्धिर्दत्ता न संशयः ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">3.39.53</span>
+  <span><span class="deva verse-first">विचार्येत्यर्जुनस्तत्र जगौ शिव शिवेति च । प्रणनाम शिवं भूयस्तुष्टाव च पुनः पुनः ॥</span><span class="verse-spk">अर्जुनः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-38/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 38 — Arjuna&#x27;s mantra-empowerment</div></a><a class="next" href="../adhyaya-40/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 40 — Arjuna-Gaṇa dialogue</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
