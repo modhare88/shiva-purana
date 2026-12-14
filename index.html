@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shiva Purana — Verse by Verse</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<h1 class="deva">शिवपुराणम्</h1>
+<h2 class="catch" style="margin-top:0;border:0;padding:0"><span class="bl-en lang-en">Shiva Purana — Verse by Verse</span><span class="bl-mr lang-mr">शिवपुराण — श्लोकवार सखोल अभ्यास</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>A slow, verse-by-verse deep dive into the Śiva Purāṇa from the authentic Sanskrit sources — Devanagari and IAST, sandhi-vigraha and anvaya, word-by-word grammar with usage examples, English and Marathi translations, and spiritual meaning. Each verse is its own page; each adhyāya its own folder.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शिवपुराणाचा श्लोकशः सखोल अभ्यास — देवनागरी व IAST मूळपाठ, सन्धिविग्रह व अन्वय, शब्दशः व्याकरण विवेचन व उदाहरणे, इंग्रजी व मराठी अनुवाद आणि आध्यात्मिक अर्थ. प्रत्येक श्लोकासाठी स्वतंत्र पान; प्रत्येक अध्यायासाठी स्वतंत्र विभाग.</p></div>
+<p class="meta"><span class="bl-en lang-en">Verse numbers read S.A.V — saṁhitā.adhyāya.verse (e.g. Verse 1.1.1 = Vidyeśvara, adhyāya 1, verse 1); Rudra adds the khaṇḍa (S.K.A.V) and Vāyavīya the bhāga (S.B.A.V). The Mahātmya prologue reads M.A.V — Mahātmya.adhyāya.verse (e.g. Verse M.1.1 = Mahātmya, adhyāya 1, verse 1).</span><span class="bl-mr lang-mr">श्लोक-क्रमांक S.A.V पद्धतीने वाचावेत — संहिता.अध्याय.श्लोक (उदा. श्लोक १.१.१ = विद्येश्वर, अध्याय १, श्लोक १); रुद्रसंहितेत खण्ड (S.K.A.V) व वायवीयसंहितेत भाग (S.B.A.V) जोडला जातो. माहात्म्य प्रस्तावना M.A.V पद्धतीने वाचावी — माहात्म्य.अध्याय.श्लोक (उदा. श्लोक M.१.१ = माहात्म्य, अध्याय १, श्लोक १).</span></p>
+<div class="recnote"><b><span class="bl-en lang-en">Coverage note.</span><span class="bl-mr lang-mr">व्याप्ती नोंद.</span></b> <span class="bl-en lang-en">This library covers the complete Śiva Purāṇa in the Kashi 1906 seven-saṁhitā recension: the Mahātmya prologue (7 adhyāyas, 373 verses, from the Skanda Purāṇa, presented as a labelled prologue), Vidyeśvara Saṁhitā (25 adhyāyas, 1,540 verses), Rudra Saṁhitā (197 adhyāyas, 10,274 verses: Sṛṣṭi Khaṇḍa 20 adhyāyas, 1,222 verses; Satī Khaṇḍa 43 adhyāyas, 2,313 verses; Pārvatī Khaṇḍa 55 adhyāyas, 2,704 verses; Kumāra Khaṇḍa 20 adhyāyas, 1,080 verses; Yuddha Khaṇḍa 59 adhyāyas, 2,955 verses), Śatarudra Saṁhitā (42 adhyāyas, 2,187 verses), Koṭirudra Saṁhitā (43 adhyāyas, 2,189 verses), Umā Saṁhitā (51 adhyāyas, 2,694 verses), Kailāsa Saṁhitā (23 adhyāyas, 1,286 verses), and Vāyavīya Saṁhitā (76 adhyāyas, 4,128 verses: Pūrva Bhāga 35 adhyāyas, 1,765 verses; Uttara Bhāga 41 adhyāyas, 2,363 verses) — 464 adhyāyas and 24,671 verses in all. The text&#x27;s own claim of 24,000 verses is a round traditional number, not the printed total.</span><span class="bl-mr lang-mr">या ग्रंथालयात काशी १९०६ च्या सात-संहितांच्या आवृत्तीतील संपूर्ण शिवपुराण आहे: माहात्म्य प्रस्तावना (७ अध्याय, ३७३ श्लोक, स्कन्दपुराणातून, प्रस्तावना म्हणून), विद्येश्वरसंहिता (२५ अध्याय, १,५४० श्लोक), रुद्रसंहिता (१९७ अध्याय, १०,२७४ श्लोक: सृष्टिखण्ड २० अध्याय, १,२२२ श्लोक; सतीखण्ड ४३ अध्याय, २,३१३ श्लोक; पार्वतीखण्ड ५५ अध्याय, २,७०४ श्लोक; कुमारखण्ड २० अध्याय, १,०८० श्लोक; युद्धखण्ड ५९ अध्याय, २,९५५ श्लोक), शतरुद्रसंहिता (४२ अध्याय, २,१८७ श्लोक), कोटिरुद्रसंहिता (४३ अध्याय, २,१८९ श्लोक), उमासंहिता (५१ अध्याय, २,६९४ श्लोक), कैलाससंहिता (२३ अध्याय, १,२८६ श्लोक), आणि वायवीयसंहिता (७६ अध्याय, ४,१२८ श्लोक: पूर्वभाग ३५ अध्याय, १,७६५ श्लोक; उत्तरभाग ४१ अध्याय, २,३६३ श्लोक) — एकूण ४६४ अध्याय आणि २४,६७१ श्लोक. ग्रंथाचा २४,००० श्लोकांचा दावा हा पारंपरिक गोल आकडा आहे, छापील एकूण संख्या नव्हे.</span></div>
+
+<a class="ch-card" href="overview.html">
+  <h3>About this Shiva Purana &rarr;</h3>
+  <div class="deva">परिचय</div>
+  <p class="meta">The recension, the seven saṁhitās, and how this library is built.</p>
+</a>
+
+<a class="ch-card" href="chandas.html">
+  <h3>Metres in this Shiva Purana library &rarr;</h3>
+  <div class="deva">छंद</div>
+  <p class="meta">24248 of 24671 verses carry a verified metre &middot; Anuṣṭubh, Vasantatilaka, Triṣṭubh, Jagatī, Sragdharā, Mālinī, Upajāti, Śārdūlavikrīḍita, Vaṁśastha, Vasantatilakā</p>
+</a>
+<p class="meta"><span class="bl-en lang-en">Complete library: 464 adhyāyas &amp;middot; 24671 verses</span><span class="bl-mr lang-mr">संपूर्ण ग्रंथालय: 464 अध्याय &amp;middot; 24671 श्लोक</span></p>
+<h2 class="catch" id="prologue"><span class="bl-en lang-en">Prologue</span><span class="bl-mr lang-mr">प्रस्तावना</span></h2>
+<a class="ch-card" href="prologue-01-mahatmya/index.html">
+  <h3>Mahātmya — Prologue</h3>
+  <div class="deva">शिवमहापुराणमाहात्म्यम्</div>
+  <p class="meta"><span class="bl-en lang-en">Prologue — from the Skanda Purāṇa</span><span class="bl-mr lang-mr">प्रस्तावना — स्कन्दपुराणातून</span> &middot; <span class="bl-en lang-en">7 adhyāyas</span><span class="bl-mr lang-mr">7 अध्याय</span> &middot; 373 verses built</p>
+  <p><span class="bl-en lang-en">Prologue — from the Skanda Purāṇa. Not one of the seven saṁhitās.</span><span class="bl-mr lang-mr">प्रस्तावना — स्कन्दपुराणातून. सात संहितांपैकी एक नाही.</span></p>
+  <p><span class="bl-en lang-en">The seven-chapter Māhātmya printed at the start of the edition, from the Skanda Purāṇa. It is a prologue to the Śiva Purāṇa, not one of its seven saṁhitās.</span><span class="bl-mr lang-mr">आवृत्तीच्या सुरुवातीला छापलेले सात अध्यायांचे माहात्म्य, स्कन्दपुराणातून. ही शिवपुराणाची प्रस्तावना आहे, त्याच्या सात संहितांपैकी एक नाही.</span></p></a>
+<h2 class="catch" id="samhitas"><span class="bl-en lang-en">Saṁhitās</span><span class="bl-mr lang-mr">संहिता</span></h2>
+<a class="ch-card" href="samhita-01-vidyeshvara/index.html">
+  <h3>Vidyeśvara Saṁhitā</h3>
+  <div class="deva">विद्येश्वरसंहिता</div>
+  <p class="meta"><span class="bl-en lang-en">The opening saṁhitā</span><span class="bl-mr lang-mr">प्रारंभिक संहिता</span> &middot; <span class="bl-en lang-en">25 adhyāyas</span><span class="bl-mr lang-mr">25 अध्याय</span> &middot; 1540 verses built</p>
+  <p><span class="bl-en lang-en">The opening saṁhitā of the Kashi recension, in 25 adhyāyas. Its first adhyāya, Munipraśnavarṇana, opens with the sages&#x27; questions.</span><span class="bl-mr lang-mr">काशी आवृत्तीची प्रारंभिक संहिता, २५ अध्याय. तिचा पहिला अध्याय, मुनिप्रश्नवर्णन, ऋषींच्या प्रश्नांनी सुरू होतो.</span></p></a><a class="ch-card" href="samhita-02-rudra/index.html">
+  <h3>Rudra Saṁhitā</h3>
+  <div class="deva">रुद्रसंहिता</div>
+  <p class="meta"><span class="bl-en lang-en">The largest saṁhitā, in five khaṇḍas</span><span class="bl-mr lang-mr">सर्वांत मोठी संहिता, पाच खण्ड</span> &middot; <span class="bl-en lang-en">197 adhyāyas</span><span class="bl-mr lang-mr">197 अध्याय</span> &middot; 10274 verses built</p>
+  <p><span class="bl-en lang-en">The largest saṁhitā of the recension: 197 adhyāyas in five khaṇḍas — Sṛṣṭi, Satī, Pārvatī, Kumāra, and Yuddha.</span><span class="bl-mr lang-mr">आवृत्तीची सर्वांत मोठी संहिता: पाच खण्डांत १९७ अध्याय — सृष्टि, सती, पार्वती, कुमार आणि युद्ध.</span></p></a><a class="ch-card" href="samhita-03-shatarudra/index.html">
+  <h3>Śatarudra Saṁhitā</h3>
+  <div class="deva">शतरुद्रसंहिता</div>
+  <p class="meta"><span class="bl-en lang-en">Saṁhitā 3</span><span class="bl-mr lang-mr">संहिता ३</span> &middot; <span class="bl-en lang-en">42 adhyāyas</span><span class="bl-mr lang-mr">42 अध्याय</span> &middot; 2187 verses built</p>
+  <p><span class="bl-en lang-en">The third saṁhitā of the Kashi recension, 42 adhyāyas.</span><span class="bl-mr lang-mr">काशी आवृत्तीची तिसरी संहिता, ४२ अध्याय.</span></p></a><a class="ch-card" href="samhita-04-kotirudra/index.html">
+  <h3>Koṭirudra Saṁhitā</h3>
+  <div class="deva">कोटिरुद्रसंहिता</div>
+  <p class="meta"><span class="bl-en lang-en">Saṁhitā 4</span><span class="bl-mr lang-mr">संहिता ४</span> &middot; <span class="bl-en lang-en">43 adhyāyas</span><span class="bl-mr lang-mr">43 अध्याय</span> &middot; 2189 verses built</p>
+  <p><span class="bl-en lang-en">The fourth saṁhitā of the Kashi recension, 43 adhyāyas.</span><span class="bl-mr lang-mr">काशी आवृत्तीची चौथी संहिता, ४३ अध्याय.</span></p></a><a class="ch-card" href="samhita-05-uma/index.html">
+  <h3>Umā Saṁhitā</h3>
+  <div class="deva">उमासंहिता</div>
+  <p class="meta"><span class="bl-en lang-en">Saṁhitā 5</span><span class="bl-mr lang-mr">संहिता ५</span> &middot; <span class="bl-en lang-en">51 adhyāyas</span><span class="bl-mr lang-mr">51 अध्याय</span> &middot; 2694 verses built</p>
+  <p><span class="bl-en lang-en">The fifth saṁhitā of the Kashi recension, 51 adhyāyas.</span><span class="bl-mr lang-mr">काशी आवृत्तीची पाचवी संहिता, ५१ अध्याय.</span></p></a><a class="ch-card" href="samhita-06-kailasa/index.html">
+  <h3>Kailāsa Saṁhitā</h3>
+  <div class="deva">कैलाससंहिता</div>
+  <p class="meta"><span class="bl-en lang-en">Saṁhitā 6</span><span class="bl-mr lang-mr">संहिता ६</span> &middot; <span class="bl-en lang-en">23 adhyāyas</span><span class="bl-mr lang-mr">23 अध्याय</span> &middot; 1286 verses built</p>
+  <p><span class="bl-en lang-en">The sixth saṁhitā of the Kashi recension, 23 adhyāyas.</span><span class="bl-mr lang-mr">काशी आवृत्तीची सहावी संहिता, २३ अध्याय.</span></p></a><a class="ch-card" href="samhita-07-vayaviya/index.html">
+  <h3>Vāyavīya Saṁhitā</h3>
+  <div class="deva">वायवीयसंहिता</div>
+  <p class="meta"><span class="bl-en lang-en">The closing saṁhitā, in two bhāgas</span><span class="bl-mr lang-mr">शेवटची संहिता, दोन भाग</span> &middot; <span class="bl-en lang-en">76 adhyāyas</span><span class="bl-mr lang-mr">76 अध्याय</span> &middot; 4128 verses built</p>
+  <p><span class="bl-en lang-en">The closing saṁhitā of the recension: 76 adhyāyas in two bhāgas — Pūrva (35) and Uttara (41).</span><span class="bl-mr lang-mr">आवृत्तीची शेवटची संहिता: दोन भागांत ७६ अध्याय — पूर्व (३५) आणि उत्तर (४१).</span></p></a>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

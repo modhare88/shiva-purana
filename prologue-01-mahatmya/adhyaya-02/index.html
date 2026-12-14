@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 2 — Devarājamuktivarṇana — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Mahātmya — Prologue</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Devarājamuktivarṇana</a><span>&rsaquo;</span><span class="here">Adhyāya 2 — Devarājamuktivarṇana</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 2 — Devarājamuktivarṇana</span><span class="bl-mr lang-mr">द्वितीयोऽध्यायः — देवराजमुक्तिवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">द्वितीयोऽध्यायः — देवराजमुक्तिवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">The liberation of Devarāja</span><span class="bl-mr lang-mr">देवराजाची मुक्ती</span> &middot; <span class="bl-en lang-en">40 verses</span><span class="bl-mr lang-mr">40 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>Śaunaka, having heard the praise of the Purāṇa, asks the practical question: who exactly is purified by this story in Kali? Sūta answers with a long catalogue — sinners of every description, from the lustful and the violent to those who eat a god&#x27;s wealth — and declares that the hearing of the story, the sacrifice of knowledge, purifies them all. To prove it he tells an old tale: Devarāja, a brāhmaṇa of Kirāta city who lived by cheating and murder, kept a courtesan, slew his own parents and wife for their wealth, and died of fever while listening, by chance, to Śiva&#x27;s story in a temple. Seized by Yama&#x27;s messengers, he is snatched away by Śiva&#x27;s gaṇas, and Yama himself, seeing the four messengers, worships them and lets him go to Kailāsa. The chapter&#x27;s teaching is stark: no sin is too great for the story to wash away, and the proof is a man who committed nearly all of them.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पुराणाची स्तुती ऐकून शौनक व्यावहारिक प्रश्न विचारतो: कलियुगात या कथेने नेमके कोण शुद्ध होते? सूत दीर्घ यादीने उत्तर देतो — कामुक आणि हिंसकापासून देवाचे धन खाणाऱ्यापर्यंत प्रत्येक वर्णनाचा पापी — आणि सांगतो की कथेचे श्रवण, ज्ञानयज्ञ, त्या सर्वांना शुद्ध करते. हे सिद्ध करण्यासाठी तो जुनी कथा सांगतो: किरात नगरातील देवराजा, फसवणूक आणि खून यांवर जगणारा ब्राह्मण, ज्याने वेश्या ठेवली, संपत्तीसाठी स्वतःच्या आई-वडिलांचा आणि पत्नीचा वध केला, आणि मंदिरात योगायोगाने शिवकथा ऐकत असताना तापाने मरण पावला. यमाच्या दूतांनी पकडल्यावर शिवगण त्याला हिसकावून घेतात, आणि यम स्वतः चार दूतांना पाहून त्यांची पूजा करतो आणि त्याला कैलासाकडे जाऊ देतो. अध्यायाची शिकवण स्पष्ट आहे: कथा धुवू शकत नाही असे कोणतेही पाप मोठे नाही, आणि पुरावा म्हणजे जवळजवळ सर्व पापे केलेला मनुष्य.</p></div>
+<div class="recnote"><b>Textual note.</b> This Mahātmya is Skanda Purāṇa material, printed as a prologue to the Śiva Purāṇa in the Kashi 1906 seven-saṁhitā edition (Gita Press; J. L. Shastri, Motilal Banarsidass, 1970). It is not part of the seven saṁhitās of the Śiva Purāṇa proper. Devanagari follows the proofread sanskritdocuments.org edition (class nasals); readings that differ from the printed ITRANS text are recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for this text in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Who is purified by the story in Kali</span><span class="bl-mr lang-mr">कलियुगात कथेने कोण शुद्ध होते</span></li><li><span class="bl-en lang-en">The sacrifice of knowledge (jñānayajña)</span><span class="bl-mr lang-mr">ज्ञानयज्ञ</span></li><li><span class="bl-en lang-en">Devarāja of Kirāta city: a life of sin</span><span class="bl-mr lang-mr">किरात नगरातील देवराजा — पापमय जीवन</span></li><li><span class="bl-en lang-en">Hearing Śiva&#x27;s story by chance</span><span class="bl-mr lang-mr">योगायोगाने शिवकथेचे श्रवण</span></li><li><span class="bl-en lang-en">Śiva&#x27;s gaṇas rescue him from Yama</span><span class="bl-mr lang-mr">यमापासून शिवगणांची सुटका</span></li><li><span class="bl-en lang-en">Even the worst sinner attains liberation</span><span class="bl-mr lang-mr">सर्वात वाईट पाप्यालाही मुक्ती</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 40 verses</a></li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">M.2.1</span>
+  <span><span class="deva verse-first">सूत सूत महाभाग धन्यस्त्वं परमार्थवित् । अद्भुतेयं कथा दिव्या श्राविता कृपया हि नः ॥</span><span class="verse-spk">शौनकः &rarr; सूत</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">M.2.2</span>
+  <span><span class="deva verse-first">अघौघविध्वंसकरी मनःशुद्धिविधायिनि । शिवसन्तोषजननी कथेयं नः श्रुताद्भुता ॥</span><span class="verse-spk">शौनकः &rarr; सूत</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">M.2.3</span>
+  <span><span class="deva verse-first">एतत्कथासमानं न भुवि किञ्चित् परात्परम् । निश्चयेनेति विज्ञातमस्माभिः कृपया तव ॥</span><span class="verse-spk">शौनकः &rarr; सूत</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">M.2.4</span>
+  <span><span class="deva verse-first">के के विशुध्यन्त्यनया कथया पापिनः कलौ । वद तान् कृपया सूत कृतार्थं भुवनं कुरु ॥</span><span class="verse-spk">शौनकः &rarr; सूत</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">M.2.5</span>
+  <span><span class="deva verse-first">ये मानवाः पापकृतो दुराचाररताः खलाः । कामादिनिरता नित्यं तेऽपि शुध्यन्त्यनेन वै ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">M.2.6</span>
+  <span><span class="deva verse-first">ज्ञानयज्ञः परोऽयं वै भुक्तिमुक्तिप्रदः सदा । शोधनः सर्वपापानां शिवसन्तोषकारकः ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">M.2.7</span>
+  <span><span class="deva verse-first">तृष्णाकुलाः सत्यहीनाः पितृमातृविदूषकाः । दाम्भिका हिंसका ये च तेऽपि शुध्यन्त्यनेन वै ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">M.2.8</span>
+  <span><span class="deva verse-first">स्ववर्णाश्रमधर्मेभ्यो वर्जिता मत्सरान्विताः । ज्ञानयज्ञेन तेऽनेन सम्पुनन्ति कलावपि ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">M.2.9</span>
+  <span><span class="deva verse-first">छलच्छद्मकरा ये च ये च क्रूराः सुनिर्दयाः । ज्ञानयज्ञेन तेऽनेन सम्पुनन्ति कलावपि ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">M.2.10</span>
+  <span><span class="deva verse-first">ब्रह्मस्वपुष्टाः सततं व्यभिचाररताश्च ये । ज्ञानयज्ञेन तेऽनेन सम्पुनन्ति कलावपि ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">M.2.11</span>
+  <span><span class="deva verse-first">सदा पापरता ये च ये शठाश्च दुराशयाः । ज्ञानयज्ञेन तेऽनेन सम्पुनन्ति कलावपि ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">M.2.12</span>
+  <span><span class="deva verse-first">मलिना दुर्धियोऽशान्ता देवताद्रव्यभोजिनः । ज्ञानयज्ञेन तेऽनेन सम्पुनन्ति कलावपि ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">M.2.13</span>
+  <span><span class="deva verse-first">पुराणस्यास्य पुण्यं सन्महापातकनाशनम् । भुक्तिमुक्तिप्रदं चैव शिवसन्तोषहेतुकम् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">M.2.14</span>
+  <span><span class="deva verse-first">अत्रैवोदाहरन्तीममितिहासं पुरातनम् । यस्य श्रवणमात्रेण पापहानिर्भवत्यलम् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">M.2.15</span>
+  <span><span class="deva verse-first">आसीत् किरातनगरे ब्राह्मणो ज्ञानदुर्बलः । दरिद्रो रसविक्रेता वेदधर्मपराङ्मुखः ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">M.2.16</span>
+  <span><span class="deva verse-first">सन्ध्यास्नानपरिभ्रष्टो वैश्यवृतिपरायणः । देवराज इति ख्यातो विश्र्वस्तजनवञ्चकः ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">M.2.17</span>
+  <span><span class="deva verse-first">स विप्रान् क्षत्रियान् वैश्यान् शूद्रांश्चापि तथापरान् । हत्वा नानामिषेणैव तत्तद्धनमपाहरत् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">M.2.18</span>
+  <span><span class="deva verse-first">अधर्माद् बहुवित्तानि पश्चात्तेनार्जितानि वै । न धर्माय धनं तस्य स्वल्पञ्चापीह पापिनः ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">M.2.19</span>
+  <span><span class="deva verse-first">एकदैकतडागे स स्नातुं यातो महीसुरः । वेश्यां शोभावतीं नाम दृष्ट्वा तत्रातिविह्वलः ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">M.2.20</span>
+  <span><span class="deva verse-first">स्ववशं धनिनं विप्रं ज्ञात्वा हृष्टाथ सुन्दरी । वार्तालापेन तच्चित्तं प्रीतिमत्समजायत ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">M.2.21</span>
+  <span><span class="deva verse-first">स्त्रियं कर्तुं स तां मेने पतिं कर्तुं च सा तथा । एवं कामवशौ भूत्वा बहुकालं विजह्रतुः ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">M.2.22</span>
+  <span><span class="deva verse-first">आसने शयने पाने भोजने क्रीडने तथा । दम्पतीव सदा द्वौ तु ववृताते परस्परम् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">M.2.23</span>
+  <span><span class="deva verse-first">मात्रा पित्रा तथा पत्न्या वारितोऽपि पुनः पुनः । नामन्यत वचस्तेषां पापवृत्तिपरायणः ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">M.2.24</span>
+  <span><span class="deva verse-first">एकदेर्ष्यावशाद् रात्रौ मातरं पितरं वधूम् । प्रसुप्तान् न्यवधीद् दुष्टो धनं तेषां तथाहरत् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">M.2.25</span>
+  <span><span class="deva verse-first">आत्मनीनं धनं यच्च पित्रादीनां तथा धनम् । वेश्यायै दत्तवान् सर्वं कामी तद्गतमानसः ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">M.2.26</span>
+  <span><span class="deva verse-first">सोऽभक्ष्यभक्षकः पापी मदिरापानलालसः । एकपात्रे सदाभौक्षीत् सवेश्यो ब्राह्मणाधमः ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">M.2.27</span>
+  <span><span class="deva verse-first">कदाचिद्दैवयोगेन प्रतिष्ठानमुपागतः । शिवालयं ददर्शासौ तत्र साधुजनावृतम् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">M.2.28</span>
+  <span><span class="deva verse-first">स्थित्वा तत्र च विप्रोऽसौ ज्वरेणातिप्रपीडितः । शुश्राव सततं शैवीं कथां विप्रमुखोद्गताम् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">M.2.29</span>
+  <span><span class="deva verse-first">देवराजश्च मासान्ते ज्वरेणापीडितो मृतः । बद्धो यमभटैः पाशैर्नीतो यमपुरं बलात् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">M.2.30</span>
+  <span><span class="deva verse-first">तावच्छिवगणाः शुभ्रास्त्रिशूलाञ्चितपाणयः । भस्मभासितसर्वाङ्गा रुद्राक्षाञ्चितविग्रहाः ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">M.2.31</span>
+  <span><span class="deva verse-first">शिवलोकात् समागत्य क्रुद्धा यमपुरीं ययुः । ताडयित्वा तु तद्दूतांस्तर्जयित्वा पुनः पुनः ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">M.2.32</span>
+  <span><span class="deva verse-first">देवराजं समामोच्य विमाने परमाद्भुते । उपवेश्य यदा दूताः कैलासं गन्तुमुत्सुकाः ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">M.2.33</span>
+  <span><span class="deva verse-first">तदा यमपुरीमध्ये महाकोलाहलोऽभवत् । धर्मराजस्तु तं श्रुत्वा स्वालयाद् बहिरागमत् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">M.2.34</span>
+  <span><span class="deva verse-first">दृष्ट्वाथा चतुरो दूतान् साक्षाद् रुद्रानिवापरान् । पूजयामास धर्मज्ञो धर्मराजो यथाविधि ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">M.2.35</span>
+  <span><span class="deva verse-first">ज्ञानेन चक्षुषा सर्वं वृत्तान्तं ज्ञातवान् यमः । न भयात् पृष्टवान् किञ्चिच्छम्भोर्दूतान् महात्मनः ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">M.2.36</span>
+  <span><span class="deva verse-first">पूजिताः प्रार्थितास्ते वै कैलासमगमंस्तदा । ददुः शिवाय साम्बाय तं दयावारिराशये ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">M.2.37</span>
+  <span><span class="deva verse-first">धन्या शिवपुराणस्य कथा परमपावानी । यस्याः श्रवणमात्रेण पापीयानपि मुक्तिभाक् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">M.2.38</span>
+  <span><span class="deva verse-first">सदाशिवमहास्थानं परं धाम परं पदम् । यदाहुर्वेदविद्वांसः सर्वलोकोपरि स्थितम् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">M.2.39</span>
+  <span><span class="deva verse-first">ब्राह्मणाः क्षत्रिया वैश्याः शूद्रा अन्येऽपि प्राणिनः । हिंसिता धनलोभेन बहवो येन पापिना ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">M.2.40</span>
+  <span><span class="deva verse-first">मातृपितृवधूहन्ता वेश्यागामी च मद्यपः । देवराजो द्विजस्तत्र गत्वा मुक्तोऽभवत् क्षणात् ॥</span><span class="verse-spk">सूतः &rarr; शौनक</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-01/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 1 — Tanmahimavarṇana</div></a><a class="next" href="../adhyaya-03/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 3 — Chañchulāvairāgyavarṇana</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
