@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 33 — Girisāntvanam — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Rudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Pārvatī Khaṇḍa</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 33 — Girisāntvanam</a><span>&rsaquo;</span><span class="here">Adhyāya 33 — Girisāntvanam</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 33 — Girisāntvanam</span><span class="bl-mr lang-mr">त्रयस्त्रिंशोऽध्यायः — गिरिसान्त्वनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">त्रयस्त्रिंशोऽध्यायः — गिरिसान्त्वनम्</div>
+<p class="meta"><span class="bl-en lang-en">The consoling of the mountain</span><span class="bl-mr lang-mr">पर्वताचे सांत्वन</span> &middot; <span class="bl-en lang-en">64 verses</span><span class="bl-mr lang-mr">64 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>This is the teaching chapter of the group. The sages first comfort Himālaya, who openly confesses that the slander has undone his judgement and Menā’s, and Arundhatī brings Menā back from the anger-chamber. Then Vasiṣṭha takes up the discourse: three kinds of speech — the false-but-pleasant, the unpleasant-but-beneficial, the nectar-like and true — and asks Himālaya which he wishes to hear; then Śiva’s true nature as the nirguṇa paramātman in the three forms Brahmā, Viṣṇu and Hara; then Devī’s history, Satī reborn as Pārvatī, whose true pyre-ash Hara bears with devotion; then the warning that the marriage will happen by fate in any case, sealed with the Anaraṇya exemplum.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा गटातील उपदेशाचा अध्याय आहे. ऋषी प्रथम हिमालयाचे सांत्वन करतात, जो उघडपणे कबूल करतो की निंदेने त्याचा आणि मेनेचा विवेक नष्ट केला आहे, आणि अरुंधती मेनाला क्रोधकक्षातून परत आणते. मग वसिष्ठ उपदेश घेतात: तीन प्रकारची वाणी — खोटी पण सुखद, अप्रिय पण हितकर, अमृतासारखी आणि सत्य — आणि हिमालयाला विचारतात की त्याला कोणती ऐकायची आहे; मग ब्रह्मा, विष्णू आणि हर या त्रिविध रूपातील निर्गुण परमात्मा असे शिवांचे खरे स्वरूप; मग देवीचा इतिहास, सती म्हणून जन्मलेली पार्वती, जिची खरी चिताभस्म हर भक्तीने धारण करतात; मग विवाह नियतीने तरीही होईल असा इशारा, अनरण्याच्या उदाहरणाने शिक्कामोर्तब केलेला.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident OCR corruptions are corrected per verse and recorded in each verse’s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">The sages comfort Himālaya</span><span class="bl-mr lang-mr">ऋषी हिमालयाचे सांत्वन करतात</span></li><li><span class="bl-en lang-en">Arundhatī speaks to Menā</span><span class="bl-mr lang-mr">अरुंधती मेनाशी बोलते</span></li><li><span class="bl-en lang-en">The three kinds of speech</span><span class="bl-mr lang-mr">तीन प्रकारची वाणी</span></li><li><span class="bl-en lang-en">Śiva as the nirguṇa paramātman</span><span class="bl-mr lang-mr">निर्गुण परमात्मा म्हणून शिव</span></li><li><span class="bl-en lang-en">Devī’s history: Satī reborn as Pārvatī</span><span class="bl-mr lang-mr">देवीचा इतिहास: सती म्हणून जन्मलेली पार्वती</span></li><li><span class="bl-en lang-en">The marriage will happen by fate</span><span class="bl-mr lang-mr">विवाह नियतीने होईल</span></li><li><span class="bl-en lang-en">The Anaraṇya exemplum</span><span class="bl-mr lang-mr">अनरण्याचे उदाहरण</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 64 verses</a></li></ul><p class="meta"><a href="../../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">2.3.33.1</span>
+  <span><span class="deva verse-first">जगत्पिता शिवः प्रोक्तो जगन्माता शिवा मता । तस्माद्देया त्वया कन्या शङ्कराय महात्मने ॥</span><span class="verse-spk">ऋषयः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">2.3.33.2</span>
+  <span><span class="deva verse-first">एवं कृत्वा हिमगिरे सार्थकं ते भवेज्जनुः । जगद्गुरोर्गुरुस्त्वं हि भविष्यसि न संशयः ॥</span><span class="verse-spk">ऋषयः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">2.3.33.3</span>
+  <span><span class="deva verse-first">एवं वचनमाकर्ण्य सप्तर्षीणां मुनीश्वर । प्रणम्य तान्करौ बद्ध्वा गिरिराजोऽब्रवीदिदम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">2.3.33.4</span>
+  <span><span class="deva verse-first">सप्तर्षयो महाभागा भवद्भिर्यदुदीरितम् । तत्प्रमाणीकृतं मे हि पुरैव गिरिशेच्छया ॥</span><span class="verse-spk">हिमालयः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">2.3.33.5</span>
+  <span><span class="deva verse-first">इदानीमेक आगत्य विप्रो वैष्णवधर्मवान् । शिवमुद्दिश्य सुप्रीत्या विपरीतं वचोऽब्रवीत् ॥</span><span class="verse-spk">हिमालयः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">2.3.33.6</span>
+  <span><span class="deva verse-first">तदारभ्य शिवामाता ज्ञानभ्रष्टा बभूव ह । सुताविवाहं रुद्रेण योगिना तेन नेच्छति ॥</span><span class="verse-spk">हिमालयः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">2.3.33.7</span>
+  <span><span class="deva verse-first">कोपागारमगात्सा हि सुतप्ता मलिनाम्बरा । कृत्वा महाहठं विप्रा बोध्यमानापि नाबुधत् ॥</span><span class="verse-spk">हिमालयः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">2.3.33.8</span>
+  <span><span class="deva verse-first">अहं च ज्ञानविभ्रष्टो जातोऽहं सत्यमीर्यते । दातुं सुतां महेशाय नेच्छामि भिक्षुरूपिणे ॥</span><span class="verse-spk">हिमालयः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">2.3.33.9</span>
+  <span><span class="deva verse-first">इत्युक्त्वा शैलराजस्तु शिवमायाविमोहितः । तूष्णीं बभूव तत्रस्थो मुनीनां मध्यतो मुने ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">2.3.33.10</span>
+  <span><span class="deva verse-first">सर्वे सप्तर्षयस्ते हि शिवमायां प्रशस्य वै । प्रेषयामासुरथ तां मेनकां प्रत्यरुन्धतीम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">2.3.33.11</span>
+  <span><span class="deva verse-first">अथ पत्युः समादाय निदेशं ज्ञानदा हि सा । जगामारुन्धती तूर्णं यत्र मेना च पार्वती ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">2.3.33.12</span>
+  <span><span class="deva verse-first">गत्वा ददर्श मेनां तां शयानां शोकमूर्च्छिताम् । उवाच मधुरं साध्वी सावधाना हितं वचः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">2.3.33.13</span>
+  <span><span class="deva verse-first">उत्तिष्ठ मेनके साध्वि त्वद्गृहेऽहमरुन्धती । आगता मुनयश्चापि सप्तायाताः कृपालवः ॥</span><span class="verse-spk">अरुन्धती &rarr; मेना</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">2.3.33.14</span>
+  <span><span class="deva verse-first">अरुन्धतीस्वरं श्रुत्वा शीघ्रमुत्थाय मेनका । उवाच शिरसा नत्वा तां पद्मामिव तेजसा ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">2.3.33.15</span>
+  <span><span class="deva verse-first">अहोऽद्य किमिदं पुण्यमस्माकं पुण्यजन्मनाम् । वधूर्जगद्विधेः पत्नी वसिष्ठस्यागतेह वै ॥</span><span class="verse-spk">मेना &rarr; अरुन्धती</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">2.3.33.16</span>
+  <span><span class="deva verse-first">किमर्थमागता देवि तन्मे ब्रूहि विशेषतः । अहं दासीसमा ते हि ससुता करुणां कुरु ॥</span><span class="verse-spk">मेना &rarr; अरुन्धती</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">2.3.33.17</span>
+  <span><span class="deva verse-first">इत्युक्त्वा मेनका साध्वी बोधयित्वा च तां बहु । तत्रागता च सुप्रीत्या यत्र सप्तर्षयोऽपि ते ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">2.3.33.18</span>
+  <span><span class="deva verse-first">अथ शैलेश्वरं ते च बोधयामासुरादरात् । स्मृत्वा शिवपदद्वन्द्वं सर्वे वाक्यविशारदाः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">2.3.33.19</span>
+  <span><span class="deva verse-first">शैलेन्द्र श्रूयतां वाक्यमस्माकं शुभकारणम् । शिवाय पार्वतीं देहि संहर्तुः श्वशुरो भव ॥</span><span class="verse-spk">ऋषयः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">2.3.33.20</span>
+  <span><span class="deva verse-first">अयाचितारं सर्वेशं प्रार्थयामास यत्नतः । तारकस्य विनाशाय ब्रह्मा सम्बन्धकर्मणि ॥</span><span class="verse-spk">ऋषयः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">2.3.33.21</span>
+  <span><span class="deva verse-first">नोत्सुको दारसंयोगे शङ्करो योगिनां वरः । विधेः प्रार्थनया देवस्तव कन्यां ग्रहीष्यति ॥</span><span class="verse-spk">ऋषयः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">2.3.33.22</span>
+  <span><span class="deva verse-first">दुहितुस्ते तपस्तप्तं प्रतिज्ञानं चकार सा । हेतुद्वयेन योगीन्द्रो विवाहं च करिष्यति ॥</span><span class="verse-spk">ऋषयः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">2.3.33.23</span>
+  <span><span class="deva verse-first">ऋषीणां वचनं श्रुत्वा प्रहस्य स हिमालयः । उवाच किञ्चिद्भीतस्तु परं विनयपूर्वकम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">2.3.33.24</span>
+  <span><span class="deva verse-first">शिवस्य राजसामग्रीं न हि पश्यामि काञ्चन । कञ्चिदाश्रयमैश्वर्यं कं वा स्वजनबान्धवम् ॥</span><span class="verse-spk">हिमालयः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">2.3.33.25</span>
+  <span><span class="deva verse-first">नेच्छाम्यति विनिर्लिप्तयोगिने स्वां सुतामहम् । यूयं वेदविधातुश्च पुत्रा वदत निश्चितम् ॥</span><span class="verse-spk">हिमालयः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">2.3.33.26</span>
+  <span><span class="deva verse-first">वरायाननुरूपाय पिता कन्यां ददाति चेत् । कामान्मोहाद्भयाल्लोभात्स नष्टो नरकं व्रजेत् ॥</span><span class="verse-spk">हिमालयः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">2.3.33.27</span>
+  <span><span class="deva verse-first">न हि दास्याम्यहं कन्यामिच्छया शूलपाणये । यद्विधानं भवेद्योग्यमृषयस्तद्विधीयताम् ॥</span><span class="verse-spk">हिमालयः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">2.3.33.28</span>
+  <span><span class="deva verse-first">इत्याकर्ण्य वचस्तस्य हिमागस्य मुनीश्वर । प्रत्युवाच वसिष्ठस्तं तेषां वाक्यविशारदः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">2.3.33.29</span>
+  <span><span class="deva verse-first">शृणु शैलेश मद्वाक्यं सर्वथा ते हितावहम् । धर्माविरुद्धं सत्यं च परत्रेह मुदावहम् ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">2.3.33.30</span>
+  <span><span class="deva verse-first">वचनं त्रिविधं शैल लौकिके वैदिकेऽपि च । सर्वं जानाति शास्त्रज्ञो निर्मलज्ञानचक्षुषा ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">2.3.33.31</span>
+  <span><span class="deva verse-first">असत्यमहितं पश्चात्साम्प्रतं श्रुतिसुन्दरम् । सुबुद्धिर्वक्ति शत्रुर्हि हितं नैव कदाचन ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">2.3.33.32</span>
+  <span><span class="deva verse-first">आदावप्रीतिजनकं परिणामे सुखावहम् । दयालुर्धर्मशीलो हि बोधयत्येव बान्धवः ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">2.3.33.33</span>
+  <span><span class="deva verse-first">श्रुतिमात्रात्सुधातुल्यं सर्वकालसुखावहम् । सत्यसारं हितकरं वचनं श्रेष्ठमीप्सितम् ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">2.3.33.34</span>
+  <span><span class="deva verse-first">एवं च त्रिविधं शैल नीतिशास्त्रोदितं वचः । कथ्यतां त्रिषु मध्ये किं ब्रुवे वाक्यं त्वदीप्सितम् ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">2.3.33.35</span>
+  <span><span class="deva verse-first">ब्राह्मसम्पद्विहीनश्च शङ्करस्त्रिदशेश्वरः । तत्त्वज्ञानसमुद्रेषु सन्निमग्नैकमानसः ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">2.3.33.36</span>
+  <span><span class="deva verse-first">ज्ञानानन्दस्येश्वरस्य ब्राह्मवस्तुषु का स्पृहा । गृही ददाति स्वसुतां राज्यसम्पत्तिशालिने ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">2.3.33.37</span>
+  <span><span class="deva verse-first">कन्यकां दुःखिने दत्त्वा कन्याघाती भवेत्पिता । को वेद शङ्करो दुःखी कुबेरो यस्य किङ्करः ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">2.3.33.38</span>
+  <span><span class="deva verse-first">भ्रूभङ्गलीलया सृष्टिं स्रष्टुं हर्तुं क्षमो हि सः । निर्गुणः परमात्मा च परेशः प्रकृतेः परः ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">2.3.33.39</span>
+  <span><span class="deva verse-first">यस्य च त्रिविधा मूर्तिर्विधातुः सृष्टिकर्मणि । सृष्टिस्थित्यन्तजननी ब्रह्मविष्णुहराभिधा ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">2.3.33.40</span>
+  <span><span class="deva verse-first">ब्रह्मा च ब्रह्मलोकस्थो विष्णुः क्षीरोदवासकृत् । हरः कैलासनिलयः सर्वाः शिवविभूतयः ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">2.3.33.41</span>
+  <span><span class="deva verse-first">धत्ते च त्रिविधा मूर्तीः प्रकृतिः शिवसम्भवा । अंशेन लीलया सृष्टौ कलया बहुधा अपि ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">2.3.33.42</span>
+  <span><span class="deva verse-first">मुखोद्भवा स्वयं वाणी वागधिष्ठातृदेवता । वक्षःस्थलोद्भवा लक्ष्मीः सर्वसम्पत्स्वरूपिणी ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">2.3.33.43</span>
+  <span><span class="deva verse-first">शिवा तेजस्सु देवानामाविर्भावं चकार सा । निहत्य दानवान्सर्वान्देवेभ्यश्च श्रियं ददौ ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">2.3.33.44</span>
+  <span><span class="deva verse-first">प्राप कल्पान्तरे जन्म जठरे दक्षयोषितः । नाम्ना सती हरं प्राप दक्षस्तस्मै ददौ च ताम् ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">2.3.33.45</span>
+  <span><span class="deva verse-first">देहं तत्याज योगेन श्रुत्वा सा भर्तृनिन्दनम् । साद्य त्वत्तस्तु मेनायां जज्ञे जठरतश्शिवा ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">2.3.33.46</span>
+  <span><span class="deva verse-first">शिवा शिवस्य पत्नीयं शैल जन्मनि जन्मनि । कल्पे कल्पे बुद्धिरूपा ज्ञानिनां जननी परा ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">2.3.33.47</span>
+  <span><span class="deva verse-first">जायते स्म सदा सिद्धा सिद्धिदा सिद्धिरूपिणी । सत्या अस्थि चिताभस्म भक्त्या धत्ते हरः स्वयम् ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">2.3.33.48</span>
+  <span><span class="deva verse-first">अतस्त्वं स्वेच्छया कन्यां देहि भद्रां हराय च । अथवा सा स्वयं कान्तस्थाने यास्यत्यदास्यसि ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">2.3.33.49</span>
+  <span><span class="deva verse-first">कृत्वा प्रतिज्ञां देवेशो दृष्ट्वा क्लेशमसङ्ख्यकम् । दुहितुस्ते तपःस्थानमाजगाम द्विजात्मकः ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">2.3.33.50</span>
+  <span><span class="deva verse-first">तामाश्वास्य वरं दत्त्वा जगाम निजमन्दिरम् । तत्प्रार्थनावशाच्छम्भुर्ययाचे त्वां शिवां गिरे ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">2.3.33.51</span>
+  <span><span class="deva verse-first">अङ्गीकृतं युवाभ्यां तच्छिवभक्तिरतात्मना । विपरीतमतिर्जाता वद कस्माद्गिरीश्वर ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">2.3.33.52</span>
+  <span><span class="deva verse-first">तद्गत्वा प्रभुणा देवप्रार्थितेन त्वदन्तिकम् । प्रस्थापिता वयं शीघ्रं ऋषयः साप्यरुन्धती ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">2.3.33.53</span>
+  <span><span class="deva verse-first">शिक्षयामो वयं त्वा हि देहि रुद्राय पार्वतीम् । एवङ्कृते महानन्दो भविष्यति गिरे तव ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">2.3.33.54</span>
+  <span><span class="deva verse-first">शिवां शिवाय शैलेन्द्र स्वेच्छया चेन्न दास्यसि । भविता तद्विवाहोऽत्र भवितव्यबलेन हि ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">2.3.33.55</span>
+  <span><span class="deva verse-first">वरं ददौ शिवायै स तपन्त्यै तात शङ्करः । न हीश्वरप्रतिज्ञातं विपरीताय कल्पते ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">2.3.33.56</span>
+  <span><span class="deva verse-first">अहो प्रतिज्ञा दुर्लङ्घ्या साधूनामीशवर्तिनाम् । सर्वेषां जगतां मध्ये किमीशस्य पुनर्गिरे ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">2.3.33.57</span>
+  <span><span class="deva verse-first">एको महेन्द्रः शैलानां पक्षांश्चिच्छेद लीलया । पार्वती लीलया मेरोः शृङ्गभङ्गं चकार च ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">2.3.33.58</span>
+  <span><span class="deva verse-first">एकार्थे नहि शैलेश नश्याः सर्वा हि सम्पदः । एकं त्यजेत्कुलस्यार्थे श्रुतिरेषा सनातनी ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">2.3.33.59</span>
+  <span><span class="deva verse-first">दत्त्वा विप्राय स्वसुतामनरण्यो नृपेश्वरः । ब्राह्मणाद्भयमापन्नो ररक्ष निजसम्पदम् ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num">2.3.33.60</span>
+  <span><span class="deva verse-first">तमाशु बोधयामासुर्नीतिशास्त्रविदो जनाः । ब्रह्मशापाद्विभीतञ्च गुरवो ज्ञातिसत्तमाः ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num">2.3.33.61</span>
+  <span><span class="deva verse-first">शैलराज त्वमप्येवं सुतां दत्त्वा शिवाय च । रक्ष सर्वान्बन्धुवर्गान्वशं कुरु सुरानपि ॥</span><span class="verse-spk">वसिष्ठः &rarr; हिमालयः</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num">2.3.33.62</span>
+  <span><span class="deva verse-first">इत्याकर्ण्य वसिष्ठस्य वचनं स प्रहस्य च । पप्रच्छ नृपवार्ताञ्च हृदयेन विदूयता ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num">2.3.33.63</span>
+  <span><span class="deva verse-first">कस्य वंशोद्भवो ब्रह्मन् अनरण्यो नृपश्च सः । सुतां दत्त्वा स च कथं ररक्षाखिलसम्पदः ॥</span><span class="verse-spk">हिमालयः &rarr; वसिष्ठः</span></span>
+</a>
+<a class="verse-link" href="verse-64.html">
+  <span class="verse-num">2.3.33.64</span>
+  <span><span class="deva verse-first">इति श्रुत्वा वसिष्ठस्तु शैलवाक्यं प्रसन्नधीः । प्रोवाच गिरये तस्मै नृपवार्त्तां सुखावहाम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-32/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 32 — Saptarṣyāgamanam</div></a><a class="next" href="../adhyaya-34/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 34 — Anaraṇyacharitavarṇanam</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
