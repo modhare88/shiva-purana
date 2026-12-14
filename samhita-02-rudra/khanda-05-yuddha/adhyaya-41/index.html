@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 41 — Curse of Tulasi — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Rudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Yuddha Khaṇḍa</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 41 — Curse of Tulasi</a><span>&rsaquo;</span><span class="here">Adhyāya 41 — Curse of Tulasi</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 41 — Curse of Tulasi</span><span class="bl-mr lang-mr">एकचत्वारिंशोऽध्यायः — शङ्खचूडवधोपाख्याने तुलसीशापवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">एकचत्वारिंशोऽध्यायः — शङ्खचूडवधोपाख्याने तुलसीशापवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Tulasī discovers the deception, curses Viṣṇu to become stone, and Śaṅkara turns the curse into blessings</span><span class="bl-mr lang-mr">तुलसीला फसवणूक कळते, ती विष्णूला पाषाण होण्याचा शाप देते आणि शंकर शापाचे वरदानात रूपांतर करतो</span> &middot; <span class="bl-en lang-en">64 verses</span><span class="bl-mr lang-mr">64 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The chapter that follows the king’s death belongs to his queen. Tulasī’s questions to the false husband — how did you defeat the god whom Viṣṇu and Brahmā obey? — are the moral centre of the whole story, and her curse is its turning point: the god who used a woman’s body as a weapon is himself made stone, and it is Śaṅkara, not Viṣṇu, who must turn the curse into a blessing. Out of that hard exchange the text builds its lasting institutions: the Tulasī plant, the Gaṇḍakī river, and the śālagrāma stone, so that the wound is remembered in worship rather than hidden.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>राजाच्या मृत्यूनंतरचा अध्याय त्याच्या राणीचा आहे. खोट्या पतीला तुलसीने विचारलेले प्रश्न — विष्णू आणि ब्रह्मा ज्याच्या आज्ञेत राहतात त्या देवाला तू कसे जिंकलेस? — हेच संपूर्ण कथेचे नैतिक केंद्र आहे आणि तिचा शाप हाच तिचा निर्णायक टप्पा आहे: स्त्रीच्या शरीराला शस्त्र म्हणून वापरणारा देव स्वतः पाषाण होतो आणि शापाचे वरदानात रूपांतर विष्णू नव्हे, तर शंकर करतो. त्या कठीण देवाणघेवाणीतून ग्रंथ आपल्या चिरस्थायी संस्था उभारतो: तुलसी वनस्पती, गंडकी नदी आणि शालग्राम शिला, जेणेकरून जखम लपवली न जाता पूजेत स्मरली जाईल.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition, with class nasals per the library norm (e.g. सञ्ज्ञ). The section heading of this chapter reads “śaṅkhacūḍavadhopākhyānam” while the colophon reads “tulasīśāpavarṇanam” — Tulasī’s curse; the census title “Curse of Tulasi” follows the colophon and is used here. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Vyāsa’s question: how did Viṣṇu reach Tulasī?</span><span class="bl-mr lang-mr">व्यासाचा प्रश्न: विष्णू तुलसीपर्यंत कसा पोहोचला?</span></li><li><span class="bl-en lang-en">Hari enters in Śaṅkhacūḍa’s form</span><span class="bl-mr lang-mr">हरी शंखचूडाच्या रूपात प्रवेश करतो</span></li><li><span class="bl-en lang-en">Tulasī’s joyful welcome and her questions</span><span class="bl-mr lang-mr">तुलसीचे आनंदाने स्वागत आणि तिचे प्रश्न</span></li><li><span class="bl-en lang-en">The false tale of victory</span><span class="bl-mr lang-mr">विजयाची खोटी कथा</span></li><li><span class="bl-en lang-en">Tulasī discovers the deception</span><span class="bl-mr lang-mr">तुलसीला फसवणूक कळते</span></li><li><span class="bl-en lang-en">The curse: Viṣṇu shall become stone</span><span class="bl-mr lang-mr">शाप: विष्णू पाषाण होईल</span></li><li><span class="bl-en lang-en">Śaṅkara’s comfort and blessings</span><span class="bl-mr lang-mr">शंकराचे सांत्वन आणि वरदान</span></li><li><span class="bl-en lang-en">Tulasī becomes the Gaṇḍakī; the śālagrāma stones</span><span class="bl-mr lang-mr">तुलसी गंडकी होते; शालग्राम शिला</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 63 verses</a></li><li>Held &mdash; no pill yet &middot; 1 verse</li></ul><p class="meta"><a href="../../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">2.5.41.1</span>
+  <span><span class="deva verse-first">नारायणश्च भगवान् वीर्याधानं चकार ह । तुलस्याः केन यत्नेन योनौ तद्वक्तुमर्हसि</span><span class="verse-spk">व्यासः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">2.5.41.2</span>
+  <span><span class="deva verse-first">नारायणो हि देवानां कार्यकर्ता सतां गतिः । शङ्खचूडस्य रूपेण रेमे तद्रामया सह</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">2.5.41.3</span>
+  <span><span class="deva verse-first">तदेव शृणु विष्णोश्च चरितं प्रमुदावहम् । शिवशासनकर्तुश्च मातुश्च जगतां हरेः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">2.5.41.4</span>
+  <span><span class="deva verse-first">रणमध्ये व्योमवचः श्रुत्वा देवेन शम्भुना । प्रेरितः शङ्खचूडस्य गृहीत्वा कवचं परम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">2.5.41.5</span>
+  <span><span class="deva verse-first">विप्ररूपेण त्वरितं मायया निजया हरिः । जगाम शङ्खचूडस्य रूपेण तुलसीगृहम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">2.5.41.6</span>
+  <span><span class="deva verse-first">दुन्दुभिं वादयामास तुलसीद्वारसन्निधौ । जयशब्दं च तत्रैव बोधयामास सुन्दरीम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">2.5.41.7</span>
+  <span><span class="deva verse-first">तच्छ्रुत्वा चैव सा साध्वी परमानन्दसंयुता । राजमार्गं गवाक्षेण ददर्श परमादरात्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">2.5.41.8</span>
+  <span><span class="deva verse-first">ब्राह्मणेभ्यो धनं दत्त्वा कारयामास मङ्गलम् । द्रुतं चकार शृङ्गारं ज्ञात्वाऽऽयातं निजं पतिम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">2.5.41.9</span>
+  <span><span class="deva verse-first">अवरुह्य रथाद्विष्णुस्तद्देव्या भवनं ययौ । शङ्खचूडस्वरूपः स मायावी देवकार्यकृत्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">2.5.41.10</span>
+  <span><span class="deva verse-first">दृष्ट्वा तं च पुरः प्राप्तं स्वकान्तं सा मुदान्विता । तत्पादौ क्षालयामास ननाम च रुरोद च</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">2.5.41.11</span>
+  <span><span class="deva verse-first">रत्नसिंहासने रम्ये वासयामास मङ्गलम् । ताम्बूलं च ददौ तस्मै कर्पूरादिसुवासितम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">2.5.41.12</span>
+  <span><span class="deva verse-first">अद्य मे सफलं जन्म जीवनं सम्बभूव ह । रणे गतं च प्राणेशं पश्यन्त्याश्च पुनर्गृहे</span><span class="verse-spk">तुलसी &rarr; शङ्खचूडः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">2.5.41.13</span>
+  <span><span class="deva verse-first">इत्युक्त्वा सकटाक्षं सा निरीक्ष्य सस्मितं मुदा । पप्रच्छ रणवृत्तान्तं कान्तं मधुरया गिरा</span><span class="verse-spk">तुलसी &rarr; शङ्खचूडः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">2.5.41.14</span>
+  <span><span class="deva verse-first">असङ्ख्यविश्वसंहर्ता स देवप्रवरः प्रभुः । यस्याज्ञावर्त्तिनो देवा विष्णुब्रह्मादयः सदा</span><span class="verse-spk">तुलसी &rarr; शङ्खचूडः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">2.5.41.15</span>
+  <span><span class="deva verse-first">त्रिदेवजनकः सोऽत्र त्रिगुणात्मा च निर्गुणः । भक्तेच्छया च सगुणो हरिब्रह्माप्रवर्तकः</span><span class="verse-spk">तुलसी &rarr; शङ्खचूडः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">2.5.41.16</span>
+  <span><span class="deva verse-first">कुबेरस्य प्रार्थनया गुणरूपधरो हरः । कैलासवासी गणपः परब्रह्म सतां गतिः</span><span class="verse-spk">तुलसी &rarr; शङ्खचूडः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">2.5.41.17</span>
+  <span><span class="deva verse-first">यस्यैकपलमात्रेण कोटिब्रह्माण्डसङ्क्षयः । विष्णुब्रह्मादयोऽतीता बहवः क्षणमात्रतः</span><span class="verse-spk">तुलसी &rarr; शङ्खचूडः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">2.5.41.18</span>
+  <span><span class="deva verse-first">कर्तुं सार्द्धं च तेनैव समरं त्वं गतः प्रभो । कथं बभूव सङ्ग्रामस्तेन देवसहायिना</span><span class="verse-spk">तुलसी &rarr; शङ्खचूडः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">2.5.41.19</span>
+  <span><span class="deva verse-first">कुशली त्वमिहायातस्तं जित्वा परमेश्वरम् । कथं बभूव विजयस्तव ब्रूहि तदेव मे</span><span class="verse-spk">तुलसी &rarr; शङ्खचूडः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">2.5.41.20</span>
+  <span><span class="deva verse-first">श्रुत्वेत्थं तुलसीवाक्यं स विहस्य रमापतिः । शङ्खचूडरूपधरस्तामुवाचामृतं वचः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">2.5.41.21</span>
+  <span><span class="deva verse-first">यदाहं रणभूमौ च जगाम समरप्रियः । कोलाहलो महान् जातः प्रवृत्तोऽभून्महारणः</span><span class="verse-spk">श्रीभगवान् &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">2.5.41.22</span>
+  <span><span class="deva verse-first">देवदानवयोर्युद्धं सम्बभूव जयैषिणोः । दैत्याः पराजितास्तत्र निर्जरैर्बलगर्वितैः</span><span class="verse-spk">श्रीभगवान् &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">2.5.41.23</span>
+  <span><span class="deva verse-first">तदाहं समरं तत्राकार्षं देवैर्बलोत्कटैः । पराजिताश्च ते देवाः शङ्करं शरणं ययुः</span><span class="verse-spk">श्रीभगवान् &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">2.5.41.24</span>
+  <span><span class="deva verse-first">रुद्रोऽपि तत्सहायार्थमाजगाम रणं प्रति । तेनाहं वै चिरं कालमयौत्सं बलदर्पितः</span><span class="verse-spk">श्रीभगवान् &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">2.5.41.25</span>
+  <span><span class="deva verse-first">आवयोः समरः कान्ते पूर्णमब्दं बभूव ह । नाशो बभूव सर्वेषामसुराणां च कामिनि</span><span class="verse-spk">श्रीभगवान् &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">2.5.41.26</span>
+  <span><span class="deva verse-first">प्रीतिं च कारयामास ब्रह्मा च स्वयमावयोः । देवानामधिकाराश्च प्रदत्ता ब्रह्मशासनात्</span><span class="verse-spk">श्रीभगवान् &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">2.5.41.27</span>
+  <span><span class="deva verse-first">मयागतं स्वभवनं शिवलोकं शिवो गतः । सर्वस्वास्थ्यमतीवाप दूरीभूतो ह्युपद्रवः</span><span class="verse-spk">श्रीभगवान् &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">2.5.41.28</span>
+  <span><span class="deva verse-first">इत्युक्त्वा जगतां नाथः शयनं च चकार ह । रेमे रमापतिस्तत्र रमया स तया मुदा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">2.5.41.29</span>
+  <span><span class="deva verse-first">सा साध्वी सुखसम्भावाकर्षणस्य व्यतिक्रमात् । सर्वं वितर्कयामास कस्त्वमेवेत्युवाच सा</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">2.5.41.30</span>
+  <span><span class="deva verse-first">को वा त्वं वद मामाशु भुक्ताहं मायया त्वया । दूरीकृतं मत्सतीत्वमथ त्वां वै शपाम्यहम्</span><span class="verse-spk">तुलसी &rarr; विष्णुः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">2.5.41.31</span>
+  <span><span class="deva verse-first">तुलसीवचनं श्रुत्वा हरिः शापभयेन च । दधार लीलया ब्रह्मन्स्वमूर्तिं सुमनोहराम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">2.5.41.32</span>
+  <span><span class="deva verse-first">तद् दृष्ट्वा तुलसी रूपं ज्ञात्वा विष्णुं तु चिह्नतः । पातिव्रत्यपरित्यागात् क्रुद्धा सा तमुवाच ह</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">2.5.41.33</span>
+  <span><span class="deva verse-first">हे विष्णो ते दया नास्ति पाषाणसदृशं मनः । पतिधर्मस्य भङ्गेन मम स्वामी हतः खलु</span><span class="verse-spk">तुलसी &rarr; विष्णुः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">2.5.41.34</span>
+  <span><span class="deva verse-first">पाषाणसदृशस्त्वं च दयाहीनो यतः खलः । तस्मात्पाषाणरूपस्त्वं मच्छापेन भवाधुना</span><span class="verse-spk">तुलसी &rarr; विष्णुः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">2.5.41.35</span>
+  <span><span class="deva verse-first">ये वदन्ति दयासिन्धुं त्वां भ्रान्तास्ते न संशयः । भक्तो विनापराधेन परार्थे च कथं हतः</span><span class="verse-spk">तुलसी &rarr; विष्णुः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">2.5.41.36</span>
+  <span><span class="deva verse-first">इत्युक्त्वा तुलसी सा वै शङ्खचूडप्रिया सती । भृशं रुरोद शोकार्ता विललाप भृशं मुहुः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">2.5.41.37</span>
+  <span><span class="deva verse-first">ततस्तां रुदतीं दृष्ट्वा स विष्णुः परमेश्वरः । सस्मार शङ्करं देवं येन सम्मोहितं जगत्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">2.5.41.38</span>
+  <span><span class="deva verse-first">ततः प्रादुर्बभूवाथ शङ्करो भक्तवत्सलः । हरिणा प्रणतश्चासीत्सन्नुतो विनयेन सः</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">2.5.41.39</span>
+  <span><span class="deva verse-first">शोकाकुलं हरिं दृष्ट्वा विलपन्तीं च तत्प्रियाम् । नयेन बोधयामास तं तां कृपणवत्सलाम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">2.5.41.40</span>
+  <span><span class="deva verse-first">मा रोदीस्तुलसि त्वं हि भुङ्क्ते कर्मफलं जनः । सुखदुःखदो न कोऽप्यस्ति संसारे कर्मसागरे</span><span class="verse-spk">शङ्करः &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">2.5.41.41</span>
+  <span><span class="deva verse-first">प्रस्तुतं शृणु निर्दुःखं शृणोति सुमना हरिः । द्वयोः सुखकरं यत्तद् ब्रवीमि सुखहेतवे</span><span class="verse-spk">शङ्करः &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">2.5.41.42</span>
+  <span><span class="deva verse-first">तपस्त्वया कृतं भद्रे तस्यैव तपसः फलम् । तदन्यथा कथं स्याद्वै जातं त्वयि तथा च तत्</span><span class="verse-spk">शङ्करः &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">2.5.41.43</span>
+  <span><span class="deva verse-first">इदं शरीरं त्यक्त्वा च दिव्यदेहं विधाय च । रमस्व हरिणा नित्यं रमया सदृशी भव</span><span class="verse-spk">शङ्करः &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">2.5.41.44</span>
+  <span><span class="deva verse-first">तवेयं तनुरुत्सृष्टा नदीरूपा भवेदिह । भारते पुण्यरूपा सा गण्डकीति च विश्रुता</span><span class="verse-spk">शङ्करः &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">2.5.41.45</span>
+  <span><span class="deva verse-first">कियत्कालं महादेवि देवपूजनसाधने । प्रधानरूपा तुलसी भविष्यति वरेण मे</span><span class="verse-spk">शङ्करः &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">2.5.41.46</span>
+  <span><span class="deva verse-first">स्वर्गे मर्त्ये च पाताले तिष्ठ त्वं हरिसन्निधौ । भव त्वं तुलसीवृक्षो वरा पुष्पेषु सुन्दरि</span><span class="verse-spk">शङ्करः &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">2.5.41.47</span>
+  <span><span class="deva verse-first">वृक्षाधिष्ठातृदेवी त्वं वैकुण्ठे दिव्यरूपिणी । सार्धं रहसि हरिणा नित्यं क्रीडां करिष्यसि</span><span class="verse-spk">शङ्करः &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">2.5.41.48</span>
+  <span><span class="deva verse-first">नद्यधिष्ठातृदेवी या भारते बहुपुण्यदा । लवणोदस्य पत्नी सा हर्यंशस्य भविष्यसि</span><span class="verse-spk">शङ्करः &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">2.5.41.49</span>
+  <span><span class="deva verse-first">हरिर्वै शैलरूपी च गण्डकी तीरसन्निधौ । सङ्करिष्यत्यधिष्ठानं भारते तव शापतः</span><span class="verse-spk">शङ्करः &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">2.5.41.50</span>
+  <span><span class="deva verse-first">तत्र कोट्यश्च कीटाश्च तीक्ष्णदंष्ट्रा भयङ्कराः । तच्छित्त्वा कुहरे चक्रं करिष्यन्ति तदीयकम्</span><span class="verse-spk">शङ्करः &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">2.5.41.51</span>
+  <span><span class="deva verse-first">शालग्रामशिला सा हि तद्भेदादतिपुण्यदा । लक्ष्मीनारायणाख्यादिश्चक्रभेदाद्भविष्यति</span><span class="verse-spk">शङ्करः &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">2.5.41.52</span>
+  <span><span class="deva verse-first">शालग्रामशिला विष्णोस्तुलस्यास्तव सङ्गमः । सदा सादृश्यरूपा या बहुपुण्यविवर्द्धिनी</span><span class="verse-spk">शङ्करः &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">2.5.41.53</span>
+  <span><span class="deva verse-first">तुलसीपत्रविच्छेदं शालग्रामे करोति यः । तस्य जन्मान्तरे भद्रे स्त्रीविच्छेदो भविष्यति</span><span class="verse-spk">शङ्करः &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">2.5.41.54</span>
+  <span><span class="deva verse-first">तुलसीपत्रविच्छेदं शङ्खं हित्वा करोति यः । भार्याहीनो भवेत्सोऽपि रोगी स्यात्सप्तजन्मसु</span><span class="verse-spk">शङ्करः &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">2.5.41.55</span>
+  <span><span class="deva verse-first">शालग्रामश्च तुलसी शङ्खं चैकत्र एव हि । यो रक्षति महाज्ञानी स भवेच्छ्रीहरिप्रियः</span><span class="verse-spk">शङ्करः &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">2.5.41.56</span>
+  <span><span class="deva verse-first">त्वं प्रियाः शङ्खचूडस्य चैकमन्वन्तरावधि । शङ्खेन सार्धं त्वद्भेदः केवलं दुःखदस्तव</span><span class="verse-spk">शङ्करः &rarr; तुलसी</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">2.5.41.57</span>
+  <span><span class="deva verse-first">इत्युक्त्वा शङ्करस्तत्र माहात्म्यमूचिवांस्तदा । शालग्रामशिलायाश्च तुलस्या बहुपुण्यदम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">2.5.41.58</span>
+  <span><span class="deva verse-first">ततश्चान्तर्हितो भूत्वा मोदयित्वा हरिं च ताम् । जगाम स्वालयं शम्भुः शर्मदो हि सदा सताम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">2.5.41.59</span>
+  <span><span class="deva verse-first">इति श्रुत्वा वचः शम्भोः प्रसन्ना तु तुलस्यभूत् । तद्देहं च परित्यज्य दिव्यरूपा बभूव ह</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num">2.5.41.60</span>
+  <span><span class="deva verse-first">प्रजगाम तया सार्द्धं वैकुण्ठं कमलापतिः । सद्यस्तद्देहजाता च बभूव गण्डकी नदी</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num">2.5.41.61</span>
+  <span><span class="deva verse-first">शैलोऽभूदच्युतः सोऽपि तत्तीरे पुण्यदो नृणाम् । कुर्वन्ति तत्र कीटाश्च छिद्रं बहुविधं मुने</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num">2.5.41.62</span>
+  <span><span class="deva verse-first">जले पतन्ति यास्तत्र शिलास्तास्त्वतिपुण्यदाः । स्थलस्था पिङ्गला ज्ञेयाश्चोपतापाय चैव हि</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num">2.5.41.63</span>
+  <span><span class="deva verse-first">इत्येवं कथितं सर्वं तव प्रश्नानुसारतः । चरितं पुण्यदं शम्भोः सर्वकामप्रदं नृणाम्</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<a class="verse-link" href="verse-64.html">
+  <span class="verse-num">2.5.41.64</span>
+  <span><span class="deva verse-first">आख्यानमिदमाख्यातं विष्णुमाहात्म्यमिश्रितम् । भुक्तिमुक्तिप्रदं पुण्यं किं भूयः श्रोतुमिच्छसि</span><span class="verse-spk">सनत्कुमारः &rarr; व्यासः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-40/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 40 — Death of Sankhacuda</div></a><a class="next" href="../adhyaya-42/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 42 — Death of Hiranyaksa</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
