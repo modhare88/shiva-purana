@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 28 — The Occasional Rites — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Vāyavīya Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Uttara Bhāga</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 28 — The Occasional Rites</a><span>&rsaquo;</span><span class="here">Adhyāya 28 — The Occasional Rites</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 28 — The Occasional Rites</span><span class="bl-mr lang-mr">अष्टाविंशोऽध्यायः — नित्यनैमित्तिकविधिवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">अष्टाविंशोऽध्यायः — नित्यनैमित्तिकविधिवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Upamanyu gives the calendar of special worship through the year, remedies for ill omens, and the graded ascent of the Śiva-devotee through the worlds to liberation</span><span class="bl-mr lang-mr">उपमन्यु वर्षभराच्या विशेष पूजेचे दिनदर्शिक, अशुभ निमित्तांवरील उपाय आणि शिवभक्ताचा लोकांमधून मुक्तीपर्यंतचा क्रमिक आरोह सांगतात</span> &middot; <span class="bl-en lang-en">35 verses</span><span class="bl-mr lang-mr">35 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The colophon names this the description of the daily-and-occasional rite. Its first half is a festival calendar keyed to month and nakṣatra; its second half maps the devotee&#x27;s post-mortem ascent in graded detail, yet ends by refusing compulsion — the teaching is offered, examined according to one&#x27;s nature, and taken up freely. Verse 35 is a half-verse as printed and is held for metre. Verse 15 prints क्रियः for क्रियाः.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पुष्पिकेत याला नित्यनैमित्तिक विधीचे वर्णन म्हटले आहे. पहिला अर्धा भाग महिना व नक्षत्रानुसार उत्सवदिनदर्शिक आहे; दुसरा अर्धा भाग भक्ताचा मरणोत्तर आरोह क्रमिक तपशीलाने मांडतो, तरी शेवटी निर्बंधास नकार देतो — उपदेश दिला जातो, प्रकृतीनुसार विमर्शिला जातो व स्वतंत्रपणे स्वीकारला जातो. ३५ वा श्लोक अर्धश्लोक असून छंदाबाबत धरला आहे. १५ व्या श्लोकात क्रियाःऐवजी क्रियः छापले आहे.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident print/OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Festival calendar</span><span class="bl-mr lang-mr">उत्सवदिनदर्शिक</span></li><li><span class="bl-en lang-en">Brahmakūrca</span><span class="bl-mr lang-mr">ब्रह्मकूर्च</span></li><li><span class="bl-en lang-en">Ascent through the worlds</span><span class="bl-mr lang-mr">लोकांमधून आरोह</span></li><li><span class="bl-en lang-en">No compulsion in dharma</span><span class="bl-mr lang-mr">धर्मात निर्बंध नाही</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 34 verses</a></li><li>Held &mdash; no pill yet &middot; 1 verse</li></ul><p class="meta"><a href="../../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">7.2.28.1</span>
+  <span><span class="deva verse-first">अतः परं प्रवक्ष्यामि शिवाश्रमनिषेविणाम् । शिवशास्त्रोक्तमार्गेण नैमित्तिकविधिक्रमम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">7.2.28.2</span>
+  <span><span class="deva verse-first">सर्वेष्वपि च मासेषु पक्षयोरुभयोरपि । अष्टम्यां च चतुर्दश्यां तथा पर्वणि च क्रमात्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">7.2.28.3</span>
+  <span><span class="deva verse-first">अयने विषुवे चैव ग्रहणेषु विशेषतः । कर्तव्या महती पूजा ह्यधिका वापि शक्तितः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">7.2.28.4</span>
+  <span><span class="deva verse-first">मासि मासि यथान्यायं ब्रह्मकूर्चं प्रसाध्य तु । स्नापयित्वा शिवं तेन पिबेच्छेषमुपोषितः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">7.2.28.5</span>
+  <span><span class="deva verse-first">ब्रह्महत्यादिदोषाणामतीव महतामपि । निष्कृतिर्ब्रह्मकूर्चस्य पानान्नान्या विशिष्यते</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">7.2.28.6</span>
+  <span><span class="deva verse-first">पौषे तु पुष्यनक्षत्रे कुर्यान्नीराजनं विभोः । माघे मघाख्ये नक्षत्रे प्रदद्याद् घृतकम्बलम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">7.2.28.7</span>
+  <span><span class="deva verse-first">फाल्गुने चोत्तरान्ते वै प्रारभेत महोत्सवम् । चैत्रे चित्रापौर्णमास्यां दोलां कुर्याद्यथाविधि</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">7.2.28.8</span>
+  <span><span class="deva verse-first">वैशाख्यां तु विशाखायां कुर्यात्पुष्पमहालयम् । ज्येष्ठे मूलाख्यनक्षत्रे शीतकुम्भं प्रदापयेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">7.2.28.9</span>
+  <span><span class="deva verse-first">आषाढे चोत्तराषाढे पवित्रारोपणं तथा । श्रावणे प्राकृतान्यानि मण्डलानि प्रकल्पयेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">7.2.28.10</span>
+  <span><span class="deva verse-first">श्रविष्ठाख्ये तु नक्षत्रे प्रौष्ठपद्यां ततः परम् । प्रोक्षयेच्च जलक्रीडां पूर्वाषाढाश्रये दिने</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">7.2.28.11</span>
+  <span><span class="deva verse-first">आश्वयुज्यां ततो दद्यात्पायसं च नवौदनम् । अग्निकार्यं च तेनैव कुर्यात् शतभिषग्दिने</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">7.2.28.12</span>
+  <span><span class="deva verse-first">कार्तिक्यां कृतिकायोगे दद्याद्दीपसहस्रकम् । मार्गशीर्षे तथार्द्रायां घृतेन स्नापयेत् शिवम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">7.2.28.13</span>
+  <span><span class="deva verse-first">अशक्तस्तेषु कालेषु कुर्यादुत्सवमेव वा । आस्थानं वा महापूजामधिकं वा समर्चनम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">7.2.28.14</span>
+  <span><span class="deva verse-first">आवृत्तेऽपि च कल्याणे प्रशस्तेष्वपि कर्मसु । दौर्मनस्ये दुराचारे दुःस्वप्ने दुष्टदर्शने</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">7.2.28.15</span>
+  <span><span class="deva verse-first">उत्पाते वाशुभेऽन्यस्मिन् रोगे वा प्रबलेऽथवा । स्नानपूजाजपध्यानहोमदानादिकाः क्रियः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">7.2.28.16</span>
+  <span><span class="deva verse-first">निमित्तानुगुणाः कार्याः पुरश्चरणपूर्विकाः । शिवानले च विहते पुनः सन्धानमाचरेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">7.2.28.17</span>
+  <span><span class="deva verse-first">य एवं शर्वधर्मिष्ठो वर्तते नित्यमुद्यतः । तस्यैकजन्मना मुक्तिं प्रयच्छति महेश्वरः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">7.2.28.18</span>
+  <span><span class="deva verse-first">एतद्यथोत्तरं कुर्यात् नित्यनैमित्तिकेषु यः । दिव्यं श्रीकण्ठनाथस्य स्थानमाद्यं स गच्छति</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">7.2.28.19</span>
+  <span><span class="deva verse-first">तत्र भुक्त्वा महाभोगान् कल्पकोटिशतं नरः । कालान्तरे च्युतस्तस्मादौमं कौमारमेव च</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">7.2.28.20</span>
+  <span><span class="deva verse-first">सम्प्राप्य वैष्णवं ब्राह्मं रुद्रलोकं विशेषतः । तत्रोषित्वा चिरं कालं भुक्त्वा भोगान्यथोदितान्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">7.2.28.21</span>
+  <span><span class="deva verse-first">पुनश्चोर्ध्वं गतस्तस्मादतीत्य स्थानपञ्चकम् । श्रीकण्ठाज्ज्ञानमासाद्य तस्मात् शैवपुरं व्रजेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">7.2.28.22</span>
+  <span><span class="deva verse-first">अर्द्धचर्यारतश्चापि द्विरावृत्त्यैवमेव तु । पश्चाज्ज्ञानं समासाद्य शिवसायुज्यमाप्नुयात्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">7.2.28.23</span>
+  <span><span class="deva verse-first">अर्द्धार्द्धचरितो यस्तु देही देहक्षयात्परम् । अण्डान्तं वोर्ध्वमव्यक्तमतीत्य भुवनद्वयम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">7.2.28.24</span>
+  <span><span class="deva verse-first">सम्प्राप्य पौरुषं रौद्रस्थानमद्रीन्द्रजापतेः । अनेकयुगसाहस्रं भुक्त्वा भोगाननेकधा</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">7.2.28.25</span>
+  <span><span class="deva verse-first">पुण्यक्षये क्षितिं प्राप्य कुले महति जायते । तत्रापि पूर्वसंस्कारवशेन स महाद्युतिः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">7.2.28.26</span>
+  <span><span class="deva verse-first">पशुधर्मान् परित्यज्य शिवधर्मरतो भवेत् । तद्धर्मगौरवादेव ध्यात्वा शिवपुरं व्रजेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">7.2.28.27</span>
+  <span><span class="deva verse-first">भोगांश्च विविधान् भुक्त्वा विद्येश्वरपदं व्रजेत् । तत्र विद्येश्वरैःसार्द्धं भुक्त्वा भोगान् बहून् क्रमात्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">7.2.28.28</span>
+  <span><span class="deva verse-first">अण्डस्यान्तर्बहिर्वाथ सकृदावर्तते पुनः । ततो लब्ध्वा शिवज्ञानं परां भक्तिमवाप्य च</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">7.2.28.29</span>
+  <span><span class="deva verse-first">शिवसाधर्म्यमासाद्य न भूयो विनिवर्तते । यश्चातीव शिवे भक्तो विषयासक्तचित्तवत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">7.2.28.30</span>
+  <span><span class="deva verse-first">शिवधर्मानसौ कुर्वन्नकुर्वन् वापि मुच्यते । एकावृत्तो द्विरावृत्तस्त्रिरावृत्तो निवर्तकः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">7.2.28.31</span>
+  <span><span class="deva verse-first">न पुनश्चक्रवर्ती स्यात् शिवधर्माधिकारवान् । तस्मात् शिवाश्रितो भूत्वा येन केनापि हेतुना</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">7.2.28.32</span>
+  <span><span class="deva verse-first">शिवधर्मे मतिं कुर्यात् श्रेयसे चेत्कृतोद्यमः । नात्र निर्बन्धयिष्यामो वयं कञ्चन केनचित्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">7.2.28.33</span>
+  <span><span class="deva verse-first">निर्बन्धेभ्योऽतिवादेभ्यः प्रकृत्यैतन्न रोचते । रोचते वा परेभ्यस्तु पुण्यसंस्कारगौरवात्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">7.2.28.34</span>
+  <span><span class="deva verse-first">संसारकारणं येषां न प्ररोढुमलं भवेत् । प्रकृत्यनुगुणं तस्माद्विमृश्यैतदशेषतः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">7.2.28.35</span>
+  <span><span class="deva verse-first">शिवधर्मेऽधिकुर्वीत यदीच्छेच्छिवमात्मनः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-27/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 27 — The Fire Rite</div></a><a class="next" href="../adhyaya-29/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 29 — Desire-motivated Rites</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
