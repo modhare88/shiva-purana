@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 27 — Dvijeśvara — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Śatarudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 27 — Dvijeśvara</a><span>&rsaquo;</span><span class="here">Adhyāya 27 — Dvijeśvara</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 27 — Dvijeśvara</span><span class="bl-mr lang-mr">सप्तविंशोऽध्यायः — द्विजेशाख्यशिवावतारवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">सप्तविंशोऽध्यायः — द्विजेशाख्यशिवावतारवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Śiva as the Brahmin tests King Bhadrāyu</span><span class="bl-mr lang-mr">ब्राह्मण रूपात शिव राजा भद्रायूची परीक्षा घेतात</span> &middot; <span class="bl-en lang-en">71 verses</span><span class="bl-mr lang-mr">71 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The Dvijeśvara avatāra asks the hardest question a king can face: what is a kingdom worth if it cannot protect the frightened? Śiva stages a tiger, a stolen wife, and a Brahmin’s reproach, and the king is made to choose between his queen and his dharma — and then between his life and his word. Bhadrāyu gives everything, and in giving everything he is shown that the loss was never real: the tiger, the Brahmin, the demand were all the Lord’s own play, and the true gift was the king’s willingness itself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>द्विजेश्वर अवतारात राजासमोर सर्वांत कठीण प्रश्न उभा केला जातो: घाबरलेल्यांचे रक्षण करता येत नसेल तर राज्याचे मूल्य काय? शिव वाघ, हिसकावलेली पत्नी आणि ब्राह्मणाचा दोषारोप मांडतात, आणि राजाला राणी आणि धर्म यांच्यात निवड करावी लागते — आणि मग जीवन आणि वचन यांच्यात. भद्रायू सर्वस्व देतो, आणि सर्वस्व देऊन त्याला दाखवले जाते की नुकसान कधीच खरे नव्हते: वाघ, ब्राह्मण, मागणी हे सर्व प्रभूंचीच लीला होती, आणि खरे दान राजाची इच्छाच होती.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Bhadrāyu, graced before in bull-form</span><span class="bl-mr lang-mr">ऋषभ रूपात आधी कृपा झालेले भद्रायू</span></li><li><span class="bl-en lang-en">The Brahmin couple and the tiger of māyā</span><span class="bl-mr lang-mr">ब्राह्मण दाम्पत्य आणि मायेचा वाघ</span></li><li><span class="bl-en lang-en">The reproach: the kṣatriya’s dharma is protection</span><span class="bl-mr lang-mr">दोषारोप: क्षत्रियांचा धर्म म्हणजे रक्षण</span></li><li><span class="bl-en lang-en">The demand for the queen</span><span class="bl-mr lang-mr">राणीची मागणी</span></li><li><span class="bl-en lang-en">The gift with water and the resolve to die</span><span class="bl-mr lang-mr">उदकासह दान आणि मरण्याचा निश्चय</span></li><li><span class="bl-en lang-en">Śiva revealed five-faced, three-eyed</span><span class="bl-mr lang-mr">पंचमुख, त्रिनेत्र शिव प्रकट</span></li><li><span class="bl-en lang-en">Boons for the king, the queen, and their kin</span><span class="bl-mr lang-mr">राजा, राणी आणि नातेवाईकांना वर</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 66 verses</a></li><li><a href="verse-48.html"><span class="deva">जगती</span> &middot; Jagatī &mdash; 12 × 4 &middot; 1 verse</a></li><li><a href="verse-70.html"><span class="deva">त्रिष्टुभ्</span> &middot; Triṣṭubh &mdash; 11 × 4 &middot; 1 verse</a></li><li>Held &mdash; no pill yet &middot; 3 verses</li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">3.27.1</span>
+  <span><span class="deva verse-first">शृणु तात प्रवक्ष्यामि शिवस्य परमात्मनः । द्विजेश्वरावतारं च सशिवं सुखदं सताम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">3.27.2</span>
+  <span><span class="deva verse-first">यः पूर्वं वर्णितस्तात भद्रायुर्नृपसत्तमः । यस्मिन्नृषभरूपेणानुग्रहं कृतवाञ्छिवः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">3.27.3</span>
+  <span><span class="deva verse-first">तद्धर्मस्य परीक्षार्थं पुनराविर्बभूव सः । द्विजेश्वरस्वरूपेण तदेव कथयाम्यहम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">3.27.4</span>
+  <span><span class="deva verse-first">ऋषभस्य प्रभावेण शत्रूञ्जित्वा रणे प्रभुः । प्राप्तसिंहासनस्तात भद्रायुः सम्बभूव ह ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">3.27.5</span>
+  <span><span class="deva verse-first">चन्द्राङ्गदस्य तनया सीमन्तिन्याः शुभाङ्गजा । पत्नी तस्याभवद् ब्रह्मन्सुसाध्वी कीर्तिमालिनी ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">3.27.6</span>
+  <span><span class="deva verse-first">स भद्रायुः कदाचित्स्वप्रियया गहनं वनम् । प्राविशत्संविहारार्थं वसन्तसमये मुने ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">3.27.7</span>
+  <span><span class="deva verse-first">अथ तस्मिन्वने रम्ये विजहार स भूपतिः । शरणागतपालिन्या तया स्वप्रियया सह ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">3.27.8</span>
+  <span><span class="deva verse-first">अथ तद्धर्मदृढतां प्रतीक्षन्परमेश्वरः । लीलां चकार तत्रैव शिवया सह शङ्करः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">3.27.9</span>
+  <span><span class="deva verse-first">शिवा शिवश्च भूत्वोभौ तद्वने द्विजदम्पती । व्याघ्रं मायामयं कृत्वाविर्भूतौ निजलीलया ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">3.27.10</span>
+  <span><span class="deva verse-first">अथाविदूरे तस्यैव द्रवन्तौ भयविह्वलौ । अन्वीयमानौ व्याघ्रेण रुदन्तौ तौ बभूवतुः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">3.27.11</span>
+  <span><span class="deva verse-first">अथ विद्धौ च तौ तात भद्रायुः स महीपतिः । ददर्श क्रन्दमानौ हि शरण्यः क्षत्रियर्षभः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">3.27.12</span>
+  <span><span class="deva verse-first">अथ तौ मुनिशार्दूल स्वमायाद्विजदम्पती । भद्रायुषं महाराजमूचतुर्भयविह्वलौ ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">3.27.13</span>
+  <span><span class="deva verse-first">पाहि पाहि महाराज नावुभौ धर्मवित्तम । एष आयाति शार्दूलो जग्धुमावां महाप्रभो ॥</span><span class="verse-spk">द्विजदम्पती &rarr; भद्रायुः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">3.27.14</span>
+  <span><span class="deva verse-first">एष हिंस्रः कालसमः सर्वप्राणिभयङ्करः । यावन्न खादति प्राप्य तावन्नौ रक्ष धर्मवित् ॥</span><span class="verse-spk">द्विजदम्पती &rarr; भद्रायुः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">3.27.15</span>
+  <span><span class="deva verse-first">इत्थमाक्रन्दितं श्रुत्वा तयोश्च नृपतीश्वरः । अति शीघ्रं महावीरः स यावद्धनुराददे ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">3.27.16</span>
+  <span><span class="deva verse-first">तावदभ्येत्य शार्दूलः त्वरमाणोऽतिमायिकः । स तस्य द्विजवर्यस्य मध्ये जग्राह तां वधूम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">3.27.17</span>
+  <span><span class="deva verse-first">हे नाथ नाथ हे कान्त हा शम्भो हा जगद्गुरो । इति रोरूयमानां तां व्याघ्रो जग्रास भीषणः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">3.27.18</span>
+  <span><span class="deva verse-first">तावत्स राजा निशितैर्भल्लैर्व्याघ्रमताडयत् । न स तैर्विव्यथे किञ्चिद्गिरीन्द्र इव वृष्टिभिः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">3.27.19</span>
+  <span><span class="deva verse-first">स शार्दूलो महासत्त्वो राज्ञः स्वैरकृतव्यथः । बलादाकृष्य तां नारीमपाक्रमत सत्वरः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">3.27.20</span>
+  <span><span class="deva verse-first">व्याघ्रेणापहृतां नारीं वीक्ष्य विप्रोऽतिविस्मितः । लौकिकीं गतिमाश्रित्य रुरोदाति मुहुर्मुहुः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">3.27.21</span>
+  <span><span class="deva verse-first">रुदित्वा चिरकालं च स विप्रो माययेश्वरः । भद्रायुषं महीपालं प्रोवाच मदहारकः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">3.27.22</span>
+  <span><span class="deva verse-first">राजन् क्व ते महास्त्राणि क्व ते त्राणं महद्धनुः । क्व ते द्वादशसाहस्रमहानागयुतं बलम् ॥</span><span class="verse-spk">द्विजेश्वरः &rarr; भद्रायुः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">3.27.23</span>
+  <span><span class="deva verse-first">किं ते खड्गेन शङ्खेन किं ते मन्त्रास्त्रविद्यया । किं सत्त्वेन महास्त्राणां किं प्रभावेण भूयसा ॥</span><span class="verse-spk">द्विजेश्वरः &rarr; भद्रायुः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">3.27.24</span>
+  <span><span class="deva verse-first">तत्सर्वं विफलं जातं यच्चान्यत्त्वयि तिष्ठति । यस्त्वं वनौकसां घातं न निवारयितुं क्षमः ॥</span><span class="verse-spk">द्विजेश्वरः &rarr; भद्रायुः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">3.27.25</span>
+  <span><span class="deva verse-first">क्षत्रस्यायं परो धर्मो क्षताच्च परिरक्षणम् । तस्मिन्कुलोचिते धर्मे नष्टे त्वज्जीवितेन किम् ॥</span><span class="verse-spk">द्विजेश्वरः &rarr; भद्रायुः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">3.27.26</span>
+  <span><span class="deva verse-first">आर्तानां शरणाप्तानां त्राणं कुर्वन्ति पार्थिवाः । प्राणैरर्थैश्च धर्मज्ञास्तद्विना च मृतोपमाः ॥</span><span class="verse-spk">द्विजेश्वरः &rarr; भद्रायुः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">3.27.27</span>
+  <span><span class="deva verse-first">आर्तत्राणविहीनानां जीवितान्मरणं वरम् । धनिनां दानहीनानां गार्हस्थ्याद्भिक्षुता वरम् ॥</span><span class="verse-spk">द्विजेश्वरः &rarr; भद्रायुः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">3.27.28</span>
+  <span><span class="deva verse-first">वरं विषाशनं प्राज्ञैर्वरमग्निप्रवेशनम् । कृपणानामनाथानां दीनानामपरक्षणात् ॥</span><span class="verse-spk">द्विजेश्वरः &rarr; भद्रायुः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">3.27.29</span>
+  <span><span class="deva verse-first">इत्थं विलपितं तस्य स्ववीर्यस्य च गर्हणम् । निशम्य नृपतिः शोकादात्मन्येवमचिन्तयत् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">3.27.30</span>
+  <span><span class="deva verse-first">अहो मे पौरुषं नष्टमद्य दैवविपर्ययात् । अद्य कीर्तिश्च मे नष्टा पातकं प्राप्तमुत्कटम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">3.27.31</span>
+  <span><span class="deva verse-first">धर्मः कुलोचितो नष्टो मन्दभाग्यस्य दुर्मतेः । नूनं मे सम्पदो राज्यमायुष्यं क्षयमेष्यति ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">3.27.32</span>
+  <span><span class="deva verse-first">अद्य चैनं द्विजन्मानं हतदारं शुचार्दितम् । हतशोकं करिष्यामि दत्त्वा प्राणानतिप्रियान् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">3.27.33</span>
+  <span><span class="deva verse-first">इति निश्चित्य मनसा स भद्रायुर्नृपोत्तमः । पतित्वा पादयोस्तस्य बभाषे परिसान्त्वयन् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">3.27.34</span>
+  <span><span class="deva verse-first">कृपां कृत्वा मयि ब्रह्मन् क्षत्रबन्धौ हतौजसि । शोकन्त्यज महाप्राज्ञ दास्याम्यद्य तु वाञ्छितम् ॥</span><span class="verse-spk">भद्रायुः &rarr; ब्राह्मणः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">3.27.35</span>
+  <span><span class="deva verse-first">इदं राज्यमियं राज्ञी ममेदं च कलेवरम् । त्वदधीनमिदं सर्वं किन्तेऽभिलषितं वरम् ॥</span><span class="verse-spk">भद्रायुः &rarr; ब्राह्मणः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">3.27.36</span>
+  <span><span class="deva verse-first">किमादर्शेन चान्धस्य किं गृहेर्भैक्ष्यजीविनः । किं पुस्तकेन मूढस्य निस्त्रीकस्य धनेन किम् ॥</span><span class="verse-spk">ब्राह्मणः &rarr; भद्रायुः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">3.27.37</span>
+  <span><span class="deva verse-first">अतोऽहं हतपत्नीको भुक्तभोगो न कर्हिचित् । इमान्तवाग्रमहिषीं कामये दीयतामिति ॥</span><span class="verse-spk">ब्राह्मणः &rarr; भद्रायुः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">3.27.38</span>
+  <span><span class="deva verse-first">दाता रसान्तवित्तस्य राज्यस्य गजवाजिनाम् । आत्मदेहस्य कस्यापि कलत्रस्य न कर्हिचित् ॥</span><span class="verse-spk">भद्रायुः &rarr; ब्राह्मणः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">3.27.39</span>
+  <span><span class="deva verse-first">परदारोपभोगेन यत्पापं समुपार्जितम् । न तत्क्षालयितुं शक्यं प्रायश्चित्तशतैरपि ॥</span><span class="verse-spk">भद्रायुः &rarr; ब्राह्मणः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">3.27.40</span>
+  <span><span class="deva verse-first">आस्तां ब्रह्मवधं घोरमपि मद्यनिषेवणम् । तपसा विधमिष्यामि किं पुनः पारदारिकम् ॥</span><span class="verse-spk">ब्राह्मणः &rarr; भद्रायुः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">3.27.41</span>
+  <span><span class="deva verse-first">तस्मात्प्रयच्छ भार्यां स्वामियां कामो न मेऽपरः । अरक्षणाद्भयार्तानां गन्तासि निरयं ध्रुवम् ॥</span><span class="verse-spk">ब्राह्मणः &rarr; भद्रायुः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">3.27.42</span>
+  <span><span class="deva verse-first">इति विप्रगिरा भीतश्चिन्तयामास पार्थिवः । अरक्षणान्महापापं पत्नीदानं ततो वरम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">3.27.43</span>
+  <span><span class="deva verse-first">अतः पत्नीं द्विजाग्र्याय दत्त्वा निर्मुक्तकिल्बिषः । सद्यो वह्निं प्रवेक्ष्यामि कीर्तिश्च विदिता भवेत् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">3.27.44</span>
+  <span><span class="deva verse-first">इति निश्चित्य मनसा समुज्ज्वाल्य हुताशनम् । तमाहूय द्विजं चक्रे पत्नीदानं सहोदकम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">3.27.45</span>
+  <span><span class="deva verse-first">स्वयं स्नातः शुचिर्भूत्वा प्रणम्य विबुधेश्वरान् । तमग्निं त्रिः परिक्रम्य शिवं दध्यौ समाहितः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">3.27.46</span>
+  <span><span class="deva verse-first">तमथाग्निं पतिष्यन्तं स्वपदासक्तचेतसम् । प्रत्यषेधत विश्वेशः प्रादुर्भूतो द्विजेश्वरः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">3.27.47</span>
+  <span><span class="deva verse-first">तमीश्वरं पञ्चमुखं त्रिनेत्रं पिनाकिनं । चन्द्रकलावतंसम् । प्रलम्बपिङ्गांशुजटाकलापं । मध्याह्नसद्भास्करकोटितेजसम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">3.27.48</span>
+  <span><span class="deva verse-first">मृणालगौरं गजचर्मवाससं गङ्गातरङ्गोक्षितमौलिदेशकम् । नागेन्द्रहारावलिकण्ठभूषणं किरीटकाञ्च्यङ्गदकङ्कणोज्ज्वलम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">3.27.49</span>
+  <span><span class="deva verse-first">शूलासिखट्वाङ्गकुठारचर्ममृगाभयाष्टाङ्गपिनाकहस्तम् । वृषोपरिस्थं शितिकण्ठभूषणं । प्रोद्भूतमग्रे स नृपो ददर्श ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">3.27.50</span>
+  <span><span class="deva verse-first">ततोऽम्बराद् द्रुतं पेतुर्दिव्याः कुसुमवृष्टयः । प्रणेदुर्देवतूर्य्याणि देव्यश्च ननृतुर्जगुः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">3.27.51</span>
+  <span><span class="deva verse-first">तत्राजग्मुः स्तूयमाना हरिर्ब्रह्मा तथासुराः । इन्द्रादयो नारदाद्या मुनयश्चापरेऽपि च ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">3.27.52</span>
+  <span><span class="deva verse-first">तदोत्सवो महानासीत्तत्र भक्तिप्रवर्धनः । सति पश्यति भूपाले भक्तिनम्रीकृताञ्जलौ ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">3.27.53</span>
+  <span><span class="deva verse-first">तद्दर्शनानन्दविजृम्भिताशयः । प्रवृद्धबाष्पाम्बुविलिप्तगात्रः । प्रहृष्टरोमा स हि गद्गदाक्षरस्तुष्टाव । गीर्भिर्मुकुलीकृताञ्जलिः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">3.27.54</span>
+  <span><span class="deva verse-first">ततस्स भगवान् राज्ञा संस्तुतः परमेश्वरः । प्रसन्नः सह पार्वत्या तमुवाच दयानिधिः ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">3.27.55</span>
+  <span><span class="deva verse-first">राजंस्ते परितुष्टोऽहं भक्त्या त्वद्धर्मतोऽधिकम् । वरं ब्रूहि सपत्नीकम्प्रयच्छामि न संशयः ॥</span><span class="verse-spk">शिवः &rarr; भद्रायुः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">3.27.56</span>
+  <span><span class="deva verse-first">तव भावपरीक्षार्थं द्विजो भूत्वाहमागतः । व्याघ्रेण या परिग्रस्ता साक्षाद्देवी शिवा हि सा ॥</span><span class="verse-spk">शिवः &rarr; भद्रायुः</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">3.27.57</span>
+  <span><span class="deva verse-first">व्याघ्रो मायामयो यस्ते शरैरक्षत विग्रहः । धीरतान् द्रष्टुकामस्ते पत्नीं याचितवानहम् ॥</span><span class="verse-spk">शिवः &rarr; भद्रायुः</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">3.27.58</span>
+  <span><span class="deva verse-first">इत्याकर्ण्य प्रभोर्वाक्यं स भद्रायुर्महीपतिः । पुनः प्रणम्य संस्तूय स्वामिनं नतकोऽब्रवीत् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">3.27.59</span>
+  <span><span class="deva verse-first">एक एव वरो नाथ यद्भवान्परमेश्वरः । भवतापप्रतप्तस्य मम प्रत्यक्षतां गतः ॥</span><span class="verse-spk">भद्रायुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num">3.27.60</span>
+  <span><span class="deva verse-first">यद्ददासि पुनर्नाथ वरं स्वकृपया प्रभो । वृणेऽहं परमं त्वत्तो वरं हि वरदर्षभात् ॥</span><span class="verse-spk">भद्रायुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num">3.27.61</span>
+  <span><span class="deva verse-first">वज्रबाहुः पिता मे हि सपत्नीको महेश्वर । सपत्नीकस्त्वहं नाथ सदा त्वत्पादसेवकः ॥</span><span class="verse-spk">भद्रायुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num">3.27.62</span>
+  <span><span class="deva verse-first">वैश्यः पद्माकरो नाम तत्पुत्रः सनयाभिधः । सर्वानेतान्महेशान सदा त्वं पार्श्वगान्कुरु ॥</span><span class="verse-spk">भद्रायुः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num">3.27.63</span>
+  <span><span class="deva verse-first">अथ राज्ञी च तत्पत्नी प्रमत्ता कीर्तिमालिनी । भक्त्या प्रसाद्य गिरिशं ययाचे वरमुत्तमम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-64.html">
+  <span class="verse-num">3.27.64</span>
+  <span><span class="deva verse-first">चन्द्राङ्गदो मम पिता माता सीमन्तिनी च मे । तयोर्याचे महादेव त्वत्पाश्वे सन्निधिं मुदा ॥</span><span class="verse-spk">राज्ञी &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-65.html">
+  <span class="verse-num">3.27.65</span>
+  <span><span class="deva verse-first">एवमस्त्विति गौरीशः प्रसन्नो भक्तवत्सलः । तयोः कामवरान्दत्त्वा क्षणादन्तर्हितोऽभवत् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-66.html">
+  <span class="verse-num">3.27.66</span>
+  <span><span class="deva verse-first">भद्रायुरपि सुप्रीत्या प्रसादं प्राप्य शूलिनः । सहितः कीर्तिमालिन्या बुभुजे विषयान्बहून् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-67.html">
+  <span class="verse-num">3.27.67</span>
+  <span><span class="deva verse-first">कृत्वा वर्षायुतं राज्यमव्याहतपराक्रमः । राज्यं विक्षिप्य तनये जगाम शिवसन्निधिम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-68.html">
+  <span class="verse-num">3.27.68</span>
+  <span><span class="deva verse-first">चन्द्राङ्गदोऽपि राजेन्द्रो राज्ञी सीमन्तिनी च सा । भक्त्या सम्पूज्य गिरिशं जग्मतुः शाम्भवं पदम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-69.html">
+  <span class="verse-num">3.27.69</span>
+  <span><span class="deva verse-first">द्विजेश्वरावतारस्ते वर्णितः परमो मया । महेश्वरस्य भद्रायुपरमानन्ददः प्रभो ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-70.html">
+  <span class="verse-num">3.27.70</span>
+  <span><span class="deva verse-first">इदं चरित्रं परमं पवित्रं शिवावतारस्य पवित्रकीर्त्तेः । द्विजेशसञ्ज्ञस्य महाद्भुतं हि शृण्वन्पठन् शम्भुपदं प्रयाति ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-71.html">
+  <span class="verse-num">3.27.71</span>
+  <span><span class="deva verse-first">य इदं शृणुयान्नित्यं श्रावयेद्वा समाहितः । न श्चोतति स्वधर्मात्स परत्र लभते गतिम् ॥</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-26/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 26 — Vaiśyanātha</div></a><a class="next" href="../adhyaya-28/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 28 — Yatinātha-līlā</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

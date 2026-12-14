@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 24 — Pippalāda Avatāra — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Śatarudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 24 — Pippalāda Avatāra</a><span>&rsaquo;</span><span class="here">Adhyāya 24 — Pippalāda Avatāra</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 24 — Pippalāda Avatāra</span><span class="bl-mr lang-mr">चतुर्विंशोऽध्यायः — पिप्पलादावतारवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">चतुर्विंशोऽध्यायः — पिप्पलादावतारवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Pippalāda, born of Dadhīci and Suvarcā, Śiva’s avatāra under the aśvattha</span><span class="bl-mr lang-mr">दधीचि आणि सुवर्चा यांपासून जन्मलेले पिप्पलाद, अश्वत्थाखालील शिवांचे अवतार</span> &middot; <span class="bl-en lang-en">64 verses</span><span class="bl-mr lang-mr">64 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The twenty-fourth chapter tells the birth of Pippalāda, the last avatāra of this group. It begins with Dadhīci, the sage who gave his bones for the vajra that slew Vṛtra, and with his wife Suvarcā, whose curse turned the gods into beasts — a curse that still stands over the story. From her womb, cut open with a stone, comes the child who is Rudra himself, named Pippalāda by Brahmā, who sits in tapas beneath the aśvattha for the welfare of the worlds. The chapter is the longest of the group after the twenty-second, sixty-four verses, and it closes the group with a birth, a naming, and a long austerity.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चोविसावा अध्याय पिप्पलादांच्या जन्माची कथा सांगतो, या गटातील शेवटचा अवतार. ते दधीचींपासून सुरू होते, ज्या ऋषींनी वृत्राला मारणाऱ्या वज्रासाठी आपली हाडे दिली आणि त्यांची पत्नी सुवर्चा, जिच्या शापाने देव पशू बनले — तो शाप अजूनही कथेवर उभा आहे. तिच्या गर्भातून, दगडाने कापलेल्या, तो बालक येतो जो साक्षात रुद्र आहे, ब्रह्मांनी पिप्पलाद नाव दिलेले, जो जगांच्या कल्याणासाठी अश्वत्थाखाली तपात बसतो. अध्याय बाविसाव्यानंतर गटातील सर्वात लांब आहे, चौसष्ट श्लोक, आणि गट जन्म, नामकरण आणि दीर्घ तपश्चर्येने बंद करतो.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Dadhīci and Kṣuva</span><span class="bl-mr lang-mr">दधीचि आणि क्षुव</span></li><li><span class="bl-en lang-en">Suvarcā’s curse on the gods</span><span class="bl-mr lang-mr">सुवर्चांचा देवांना शाप</span></li><li><span class="bl-en lang-en">Vṛtra and the vajra</span><span class="bl-mr lang-mr">वृत्र आणि वज्र</span></li><li><span class="bl-en lang-en">Dadhīci gives his bones</span><span class="bl-mr lang-mr">दधीचि आपली हाडे देतात</span></li><li><span class="bl-en lang-en">The child cut from the womb</span><span class="bl-mr lang-mr">गर्भातून कापलेले बालक</span></li><li><span class="bl-en lang-en">Pippalāda named by Brahmā</span><span class="bl-mr lang-mr">ब्रह्मांनी पिप्पलाद नाव दिले</span></li><li><span class="bl-en lang-en">Tapas beneath the aśvattha</span><span class="bl-mr lang-mr">अश्वत्थाखाली तप</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 62 verses</a></li><li><a href="verse-37.html"><span class="deva">त्रिष्टुभ्</span> &middot; Triṣṭubh &mdash; 11 × 4 &middot; 2 verses</a></li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">3.24.1</span>
+  <span><span class="deva verse-first">पिप्पलादाख्यमपरमवतारं महेशितुः । शृणु प्राज्ञ महाप्रीत्या भक्तिवर्धनमुत्तमम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">3.24.2</span>
+  <span><span class="deva verse-first">यः पुरा गदितो विप्रो दधीचिर्मुनिसत्तमः । महाशैवः सुप्रतापी च्यावनिर्भृगुवंशजः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">3.24.3</span>
+  <span><span class="deva verse-first">क्षुवेण सह सङ्ग्रामे येन विष्णुः पराजितः । सनिर्जरोऽथ संशप्तो महेश्वरसहायिना</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">3.24.4</span>
+  <span><span class="deva verse-first">तस्य पत्नी महाभागा सुवर्चा नाम नामतः । महापतिव्रता साध्वी यया शप्ता दिवौकसः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">3.24.5</span>
+  <span><span class="deva verse-first">तस्मात्तस्यां महादेवो नानालीलाविशारदः । प्रादुर्बभूव तेजस्वी पिप्पलादेति नामतः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">3.24.6</span>
+  <span><span class="deva verse-first">इत्याकर्ण्य मुनिश्रेष्ठो नन्दीश्वरवचोऽद्भुतम् । सनत्कुमारः प्रोवाच नतस्कन्धः कृताञ्जलिः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">3.24.7</span>
+  <span><span class="deva verse-first">नन्दीश्वर महाप्राज्ञ साक्षाद् रुद्रस्वरूपधृक् । धन्यस्त्वं सद्गुरुस्तात श्रावितेयं कथाद्भुता</span><span class="verse-spk">सनत्कुमारः &rarr; नन्दीश्वरः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">3.24.8</span>
+  <span><span class="deva verse-first">क्षुवेण सह सङ्ग्रामे श्रुतो विष्णुपराजयः । ब्रह्मणा मे पुरा तात तच्छापश्च शिलादज</span><span class="verse-spk">सनत्कुमारः &rarr; नन्दीश्वरः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">3.24.9</span>
+  <span><span class="deva verse-first">अधुना श्रोतुमिच्छामि देवशापं सुवर्चया । दत्तं पश्चात् पिप्पलादचरितं मङ्गलायनम्</span><span class="verse-spk">सनत्कुमारः &rarr; नन्दीश्वरः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">3.24.10</span>
+  <span><span class="deva verse-first">इति श्रुत्वाथ शैलादिर्विधिपुत्रवचः शुभम् । प्रत्युवाच प्रसन्नात्मा स्मृत्वा शिवपदाम्बुजम्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">3.24.11</span>
+  <span><span class="deva verse-first">एकदा निर्जराः सर्वे वासवाद्या मुनीश्वर । वृत्रासुरसहायैश्च दैत्यैरासन्पराजिताः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">3.24.12</span>
+  <span><span class="deva verse-first">स्वानि स्वानि वरास्त्राणि दधीचस्याश्रमेऽखिलाः । निःक्षिप्य सहसा सद्योऽभवन् देवाः पराजिताः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">3.24.13</span>
+  <span><span class="deva verse-first">तदा सर्वे सुराः सेन्द्रा वध्यमानास्तथर्षयः । ब्रह्मलोकं गताः शीघ्रं प्रोचुः स्वं व्यसनं च तत्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">3.24.14</span>
+  <span><span class="deva verse-first">तच्छ्रुत्वा देववचनं ब्रह्मा लोकपितामहः । सर्वं शशंस तत्त्वेन त्वष्टुश्चैव चिकीर्षितम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">3.24.15</span>
+  <span><span class="deva verse-first">भवद्वधार्थं जनितस्त्वष्ट्रायं तपसा सुराः । वृत्रो नाम महातेजाः सर्वदैत्याधिपो महान्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">3.24.16</span>
+  <span><span class="deva verse-first">अथ प्रयत्नः क्रियतां भवेदस्य वधो यथा । तत्रोपायं शृणु प्राज्ञ धर्महेतोर्वदामि ते</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">3.24.17</span>
+  <span><span class="deva verse-first">महामुनिर्दधीचिर्यः स तपस्वी जितेन्द्रियः । लेभे शिवं समाराध्य वज्रास्थित्ववरं पुरा</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">3.24.18</span>
+  <span><span class="deva verse-first">तस्यास्थीन्येव याचध्वं स दास्यति न संशयः । निर्माय तैर्दण्डवज्रं वृत्रं जहि न संशयः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">3.24.19</span>
+  <span><span class="deva verse-first">तच्छ्रुत्वा ब्रह्मवचनं शक्रो गुरुसमन्वितः । आगच्छत्सामरः सद्यो दधीच्याश्रममुत्तमम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">3.24.20</span>
+  <span><span class="deva verse-first">दृष्ट्वा तत्र मुनिं शक्रः सुवर्चान्वितमादरात् । ननाम साञ्जलिर्नम्रः सगुरुः सामरश्च तम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">3.24.21</span>
+  <span><span class="deva verse-first">तदभिप्रायमाज्ञाय स मुनिर्बुधसत्तमः । स्वपत्नीं प्रेषयामास सुवर्चां स्वाश्रमान्तरम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">3.24.22</span>
+  <span><span class="deva verse-first">ततस्स देवराजश्च सामरः स्वार्थसाधकः । अर्थशास्त्रपरो भूत्वा मुनीशं वाक्यमब्रवीत्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">3.24.23</span>
+  <span><span class="deva verse-first">त्वष्ट्रा विप्रकृताः सर्वे वयं देवास्तथर्षयः । शरण्यं त्वां महाशैवं दातारं शरणं गताः</span><span class="verse-spk">शक्रः &rarr; दधीचिः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">3.24.24</span>
+  <span><span class="deva verse-first">स्वास्थीनि देहि नो विप्र महावज्रमयानि हि । अस्थ्ना ते स्वपविं कृत्वा हनिष्यामि सुरद्रुहम्</span><span class="verse-spk">शक्रः &rarr; दधीचिः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">3.24.25</span>
+  <span><span class="deva verse-first">इत्युक्तस्तेन स मुनिः परोपकरणे रतः । ध्यात्वा शिवं स्वनाथं हि विससर्ज कलेवरम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">3.24.26</span>
+  <span><span class="deva verse-first">ब्रह्मलोकं गतः सद्यः स मुनिर्ध्वस्तबन्धनः । पुष्पवृष्टिरभूत्तत्र सर्वे विस्मयमागताः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">3.24.27</span>
+  <span><span class="deva verse-first">अथ गां सुरभिं शक्र आहूयाशु ह्यलेहयत् । अस्त्रनिर्मितये त्वाष्ट्रं निर्दिदेश तदस्थिभिः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">3.24.28</span>
+  <span><span class="deva verse-first">विश्वकर्मा तदाज्ञप्तश्चक्लृपेऽस्त्राणि कृत्स्नशः । तदस्थिभिर्वज्रमयैः सुदृढैः शिववर्चसा</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">3.24.29</span>
+  <span><span class="deva verse-first">तस्य वंशोद्भवैर्वज्रं शरो ब्रह्मशिरस्तथा । अन्यास्थिभिर्बहूनि स्वपराण्यस्त्राणि निर्ममे</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">3.24.30</span>
+  <span><span class="deva verse-first">तमिन्द्रो वज्रमुद्यम्य वर्द्धितः शिववर्चसा । वृत्रमभ्यद्रवत्क्रुद्धो मुने रुद्र इवान्तकम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">3.24.31</span>
+  <span><span class="deva verse-first">ततः शक्रः सुसन्नद्धस्तेन वज्रेण स द्रुतम् । उच्चकर्त शिरो वार्त्रं गिरिशृङ्गमिवौजसा</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">3.24.32</span>
+  <span><span class="deva verse-first">तदा समुत्सवस्तात बभूव त्रिदिवौकसाम् । तुष्टुवुर्निर्जराः शक्रं पेतुः कुसुमवृष्टयः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">3.24.33</span>
+  <span><span class="deva verse-first">इति ते कथितं तात प्रसङ्गाच्चरितं त्विदम् । पिप्पलादावतारं मे शृणु शम्भोर्महादरात्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">3.24.34</span>
+  <span><span class="deva verse-first">सुवर्चा सा मुनेः पत्नी दधीचस्य महात्मनः । ययौ स्वमाश्रमाभ्यन्तस्तदाज्ञप्ता पतिव्रता</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">3.24.35</span>
+  <span><span class="deva verse-first">आगत्य तत्र सा दृष्ट्वा न पतिं स्वं तपस्विनी । गृहकार्यं च सा कृत्वाखिलं पतिनिदेशतः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">3.24.36</span>
+  <span><span class="deva verse-first">आजगाम पुनस्तत्र पश्यन्ती बह्वशोभनम् । देवांश्च तान्मुनिश्रेष्ठ सुवर्चा विस्मिताभवत्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">3.24.37</span>
+  <span><span class="deva verse-first">ज्ञात्वा च तत्सर्वमिदं सुराणां कृत्यं तदानीं च चुकोप साध्वी । ददौ तदा शापमतीव रुष्टा तेषां सुवर्चा ऋषिवर्यभार्या</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">3.24.38</span>
+  <span><span class="deva verse-first">अहो सुरा दुष्टतराश्च सर्वे स्वकार्यदक्षा ह्यबुधाश्च लुब्धाः । तस्माच्च सर्वे पशवो भवन्तु सेन्द्राश्च मेऽद्यप्रभृतीत्युवाच</span><span class="verse-spk">सुवर्चा &rarr; देवाः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">3.24.39</span>
+  <span><span class="deva verse-first">एवं शापं ददौ तेषां सुराणां सा तपस्विनी । सशक्राणां च सर्वेषां सुवर्चा मुनिकामिनी</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">3.24.40</span>
+  <span><span class="deva verse-first">अनुगन्तुं पतेर्लोकमथेच्छत्सा पतिव्रता । चितां चक्रे समेधोभिः सुपवित्रैर्मनस्विनी</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">3.24.41</span>
+  <span><span class="deva verse-first">ततो नभोगिरा प्राह सुवर्चां तां मुनिप्रियाम् । आश्वासयन्ती गिरिशप्रेरिता सुखदायिनी</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">3.24.42</span>
+  <span><span class="deva verse-first">साहसं न कुरु प्राज्ञे शृणु मे परमं वचः । मुनितेजस्त्वदुदरे तदुत्पादय यत्नतः</span><span class="verse-spk">आकाशवाणी &rarr; सुवर्चा</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">3.24.43</span>
+  <span><span class="deva verse-first">ततः स्वाभीष्टचरणं देवि कर्तुं त्वमर्हसि । सगर्भा न दहेद् गात्रमिति ब्रह्मनिदेशनम्</span><span class="verse-spk">आकाशवाणी &rarr; सुवर्चा</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">3.24.44</span>
+  <span><span class="deva verse-first">इत्युक्त्वा सा नभोवाणी विरराम मुनीश्वर । तां श्रुत्वा सा मुनेः पत्नी विस्मिताभूत्क्षणं च सा</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">3.24.45</span>
+  <span><span class="deva verse-first">सुवर्चा सा महासाध्वी पतिलोकमभीप्सती । उपविश्याश्मना भूयः सोदरं विददार ह</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">3.24.46</span>
+  <span><span class="deva verse-first">निर्गतो जठरात्तस्या गर्भो मुनिवरस्य सः । महादिव्यतनुर्दीप्तो भासयंश्च दिशो दश</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">3.24.47</span>
+  <span><span class="deva verse-first">साक्षाद् रुद्रावतारोऽसौ दधीचिवरतेजसः । प्रादुर्भूतः स्वयं तात स्वलीलाकरणे क्षमः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">3.24.48</span>
+  <span><span class="deva verse-first">तं दृष्ट्वा स्वसुतं दिव्यं स्वरूपं मुनिकामिनी । सुवर्चाज्ञाय मनसा साक्षाद् रुद्रावतारकम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">3.24.49</span>
+  <span><span class="deva verse-first">प्रहृष्टाभून्महासाध्वी प्रणम्याशु नुनाव सा । स्वहृदि स्थापयामास तत्स्वरूपं मुनीश्वर</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">3.24.50</span>
+  <span><span class="deva verse-first">सुवर्चा तनयं तं च प्रहस्य विमलेक्षणा । जननी प्राह सुप्रीत्या पतिलोकमभीप्सती</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">3.24.51</span>
+  <span><span class="deva verse-first">हे तात परमेशान चिरं तिष्ठास्य सन्निधौ । अश्वत्थस्य महाभाग सर्वेषां सुखदो भवेः</span><span class="verse-spk">सुवर्चा &rarr; पिप्पलादः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">3.24.52</span>
+  <span><span class="deva verse-first">मामाज्ञापय सुप्रीत्या पतिलोकाय चाधुना । तत्रस्थाहं च पतिना त्वां ध्याये रुद्ररूपिणम्</span><span class="verse-spk">सुवर्चा &rarr; पिप्पलादः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">3.24.53</span>
+  <span><span class="deva verse-first">इत्येवं सा बभाषेऽथ सुवर्चा तनयं प्रति । पतिमन्वगमत्साध्वी परमेण समाधिना</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">3.24.54</span>
+  <span><span class="deva verse-first">एवं दधीचपत्नी सा पतिना सङ्गता मुने । शिवलोकं समासाद्य सिषेवे शङ्करं मुदा</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">3.24.55</span>
+  <span><span class="deva verse-first">एतस्मिन्नन्तरे देवाः सेन्द्राश्च मुनिभिः सह । तत्राजग्मुस्त्वरा तात आहूता इव हर्षिताः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">3.24.56</span>
+  <span><span class="deva verse-first">हरिर्ब्रह्मा च सुप्रीत्यावतीर्णं शङ्करं भुवि । सुवर्चायां दधीचाद्वा ययतुः स्वगणैः सह</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">3.24.57</span>
+  <span><span class="deva verse-first">तत्र दृष्ट्वावतीर्णं तं मुनिपुत्रत्वमागतम् । रुद्रं सर्वे प्रणेमुश्च तुष्टुवुर्बद्धपाणयः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">3.24.58</span>
+  <span><span class="deva verse-first">तदोत्सवो महानासीद्देवानां मुनिसत्तम । नेदुर्दुन्दुभयस्तत्र नर्तक्यो ननृतुर्मुदा</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">3.24.59</span>
+  <span><span class="deva verse-first">जगुर्गन्धर्वपुत्राश्च किन्नरा वाद्यवादकाः । वादयामासुरमराः पुष्पवृष्टिं च चक्रिरे</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num">3.24.60</span>
+  <span><span class="deva verse-first">दधीचेः पिप्पलपितुर्विलसन्तं सुतं च तम् । संस्कृत्य विधिवत्सर्वे विष्ण्वाद्यास्तुष्टुवुः पुनः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num">3.24.61</span>
+  <span><span class="deva verse-first">पिप्पलादेति तन्नाम चक्रे ब्रह्मा प्रसन्नधीः । प्रसन्नो भव देवेश इत्यूचे हरिणा सुरैः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num">3.24.62</span>
+  <span><span class="deva verse-first">इत्युक्त्वा तमनुज्ञाय ब्रह्मा विष्णुः सुरास्तथा । स्वं स्वं धाम ययुः सर्वे विधाय च महोत्सवम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num">3.24.63</span>
+  <span><span class="deva verse-first">अथ रुद्रः पिप्पलादोऽश्वत्थमूले महाप्रभुः । तताप सुचिरं कालं लोकानां हितकाम्यया</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-64.html">
+  <span class="verse-num">3.24.64</span>
+  <span><span class="deva verse-first">इत्थं सुतपतस्तस्य पिप्पलादस्य सम्मुखे । महाकालो व्यतीयाय लोकचर्यानुसारिणः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-23/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 23 — Vṛṣeśvara-saṁjñaka-śivāvatāra</div></a><a class="next" href="../adhyaya-25/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 25 — Pippalāda&#x27;s Marriage to Padmā</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
