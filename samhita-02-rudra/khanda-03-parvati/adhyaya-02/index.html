@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 2 — Pūrvagativarṇana — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Rudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Pārvatī Khaṇḍa</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Pūrvagativarṇana</a><span>&rsaquo;</span><span class="here">Adhyāya 2 — Pūrvagativarṇana</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 2 — Pūrvagativarṇana</span><span class="bl-mr lang-mr">द्वितीयोऽध्यायः — पूर्वगतिवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">द्वितीयोऽध्यायः — पूर्वगतिवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">The earlier lives of Menā and her sisters; the curse of Sanatkumāra</span><span class="bl-mr lang-mr">मेना व तिच्या भगिनींचे पूर्वजन्म; सनत्कुमारांचा शाप</span> &middot; <span class="bl-en lang-en">42 verses</span><span class="bl-mr lang-mr">42 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>This chapter answers Nārada&#x27;s second question — not about the goddess, but about her mother. Menā&#x27;s birth is traced to a curse: three celestial sisters, honoured and wise, fail in a single act of reverence at Viṣṇu&#x27;s court, and a sage&#x27;s anger sends them to earth as human women. Yet the curse is also the blessing, for Sanatkumāra himself turns it into a triple promise. The chapter is the Purāṇa&#x27;s own account of how one curse gives the world its three great mothers — Pārvatī, Sītā and Rādhā — and why suffering precedes glory.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा अध्याय नारदाच्या दुसऱ्या प्रश्नाचे उत्तर देतो — देवीबद्दल नव्हे, तर तिच्या मातेबद्दल. मेनेचा जन्म शापातून सांगितला आहे: तीन दिव्य भगिनी, सन्माननीय आणि ज्ञानी, विष्णूच्या दरबारात आदराच्या एका कृतीत चुकतात, आणि ऋषीचा क्रोध त्यांना मानवी स्त्रिया म्हणून पृथ्वीवर पाठवतो. तरीही शाप हाच आशीर्वाद आहे, कारण सनत्कुमार स्वतः त्याचे तिहेरी वचनात रूपांतर करतात. एका शापाने जगाला त्याच्या तीन महान माता — पार्वती, सीता आणि राधा — कशा दिल्या, आणि महिमेपूर्वी दुःख का येते, याचे पुराणातील स्वतःचे वर्णन हा अध्याय आहे.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Svadhā&#x27;s three daughters, mind-born of the ancestors</span><span class="bl-mr lang-mr">स्वधाच्या तीन कन्या, पितरांच्या मानसकन्या</span></li><li><span class="bl-en lang-en">The sisters&#x27; failure to rise at Viṣṇu&#x27;s court</span><span class="bl-mr lang-mr">विष्णूच्या दरबारात भगिनी उठत नाहीत</span></li><li><span class="bl-en lang-en">Śiva&#x27;s māyā and prārabdha</span><span class="bl-mr lang-mr">शिवमाया आणि प्रारब्ध</span></li><li><span class="bl-en lang-en">Sanatkumāra&#x27;s curse</span><span class="bl-mr lang-mr">सनत्कुमारांचा शाप</span></li><li><span class="bl-en lang-en">Repentance and the release from the curse</span><span class="bl-mr lang-mr">पश्चात्ताप आणि शापमुक्ती</span></li><li><span class="bl-en lang-en">The triple promise: Pārvatī, Sītā and Rādhā</span><span class="bl-mr lang-mr">तिहेरी वचन: पार्वती, सीता आणि राधा</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 41 verses</a></li><li>Held &mdash; no pill yet &middot; 1 verse</li></ul><p class="meta"><a href="../../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">2.3.2.1</span>
+  <span><span class="deva verse-first">विधे प्राज्ञ वदेदानीं मेनोत्पत्तिं समादरात् । अपि शापं समाचक्ष्व कुरु सन्देहभञ्जनम्</span><span class="verse-spk">नारदः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">2.3.2.2</span>
+  <span><span class="deva verse-first">शृणु नारद सुप्रीत्या मेनोत्पत्तिं विवेकतः । मुनिभिः सह वक्ष्येऽहं सुतवर्य महाबुध</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">2.3.2.3</span>
+  <span><span class="deva verse-first">दक्षनामा मम सुतो यः पुरा कथितो मुने । तस्य जाताः सुताः षष्टिप्रमिताः सृष्टिकारणाः</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">2.3.2.4</span>
+  <span><span class="deva verse-first">तासां विवाहमकरोत्स वरैः कश्यपादिभिः । विदितं ते समस्तं तत्प्रस्तुतं शृणु नारद</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">2.3.2.5</span>
+  <span><span class="deva verse-first">तासां मध्ये स्वधानाम्नीं पितृभ्यो दत्तवान्सुताम् । तिस्रोऽभवन्सुतास्तस्याः सुभगा धर्ममूर्तयः</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">2.3.2.6</span>
+  <span><span class="deva verse-first">तासां नामानि शृणु मे पावनानि मुनीश्वर । सदा विघ्नहराण्येव महामङ्गलदानि च</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">2.3.2.7</span>
+  <span><span class="deva verse-first">मेनानाम्नी सुता ज्येष्ठा मध्या धन्या कलावती । अन्त्या एताः सुताः सर्वाः पितॄणां मानसोद्भवाः</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">2.3.2.8</span>
+  <span><span class="deva verse-first">अयोनिजाः स्वधायाश्च लोकतस्तत्सुता मताः । आसां प्रोच्य सुनामानि सर्वान्कामान् जनो लभेत्</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">2.3.2.9</span>
+  <span><span class="deva verse-first">जगद्वन्द्याः सदा लोकमातरः परमोददाः । योगिन्यः परमा ज्ञाननिधानास्तास्त्रिलोकगाः</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">2.3.2.10</span>
+  <span><span class="deva verse-first">एकस्मिन्समये तिस्रो भगिन्यस्ता मुनीश्वर । श्वेतद्वीपं विष्णुलोकं जग्मुर्दर्शनहेतवे</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">2.3.2.11</span>
+  <span><span class="deva verse-first">कृत्वा प्रणामं विष्णोश्च संस्तुतिं भक्तिसंयुताः । तस्थुस्तदाज्ञया तत्र सुसमाजो महानभूत्</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">2.3.2.12</span>
+  <span><span class="deva verse-first">तदैव सनकाद्यास्तु सिद्धा ब्रह्मसुता मुने । गतास्तत्र हरिं नत्वा स्तुत्वा तस्थुस्तदाज्ञया</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">2.3.2.13</span>
+  <span><span class="deva verse-first">सनकाद्यान्मुनीन् दृष्ट्वोत्तस्थुस्ते सकला द्रुतम् । तत्रस्थान्संस्थितान्नत्वा देवाद्याँल्लोकवन्दितान्</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">2.3.2.14</span>
+  <span><span class="deva verse-first">तिस्रो भगिन्यस्तास्तत्र नोत्तस्थुर्मोहिता मुने । मायया दैवविवशाः शङ्करस्य परात्मनः</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">2.3.2.15</span>
+  <span><span class="deva verse-first">मोहिनी सर्वलोकानां शिवमाया गरीयसी । तदधीनं जगत्सर्वं शिवेच्छा सा प्रकीर्त्यते</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">2.3.2.16</span>
+  <span><span class="deva verse-first">प्रारब्धं प्रोच्यते सैव तन्नामानि ह्यनेकशः । शिवेच्छया भवत्येव नात्र कार्या विचारणा</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">2.3.2.17</span>
+  <span><span class="deva verse-first">भूत्वा तद्वशगास्ता वै न चक्रुरपि तन्नतिम् । विस्मिताः सम्प्रदृश्यैव संस्थितास्तत्र केवलम्</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">2.3.2.18</span>
+  <span><span class="deva verse-first">तादृशीं तद्गतिं दृष्ट्वा सनकाद्या मुनीश्वराः । ज्ञानिनोऽपि परं चक्रुः क्रोधं दुर्विषहं च ते</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">2.3.2.19</span>
+  <span><span class="deva verse-first">शिवेच्छामोहितस्तत्र सक्रोधस्ता उवाच ह । सनत्कुमारो योगीशः शापं दण्डकरं ददत्</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">2.3.2.20</span>
+  <span><span class="deva verse-first">यूयं तिस्रो भगिन्यश्च मूढाः सद्वयुनोज्झिताः । अज्ञातश्रुतितत्त्वा हि पितृकन्या अपि ध्रुवम्</span><span class="verse-spk">सनत्कुमारः &rarr; पितृतनयाः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">2.3.2.21</span>
+  <span><span class="deva verse-first">अभ्युत्थानं कृतं नो यो नमस्कारोऽपि गर्विताः । मोहिता नरभावत्वात्स्वर्गाद् दूरा भवन्तु हि</span><span class="verse-spk">सनत्कुमारः &rarr; पितृतनयाः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">2.3.2.22</span>
+  <span><span class="deva verse-first">नरस्त्रियः सम्भवन्तु तिस्रोऽप्य ज्ञानमोहिताः । स्वकर्मणः प्रभावेण लभध्वं फलमीदृशम्</span><span class="verse-spk">सनत्कुमारः &rarr; पितृतनयाः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">2.3.2.23</span>
+  <span><span class="deva verse-first">इत्याकर्ण्य च साध्व्यस्तास्तिस्रोऽपि चकिता भृशम् । पतित्वा पादयोस्तस्य समूचूर्नतमस्तकाः</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">2.3.2.24</span>
+  <span><span class="deva verse-first">मुनिवर्य दयासिन्धो प्रसन्नो भव चाधुना । त्वत्प्रणामं वयं मूढाः कुर्महे स्म न भावतः</span><span class="verse-spk">पितृतनयाः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">2.3.2.25</span>
+  <span><span class="deva verse-first">प्राप्तं च तत्फलं विप्र न ते दोषो महामुने । अनुग्रहं कुरुष्वात्र लभेम स्वर्गतिं पुनः</span><span class="verse-spk">पितृतनयाः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">2.3.2.26</span>
+  <span><span class="deva verse-first">श्रुत्वा तद्वचनं तात प्रोवाच स मुनिस्तदा । शापोद्धारं प्रसन्नात्मा प्रेरितः शिवमायया</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">2.3.2.27</span>
+  <span><span class="deva verse-first">पितॄणां तनयास्तिस्रः शृणुत प्रीतमानसाः । वचनं मम शोकघ्नं सुखदं सर्वदैव वः</span><span class="verse-spk">सनत्कुमारः &rarr; पितृतनयाः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">2.3.2.28</span>
+  <span><span class="deva verse-first">विष्णोरंशस्य शैलस्य हिमाधारस्य कामिनी । ज्येष्ठा भवतु तत्कन्या भविष्यत्येव पार्वती</span><span class="verse-spk">सनत्कुमारः &rarr; पितृतनयाः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">2.3.2.29</span>
+  <span><span class="deva verse-first">धन्या प्रिया द्वितीया तु योगिनी जनकस्य च । तस्याः कन्या महालक्ष्मीर्नाम्ना सीता भविष्यति</span><span class="verse-spk">सनत्कुमारः &rarr; पितृतनयाः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">2.3.2.30</span>
+  <span><span class="deva verse-first">वृषभानस्य वैश्यस्य कनिष्ठा च कलावती । भविष्यति प्रिया राधा तत्सुता द्वापरान्ततः</span><span class="verse-spk">सनत्कुमारः &rarr; पितृतनयाः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">2.3.2.31</span>
+  <span><span class="deva verse-first">मेनका योगिनी पत्या पार्वत्याश्च वरेण च । तेन देहेन कैलासं गमिष्यति परं पदम्</span><span class="verse-spk">सनत्कुमारः &rarr; पितृतनयाः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">2.3.2.32</span>
+  <span><span class="deva verse-first">धन्या च सीतया सीरध्वजो जनकवंशजः । जीवन्मुक्तो महायोगी वैकुण्ठं च गमिष्यति</span><span class="verse-spk">सनत्कुमारः &rarr; पितृतनयाः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">2.3.2.33</span>
+  <span><span class="deva verse-first">कलावती वृषभानस्य कौतुकात्कन्यया सह । जीवन्मुक्ता च गोलोकं गमिष्यति न संशयः</span><span class="verse-spk">सनत्कुमारः &rarr; पितृतनयाः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">2.3.2.34</span>
+  <span><span class="deva verse-first">विना विपत्तिं महिमा केषां कुत्र भविष्यति । सुकर्मिणां गते दुःखे प्रभवेद् दुर्लभं सुखम्</span><span class="verse-spk">सनत्कुमारः &rarr; पितृतनयाः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">2.3.2.35</span>
+  <span><span class="deva verse-first">पितृणां तनयाः यूयं सर्वाः स्वर्गविलासिकाः । कर्मक्षयश्च युष्माकमभवद्विष्णुदर्शनात्</span><span class="verse-spk">सनत्कुमारः &rarr; पितृतनयाः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">2.3.2.36</span>
+  <span><span class="deva verse-first">इत्युक्त्वा पुनरप्याह गतक्रोधो मुनीश्वरः । शिवं संस्मृत्य मनसा ज्ञानदं भुक्तिमुक्तिदम्</span><span class="verse-spk">सनत्कुमारः &rarr; पितृतनयाः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">2.3.2.37</span>
+  <span><span class="deva verse-first">अपरं शृणुत प्रीत्या मद्वचः सुखदं सदा । धन्या यूयं शिवप्रीता मान्या पूज्या ह्यभीक्ष्णशः</span><span class="verse-spk">सनत्कुमारः &rarr; पितृतनयाः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">2.3.2.38</span>
+  <span><span class="deva verse-first">मेनायास्तनया देवी पार्वती जगदम्बिका । भविष्यति प्रिया शम्भोस्तपः कृत्वा सुदुस्सहम्</span><span class="verse-spk">सनत्कुमारः &rarr; पितृतनयाः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">2.3.2.39</span>
+  <span><span class="deva verse-first">धन्यासुता स्मृता सीता रामपत्नी भविष्यति । लौकिकाचारमाश्रित्य रामेण विहरिष्यति</span><span class="verse-spk">सनत्कुमारः &rarr; पितृतनयाः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">2.3.2.40</span>
+  <span><span class="deva verse-first">कलावतीसुता राधा साक्षाद् गोलोकवासिनी । गुप्तस्नेहनिबद्धा सा कृष्णपत्नी भविष्यति</span><span class="verse-spk">सनत्कुमारः &rarr; पितृतनयाः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">2.3.2.41</span>
+  <span><span class="deva verse-first">इत्थमाभाष्य स मुनिर्भ्रातृभिः सह संस्तुतः । सनत्कुमारो भगवाँस्तत्रैवान्तर्हितोऽभवत्</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">2.3.2.42</span>
+  <span><span class="deva verse-first">तिस्रो भगिन्यस्तास्तात पितृणां मानसीः सुताः । गतपापाः सुखं प्राप्य स्वधाम प्रययुर्द्रुतम्</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-01/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 1 — Himācalavivāhavarṇana</div></a><a class="next" href="../adhyaya-03/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 3 — Devastuti</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
