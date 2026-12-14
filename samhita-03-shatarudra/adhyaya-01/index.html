@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 1 — Pañcabrahma Avatāras — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Śatarudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 1 — Pañcabrahma Avatāras</a><span>&rsaquo;</span><span class="here">Adhyāya 1 — Pañcabrahma Avatāras</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 1 — Pañcabrahma Avatāras</span><span class="bl-mr lang-mr">प्रथमोऽध्यायः — शिवस्य पञ्चब्रह्मावतारवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">प्रथमोऽध्यायः — शिवस्य पञ्चब्रह्मावतारवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Śaunaka asks Sūta for Śiva&#x27;s avatāras; Nandīśvara tells of the five Brahma-forms — Sadyojāta, Vāmadeva, Tatpuruṣa, Aghora and Īśāna</span><span class="bl-mr lang-mr">शौनक सूतांना शिवाच्या अवतारांबद्दल विचारतात; नंदीश्वर पंचब्रह्मरूपांची — सद्योजात, वामदेव, तत्पुरुष, अघोर आणि ईशान यांची कथा सांगतात</span> &middot; <span class="bl-en lang-en">49 verses</span><span class="bl-mr lang-mr">49 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The Śatarudra Saṁhitā opens with a question about Śiva&#x27;s many births in the world: Śaunaka asks Sūta to tell the avatāras of Śambhu. The answer comes down a chain of teachers — Sūta repeats what Nandī told Sanatkumāra — and it begins with the five Brahma-forms, one for each of five kalpas, each coloured white-red, red, yellow, black and crystal-bright. The chapter is both a story of successive births and a piece of Śaiva theology: the five faces of Śiva are not only persons but powers, each presiding over a sense, an element and a faculty of the inner instrument.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शतरुद्रसंहितेची सुरुवात शिवाच्या जगातील अनेक जन्मांबद्दलच्या प्रश्नाने होते: शौनक सूतांना शंभूंच्या अवतारांबद्दल सांगण्यास विचारतात. उत्तर गुरुपरंपरेने येते — सनत्कुमाराला नंदीने जे सांगितले तेच सूत सांगतात — आणि त्याची सुरुवात पंचब्रह्मरूपांनी होते, पाच कल्पांतील प्रत्येकी एक, प्रत्येकाचा रंग श्वेत-लोहित, रक्त, पीत, कृष्ण आणि स्फटिकोज्ज्वल. हा अध्याय केवळ क्रमाक्रमाने येणाऱ्या जन्मांची कथा नाही, तर शैव तत्त्वज्ञानही आहे: शिवाची पाच मुखे केवळ व्यक्ती नाहीत, तर शक्ती आहेत — प्रत्येक इंद्रिय, तत्त्व आणि अंतःकरण यांवर अधिष्ठान करतो.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. The chapter also ends with an unnumbered closing phala verse (yaḥ paṭhec chṛṇuyād vāpi …), which is not counted among the 49 verses and is not authored as a verse. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+<div class="verse-block"><div class="lbl" style="text-align:left"><span class="bl-en lang-en">Invocation — prefatory, unnumbered in the source</span><span class="bl-mr lang-mr">मङ्गलाचरण — मूळ ग्रंथात क्रमांक नसलेले</span></div><div class="deva verse-deva">वन्दे महानन्दमनन्तलीलम्महेश्वरं सर्वविभुं महान्तम् ।<br>गौरीप्रियं कार्तिकविघ्नराजसमुद्भवं शङ्करमादिदेवम् ॥</div><div class="verse-iast">vande mahānandamanantalīlammaheśvaraṁ sarvavibhuṁ mahāntam |<br>gaurīpriyaṁ kārtikavighnarājasamudbhavaṁ śaṅkaramādidevam ||</div><div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>I bow to Śaṅkara, the primal god — of boundless bliss and endless play, the Great Lord, all-pervading and great, beloved of Gaurī, the source of Kārtika and of the king of obstacles (Gaṇeśa).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मी आदिदेव शंकराला वंदन करतो — जो महानंद आणि अनंत लीला यांनी युक्त, महेश्वर, सर्वव्यापी आणि महान, गौरीप्रिय, कार्तिक आणि विघ्नराज (गणेश) यांचे उगमस्थान आहे.</p></div></div></div>
+<ul class="themes"><li><span class="bl-en lang-en">Śaunaka&#x27;s question: Śambhu&#x27;s avatāras</span><span class="bl-mr lang-mr">शौनकाचा प्रश्न: शंभूंचे अवतार</span></li><li><span class="bl-en lang-en">The teacher-chain: Sūta repeats Nandī&#x27;s words to Sanatkumāra</span><span class="bl-mr lang-mr">गुरुपरंपरा: सनत्कुमाराला नंदीने सांगितलेले सूत सांगतात</span></li><li><span class="bl-en lang-en">Five kalpas, five coloured avatāras</span><span class="bl-mr lang-mr">पाच कल्प, पाच रंगांचे अवतार</span></li><li><span class="bl-en lang-en">Sadyojāta in the Śvetalohita kalpa, with four white sons</span><span class="bl-mr lang-mr">श्वेतलोहित कल्पात सद्योजात आणि चार श्वेत पुत्र</span></li><li><span class="bl-en lang-en">Vāmadeva in the Rakta kalpa; Tatpuruṣa in the Pītavāsas kalpa</span><span class="bl-mr lang-mr">रक्त कल्पात वामदेव; पीतवासस् कल्पात तत्पुरुष</span></li><li><span class="bl-en lang-en">Aghora in the Śiva kalpa; Īśāna in the Viśvarūpa kalpa</span><span class="bl-mr lang-mr">शिव कल्पात अघोर; विश्वरूप कल्पात ईशान</span></li><li><span class="bl-en lang-en">The five forms and what each presides over</span><span class="bl-mr lang-mr">पाच रूपे आणि प्रत्येकाचे अधिष्ठान</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 49 verses</a></li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">3.1.1</span>
+  <span><span class="deva verse-first">व्यासशिष्य महाभाग सूत ज्ञानदयानिधे । वद शम्भ्ववतारांश्च यैरकार्षीत्सतां शिवम्</span><span class="verse-spk">शौनकः &rarr; सूतः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">3.1.2</span>
+  <span><span class="deva verse-first">मुने शौनक सद्भक्त्या दत्तचित्तो जितेन्द्रियः । अवताराञ्छिवस्याहं वच्मि ते मुनये शृणु</span><span class="verse-spk">सूतः &rarr; शौनकः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">3.1.3</span>
+  <span><span class="deva verse-first">एतत्पृष्टः पुरा नन्दी शिवमूर्तिस्सतां गतिः । सनत्कुमारेण मुने तमुवाच शिवं स्मरन्</span><span class="verse-spk">सूतः &rarr; शौनकः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">3.1.4</span>
+  <span><span class="deva verse-first">असङ्ख्याता हि कल्पेषु विभोः सर्वेश्वरस्य वै । अवतारास्तथापीह वच्म्यहं तान्यथामति</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">3.1.5</span>
+  <span><span class="deva verse-first">एकोनविंशकः कल्पो विज्ञेयः श्वेतलोहितः । सद्योजातावतारस्तु प्रथमः परिकीर्तितः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">3.1.6</span>
+  <span><span class="deva verse-first">तस्मिंस्तत्परमं ब्रह्म ध्यायतो ब्रह्मणस्तथा । उत्पन्नस्तु शिखायुक्तः कुमारः श्वेतलोहितः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">3.1.7</span>
+  <span><span class="deva verse-first">तं दृष्ट्वा पुरुषं ब्रह्मा ब्रह्मरूपिणमीश्वरम् । ज्ञात्वा ध्यात्वा स हृदये ववन्दे प्रयताञ्जलिः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">3.1.8</span>
+  <span><span class="deva verse-first">सद्योजातं शिवं बुद्ध्वा जहर्ष भुवनेश्वरः । मुहुर्मुहुश्च सद्बुद्ध्या परं तं समचिन्तयत्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">3.1.9</span>
+  <span><span class="deva verse-first">ततोऽस्य ध्यायतः श्वेताः प्रादुर्भूता यशस्विनः । कुमाराः परविज्ञानपरब्रह्मस्वरूपिणः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">3.1.10</span>
+  <span><span class="deva verse-first">सुनन्दो नन्दनश्चैव विश्वनन्दोपनन्दनौ । शिष्यास्तस्य महात्मानो यैस्तद्ब्रह्म समावृतम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">3.1.11</span>
+  <span><span class="deva verse-first">सद्योजातश्च वै शम्भुर्ददौ ज्ञानं च वेधसे । सर्गशक्तिमपि प्रीत्या प्रसन्नः परमेश्वरः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">3.1.12</span>
+  <span><span class="deva verse-first">ततो विंशतिमः कल्पो रक्तो नाम प्रकीर्तितः । ब्रह्मा यत्र महातेजा रक्तवर्णमधारयत्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">3.1.13</span>
+  <span><span class="deva verse-first">ध्यायतः पुत्रकामस्य प्रादुर्भूतो विधेः सुतः । रक्तमाल्याम्बरधरो रक्ताक्षो रक्तभूषणः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">3.1.14</span>
+  <span><span class="deva verse-first">स तं दृष्ट्वा महात्मानं कुमारं ध्यानमाश्रितः । वामदेवं शिवं ज्ञात्वा प्रणनाम कृताञ्जलिः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">3.1.15</span>
+  <span><span class="deva verse-first">ततस्तस्य सुता ह्यासंश्चत्वारो रक्तवाससः । विरजाश्च विवाहश्च विशोको विश्वभावनः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">3.1.16</span>
+  <span><span class="deva verse-first">वामदेवः स वै शम्भुर्ददौ ज्ञानं च वेधसे । सर्गशक्तिमपि प्रीत्या प्रसन्नः परमेश्वरः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">3.1.17</span>
+  <span><span class="deva verse-first">एकविंशतिमः कल्पः पीतवासा इति स्मृतः । ब्रह्मा यत्र महाभागः पीतवासा बभूव ह</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">3.1.18</span>
+  <span><span class="deva verse-first">ध्यायतः पुत्रकामस्य विधेर्जातः कुमारकः । पीतवस्त्रादिकप्रौढो महातेजा महाभुजः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">3.1.19</span>
+  <span><span class="deva verse-first">तं दृष्ट्वा ध्यानसंयुक्तं ज्ञात्वा तत्पुरुषं शिवम् । प्रणनाम ततो बुद्ध्या गायत्रीं शाङ्करीं विधिः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">3.1.20</span>
+  <span><span class="deva verse-first">जपित्वा तु महादेवीं सर्वलोकनमस्कृताम् । प्रसन्नस्तु महादेवो ध्यानयुक्तेन चेतसा</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">3.1.21</span>
+  <span><span class="deva verse-first">ततोऽस्य पार्श्वतो दिव्याः प्रादुर्भूताः कुमारकाः । पीतवस्त्रा हि सकला योगमार्गप्रवर्तकाः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">3.1.22</span>
+  <span><span class="deva verse-first">ततस्तस्मिन्गते कल्पे पीतवर्णे स्वयम्भुवः । पुनरन्यः प्रवृत्तस्तु कल्पो नाम्ना शिवस्तु स</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">3.1.23</span>
+  <span><span class="deva verse-first">एकार्णवे संव्यतीते दिव्यवर्षसहस्रके । स्रष्टुकामः प्रजा ब्रह्मा चिन्तयामास दुःखितः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">3.1.24</span>
+  <span><span class="deva verse-first">ततोऽपश्यन्महातेजाः प्रादुर्भूतं कुमारकम् । कृष्णवर्णं महावीर्यं दीप्यमानं स्वतेजसा</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">3.1.25</span>
+  <span><span class="deva verse-first">धृतकृष्णाम्बरोष्णीषं कृष्णयज्ञोपवीतिनम् । कृष्णेन मौलिनायुक्तं कृष्णस्नानानुलेपनम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">3.1.26</span>
+  <span><span class="deva verse-first">स तं दृष्ट्वा महात्मानमघोरं घोरविक्रमम् । ववन्दे देवदेवेशमद्भुतं कृष्णपिङ्गलम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">3.1.27</span>
+  <span><span class="deva verse-first">अघोरं तु ततो ब्रह्मा ब्रह्मरूपं व्यचिन्तयत् । तुष्टाव वाग्भिरिष्टाभिर्भक्तवत्सलमव्ययम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">3.1.28</span>
+  <span><span class="deva verse-first">अथास्य पार्श्वतः कृष्णाः कृष्णस्नानानुलेपनाः । चत्वारस्तु महात्मानः सम्बभूवुः कुमारकाः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">3.1.29</span>
+  <span><span class="deva verse-first">कृष्ण कृष्णशिखश्चैव कृष्णास्यः कृष्णकण्ठधृक् । इति तेऽव्यक्तनामानः शिवरूपाः सुतेजसः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">3.1.30</span>
+  <span><span class="deva verse-first">एवम्भूता महात्मानो ब्रह्मणः सृष्टिहेतवे । योगं प्रवर्तयामासुर्घोराख्यं महदद्भुतम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">3.1.31</span>
+  <span><span class="deva verse-first">अथान्यो ब्रह्मणः कल्पः प्रावर्तत मुनीश्वराः । विश्वरूप इति ख्यातो नामतः परमाद्भुतः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">3.1.32</span>
+  <span><span class="deva verse-first">ब्रह्मणः पुत्रकामस्य ध्यायतो मनसा शिवम् । प्रादुर्भूता महानादा विश्वरूपा सरस्वती</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">3.1.33</span>
+  <span><span class="deva verse-first">तथाविधः स भगवानीशानः परमेश्वरः । शुद्धस्फटिकसङ्काशः सर्वाभरणभूषितः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">3.1.34</span>
+  <span><span class="deva verse-first">तं दृष्ट्वा प्रणनामासौ ब्रह्मेशानमजं विभुम् । सर्वगं सर्वदं सर्वं सुरूपं रूपवर्जितम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">3.1.35</span>
+  <span><span class="deva verse-first">ईशानोऽपि तथादिश्य सन्मार्गं ब्रह्मणे विभुः । सशक्तिः कल्पयाञ्चक्रे स बालांश्चतुरः शुभान्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">3.1.36</span>
+  <span><span class="deva verse-first">जटी मुण्डी शिखण्डी च अर्धमुण्डश्च जज्ञिरे । योगेनादिश्य सद्धर्मं कृत्वा योगगतिं गताः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">3.1.37</span>
+  <span><span class="deva verse-first">एवं सङ्क्षेपतः प्रोक्तः सद्यादीनां समुद्भवः । सनत्कुमार सर्वज्ञ लोकानां हितकाम्यया</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">3.1.38</span>
+  <span><span class="deva verse-first">अथ तेषां महाप्राज्ञ व्यवहारं यथायथम् । त्रिलोकहितकारं हि सर्वं ब्रह्माण्डसंस्थितम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">3.1.39</span>
+  <span><span class="deva verse-first">ईशानः पुरुषोऽघोरो वामसञ्ज्ञस्तथैव च । ब्रह्मसञ्ज्ञा महेशस्य मूर्तयः पञ्च विश्रुताः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">3.1.40</span>
+  <span><span class="deva verse-first">ईशानः शिवरूपश्च गरीयान्प्रथमः स्मृतः । भोक्तारं प्रकृतेः साक्षात्क्षेत्रज्ञमधितिष्ठति</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">3.1.41</span>
+  <span><span class="deva verse-first">शैवस्तत्पुरुषाख्यश्च स्वरूपो हि द्वितीयकः । गुणाश्रयात्मकं भोग्यं सर्वज्ञमधितिष्ठति</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">3.1.42</span>
+  <span><span class="deva verse-first">धर्माय स्वाङ्गसंयुक्तं बुद्धितत्त्वं पिनाकिनः । अघोराख्यस्वरूपो यस्तिष्ठत्यन्तस्तृतीयकः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">3.1.43</span>
+  <span><span class="deva verse-first">वामदेवाह्वयो रूपश्चतुर्थः शङ्करस्य हि । अहङ्कृतेरधिष्ठानो बहुकार्यकरः सदा</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">3.1.44</span>
+  <span><span class="deva verse-first">ईशानाह्वस्वरूपो हि शङ्करस्येश्वरः सदा । श्रोत्रस्य वचसश्चापि विभोर्व्योम्नस्तथैव च</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">3.1.45</span>
+  <span><span class="deva verse-first">त्वक्पाणिस्पर्शवायूनामीश्वरं रूपमैश्वरम् । पुरुषाख्यं विचारज्ञा मतिमन्तः प्रचक्षते</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">3.1.46</span>
+  <span><span class="deva verse-first">वपुषश्च रसस्यापि रूपस्याग्नेस्तथैव च । अघोराख्यमधिष्ठानं रूपं प्राहुर्मनीषिणः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">3.1.47</span>
+  <span><span class="deva verse-first">रशनायाश्च पायोश्च रसस्यापां तथैव च । ईश्वरं वामदेवाख्यं स्वरूपं शाङ्करं स्मृतम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">3.1.48</span>
+  <span><span class="deva verse-first">घ्राणस्य चैवोपस्थस्य गन्धस्य च भुवस्तथा । सद्योजाताह्वयं रूपमीश्वरं शाङ्करं विदुः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">3.1.49</span>
+  <span><span class="deva verse-first">इमे स्वरूपाः शम्भोर्हि वन्दनीयाः प्रयत्नतः । श्रेयोऽर्थिभिर्नरैर्नित्यं श्रेयसामेकहेतवः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<div class="pagenav"><a href="../../samhita-02-rudra/khanda-05-yuddha/adhyaya-59/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 59 — Vidalotpalavadha</div></a><a class="next" href="../adhyaya-02/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 2 — Eight Forms (Aṣṭamūrti)</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
