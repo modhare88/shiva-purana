@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verse 2.1.15.49 — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Rudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Sṛṣṭi Khaṇḍa</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 15</a><span>&rsaquo;</span><span class="here">Verse 2.1.15.49</span>
+</div>
+<h1><span class="bl-en lang-en">Verse 2.1.15.49</span><span class="bl-mr lang-mr">श्लोक 2.1.15.49</span></h1>
+<p class="meta">Rudra Saṁhitā &middot; Adhyāya 15 &middot; <span class="deva">अध्यायः</span></p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">ब्रह्मा</span> &rarr; <span class="deva">नारदः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Brahmā &rarr; Nārada</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">अनुष्टुभ्</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Anuṣṭubh</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">सनकाद्याः सुता मे हि मानसा ब्रह्मसम्मिताः । महावैराग्यसम्पन्ना अभवन्पञ्च सुव्रताः</div>
+  <div class="verse-iast">sanakādyāḥ sutā me hi mānasā brahmasammitāḥ | mahāvairāgyasampannā abhavanpañca suvratāḥ</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">सनकाद्याः सुता मे हि मानसा ब्रह्म-सम्-मिताः । महान्-वैराग्य-सम्-अप्-अन्ना अभवन्पञ्च सु-व्रताः ॥</div><div class="vig-iast">sanakādyāḥ sutā me hi mānasā brahma-sam-mitāḥ | mahān-vairāgya-sam-ap-annā abhavanpañca su-vratāḥ ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">सनकाद्याः सुता मे हि मानसा ब्रह्म-सम्-मिताः । महान्-वैराग्य-सम्-अप्-अन्ना अभवन्पञ्च सु-व्रताः ॥</div><div class="vig-iast">sanakādyāḥ sutā me hi mānasā brahma-sam-mitāḥ | mahān-vairāgya-sam-ap-annā abhavanpañca su-vratāḥ ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Sanaka and the others were indeed my mind-born sons, equal to Brahma, endowed with great dispassion — five of them, firm in their vows.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सनकादिक हे खरोखर माझे मानस पुत्र होते, ब्रह्मासमान, महावैराग्याने संपन्न — पाच जण, सुव्रतांनी दृढ.</p></div></div>
+</div>
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सनकाद्याः</span>
+    <span class="word-iast">sanakādyāḥ</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, nominative plural; compound (sanaka + ādi)</span></div>
+  <div class="word-form">In this verse: सनकाद्याः</div>
+  <p class="word-meaning lang-en">Sanaka and the others</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सनकादिक</p>
+  <div class="word-usage">
+    <div class="deva">सनकाद्याः मे मानसाः सुताः अभवन् ।</div>
+    <div class="usage-iast">sanakādyāḥ me mānasāḥ sutāḥ abhavan |</div>
+    <div class="usage-meaning lang-en">Sanaka and the others were my mind-born sons.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सनकादिक हे माझे मानस पुत्र होते।</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्</span>
+    <span class="word-iast">sat</span>
+  </div>
+  <div><span class="word-grammar">adjective, instrumental singular</span></div>
+  <div class="word-form">In this verse: सुता</div>
+  <p class="word-meaning lang-en">good, real, existent</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्, चांगले</p>
+  <div class="word-usage">
+    <div class="deva">साधुः सुता जनेन सह गच्छति ।</div>
+    <div class="usage-iast">sādhuḥ sutā janena saha gacchati |</div>
+    <div class="usage-meaning lang-en">A good man goes with a good person.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सज्जन सत् माणसाबरोबर जातो।</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्मद्</span>
+    <span class="word-iast">asmad</span>
+  </div>
+  <div><span class="word-grammar">pronoun, genitive/dative singular</span></div>
+  <div class="word-form">In this verse: मे</div>
+  <p class="word-meaning lang-en">of me, to me, my</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझा, मला</p>
+  <div class="word-usage">
+    <div class="deva">साधुः मे ददाति ।</div>
+    <div class="usage-iast">sādhuḥ me dadāti |</div>
+    <div class="usage-meaning lang-en">A good man gives to of me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सज्जन माझा साठी देतो।</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">indeed, for</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर, कारण</p>
+  <div class="word-usage">
+    <div class="deva">धर्मः हि उत्तमः अस्ति ।</div>
+    <div class="usage-iast">dharmaḥ hi uttamaḥ asti |</div>
+    <div class="usage-meaning lang-en">Dharma indeed is excellent.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्म खरोखर उत्तम आहे।</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मान</span>
+    <span class="word-iast">māna</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, instrumental singular</span></div>
+  <div class="word-form">In this verse: मानसा</div>
+  <p class="word-meaning lang-en">honour, pride</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मान</p>
+  <div class="word-usage">
+    <div class="deva">साधुः मानसा करोति ।</div>
+    <div class="usage-iast">sādhuḥ mānasā karoti |</div>
+    <div class="usage-meaning lang-en">A good man acts with honour.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सज्जन मान वापरून कार्य करतो।</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मसम्मित</span>
+    <span class="word-iast">brahmasammita</span>
+  </div>
+  <div><span class="word-grammar">adjective, nominative plural; compound (brahma + sam + mita)</span></div>
+  <div class="word-form">In this verse: ब्रह्मसम्मिताः</div>
+  <p class="word-meaning lang-en">Brahman and together, completely and measured, moderate, limited</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म आणि एकत्र, पूर्णपणे आणि मोजके, मर्यादित</p>
+  <div class="word-usage">
+    <div class="deva">साधवः ब्रह्मसम्मिताः सन्ति ।</div>
+    <div class="usage-iast">sādhavaḥ brahmasammitāḥ santi |</div>
+    <div class="usage-meaning lang-en">Good men are Brahman and together.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सज्जन ब्रह्म आणि एकत्र आहेत।</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महावैराग्यसम्पन्न</span>
+    <span class="word-iast">mahāvairāgyasampanna</span>
+  </div>
+  <div><span class="word-grammar">neuter noun, nominative singular; compound (mahān + vairāgya + sam + ap + anna)</span></div>
+  <div class="word-form">In this verse: महावैराग्यसम्पन्ना</div>
+  <p class="word-meaning lang-en">great and dispassion, detachment and together, completely and water and food, grain</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महान आणि वैराग्य आणि एकत्र, पूर्णपणे आणि पाणी आणि अन्न</p>
+  <div class="word-usage">
+    <div class="deva">महावैराग्यसम्पन्ना उत्तमम् अस्ति ।</div>
+    <div class="usage-iast">mahāvairāgyasampannā uttamam asti |</div>
+    <div class="usage-meaning lang-en">great and dispassion is excellent.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महान आणि वैराग्य आणि एकत्र उत्तम आहे।</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अभवन्पञ्च</span>
+    <span class="word-iast">abhavanpañca</span>
+  </div>
+  <div><span class="word-grammar">verb, imperfect, 3rd person plural + numeral; sandhi-joined (abhavan + pañca)</span></div>
+  <div class="word-form">In this verse: अभवन्पञ्च</div>
+  <p class="word-meaning lang-en">there were five</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाच होते</p>
+  <div class="word-usage">
+    <div class="deva">ते पञ्च अभवन् सुव्रताः ।</div>
+    <div class="usage-iast">te pañca abhavan suvratāḥ |</div>
+    <div class="usage-meaning lang-en">Those five were firm in their vows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते पाच जण सुव्रतांनी दृढ होते।</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुव्रत</span>
+    <span class="word-iast">suvrata</span>
+  </div>
+  <div><span class="word-grammar">neuter noun, nominative plural; compound (su + vrata)</span></div>
+  <div class="word-form">In this verse: सुव्रताः</div>
+  <p class="word-meaning lang-en">good, well, very and a vow, an observance</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सु, चांगले आणि व्रत</p>
+  <div class="word-usage">
+    <div class="deva">सुव्रताः उत्तमानि सन्ति ।</div>
+    <div class="usage-iast">suvratāḥ uttamāni santi |</div>
+    <div class="usage-meaning lang-en">good are excellent.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सु उत्तम आहेत।</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The first sons of the creator are born of mind, not body, and their defining gift is dispassion — the very quality that will make them refuse the work of creation. The Purāṇa presents an irony at the heart of the story: the finest products of creation are those who will not create. Detachment, it suggests, is a higher fruit than productivity, and the sons who say no are honoured, not condemned.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>निर्मात्याचे पहिले पुत्र शरीराने नव्हे, तर मनाने जन्मलेले आहेत, आणि त्यांची परिभाषित देणगी म्हणजे वैराग्य — तीच गुणवत्ता जी त्यांना सृष्टीचे कार्य नाकारायला लावेल. पुराण कथेच्या हृदयातील विडंबना मांडते: सृष्टीची सर्वोत्तम फळे तीच आहेत जी निर्माण करणार नाहीत. वैराग्य, असे ते सुचवते, हे उत्पादकतेपेक्षा उच्च फळ आहे, आणि नकार देणारे पुत्र निंदले जात नाहीत, तर सन्मानित होतात.</p></div>
+
+
+<div class="pagenav"><a href="verse-48.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 2.1.15.48</div></a><a class="next" href="verse-50.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 2.1.15.50</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
