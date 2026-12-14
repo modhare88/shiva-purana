@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 6 — Nandikeśa Avatāra — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Śatarudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 6 — Nandikeśa Avatāra</a><span>&rsaquo;</span><span class="here">Adhyāya 6 — Nandikeśa Avatāra</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 6 — Nandikeśa Avatāra</span><span class="bl-mr lang-mr">षष्ठोऽध्यायः — नन्दिकेशावतारवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">षष्ठोऽध्यायः — नन्दिकेशावतारवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Sanatkumāra asks Nandīśvara how he attained Śiva; Nandī tells of his father Śilāda&#x27;s penance, the birth of Nandī, and the prophecy of his short life</span><span class="bl-mr lang-mr">सनत्कुमार नंदीश्वराला विचारतात की त्यांना शिव कसे प्राप्त झाले; नंदी आपल्या पिता शिलादांचे तप, नंदीचा जन्म आणि त्यांच्या अल्पायुष्याची भविष्यवाणी सांगतात</span> &middot; <span class="bl-en lang-en">62 verses</span><span class="bl-mr lang-mr">62 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The sixth chapter turns from the long list of avatāras to a single birth told at length: how Nandī, the narrator of this saṁhitā, was himself born. His father Śilāda wanted a son who would not be born of a womb and would not die; Indra could not give such a son, and sent him to Śiva. Śilāda&#x27;s penance is told in terrible detail — a thousand divine years, his body eaten away until only bone remained — and Śiva&#x27;s answer is a son who is himself: Nandī, born from the ploughed sacrificial yard, greeted by gods and flower-showers, who at seven hears that he will die young, and answers his weeping father with a promise — not by austerity or knowledge, but by worship of Mahādeva, he will conquer death.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सहावा अध्याय अवतारांच्या लांब यादीपासून एकाच जन्माकडे वळतो, विस्ताराने सांगितलेला: या संहितेचा वक्ता नंदी स्वतः कसा जन्मला. त्यांचे पिता शिलादांना योनीतून न जन्मलेला आणि मरणार नाही असा पुत्र हवा होता; इंद्र असा पुत्र देऊ शकले नाहीत, आणि त्यांनी त्यांना शिवाकडे पाठवले. शिलादांचे तप भयंकर तपशिलाने सांगितले आहे — हजार दिव्य वर्षे, केवळ हाडे शिल्लक राहेपर्यंत शरीर खाल्ले गेलेले — आणि शिवांचे उत्तर म्हणजे स्वतःच पुत्र: नंदी, नांगरलेल्या यज्ञांगणातून जन्मलेला, देव आणि पुष्पवृष्टीने स्वागत केलेला, जो सातव्या वर्षी ऐकतो की तो तरुण मरणार, आणि रडणाऱ्या पित्याला वचन देऊन उत्तर देतो — तपाने किंवा विद्येने नाही, तर महादेवाच्या भजनाने, तो मृत्यूला जिंकील.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. The chapter is preceded in the ITRANS text by an unnumbered rubric, atha nandīśvarāvatāram āha (&#x27;now he tells of Nandīśvara&#x27;s avatāra&#x27;), which is not verse text and is not counted among the 62 verses. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Sanatkumāra&#x27;s question: how Nandī attained Śiva</span><span class="bl-mr lang-mr">सनत्कुमाराचा प्रश्न: नंदींना शिव कसे प्राप्त झाले</span></li><li><span class="bl-en lang-en">Śilāda&#x27;s desire for a deathless, womb-less son</span><span class="bl-mr lang-mr">शिलादांची इच्छा: मृत्युहीन, अयोनिज पुत्र</span></li><li><span class="bl-en lang-en">Indra&#x27;s refusal and his counsel to worship Śiva</span><span class="bl-mr lang-mr">इंद्राचा नकार आणि शिवाची आराधना करण्याचा सल्ला</span></li><li><span class="bl-en lang-en">Śilāda&#x27;s thousand-year penance, body wasted to bone</span><span class="bl-mr lang-mr">शिलादांचे हजार वर्षांचे तप, शरीर हाडांपर्यंत झिजलेले</span></li><li><span class="bl-en lang-en">Śiva&#x27;s promise: &#x27;I shall be your son, Nandī&#x27;</span><span class="bl-mr lang-mr">शिवांचे वचन: &#x27;मी तुझा पुत्र होईन, नंदी&#x27;</span></li><li><span class="bl-en lang-en">Nandī&#x27;s miraculous birth from the ploughed yard</span><span class="bl-mr lang-mr">नांगरलेल्या यज्ञांगणातून नंदीचा चमत्कारिक जन्म</span></li><li><span class="bl-en lang-en">The prophecy of Nandī&#x27;s short life and his promise to conquer death</span><span class="bl-mr lang-mr">नंदीच्या अल्पायुष्याची भविष्यवाणी आणि मृत्यू जिंकण्याचे त्यांचे वचन</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 61 verses</a></li><li><a href="verse-39.html"><span class="deva">जगती</span> &middot; Jagatī &mdash; 12 × 4 &middot; 1 verse</a></li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">3.6.1</span>
+  <span><span class="deva verse-first">भवान्कथमनुप्राप्तो महादेवांशजः शिवम् । श्रोतुमिच्छामि तत्सर्वं वक्तुमर्हसि मे प्रभो</span><span class="verse-spk">सनत्कुमारः &rarr; नन्दीश्वरः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">3.6.2</span>
+  <span><span class="deva verse-first">सनत्कुमार सर्वज्ञ सावधानतया शृणु । यथाऽहं च शिवं प्राप्तो महादेवांशजो मुने</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">3.6.3</span>
+  <span><span class="deva verse-first">प्रजाकामः शिलादोऽभूदुक्तः पितृभिरादरात् । तदुद्धर्तुमना भक्त्या समुद्धारमभीप्सुभिः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">3.6.4</span>
+  <span><span class="deva verse-first">अधोदृष्टिः सुधर्मात्मा शिलादो नाम वीर्यवान् । तस्यासीन्मुनिकैर्वृत्तिः शिवलोके च सोऽगमत्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">3.6.5</span>
+  <span><span class="deva verse-first">शक्रमुद्दिश्य स मुनिस्तपस्तेपे सुदुःसहम् । निश्चलात्मा शिलादाख्यो बहुकालं दृढव्रतः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">3.6.6</span>
+  <span><span class="deva verse-first">तपतस्तस्य तपसा सन्तुष्टोऽभूच्छतक्रतुः । जगाम च वरं दातुं सर्वदेवप्रभुस्तदा</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">3.6.7</span>
+  <span><span class="deva verse-first">शिलादमाह सुप्रीत्या शक्रस्तुष्टोऽस्मि तेऽनघ । तेन त्वं मुनिशार्दूल वरयस्व वरानिति</span><span class="verse-spk">शक्रः &rarr; शिलादः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">3.6.8</span>
+  <span><span class="deva verse-first">ततः प्रणम्य देवेशं स्तुत्वा स्तुतिभिरादरात् । शिलादो मुनिशार्दूलस्तमाह सुकृताञ्जलिः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">3.6.9</span>
+  <span><span class="deva verse-first">शतक्रतो सुरेशान सन्तुष्टो यदि मे प्रभो । अयोनिजं मृत्युहीनं पुत्रमिच्छामि सुव्रतम्</span><span class="verse-spk">शिलादः &rarr; शक्रः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">3.6.10</span>
+  <span><span class="deva verse-first">पुत्रं दास्यामि पुत्रार्थिन्योनिजं मृत्युसंयुतम् । अन्यथा ते न दास्यामि मृत्युहीना न सन्ति वै</span><span class="verse-spk">शक्रः &rarr; शिलादः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">3.6.11</span>
+  <span><span class="deva verse-first">न दास्यामि सुतं तेऽहं मृत्युहीनमयोनिजम् । हरिर्विधिश्च भगवान्किमुतान्यो महामुने</span><span class="verse-spk">शक्रः &rarr; शिलादः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">3.6.12</span>
+  <span><span class="deva verse-first">तावपि त्रिपुरार्यङ्गसम्भवौ मरणान्वितौ । तयोरप्यायुषां मानं कथितं निगमे पृथक्</span><span class="verse-spk">शक्रः &rarr; शिलादः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">3.6.13</span>
+  <span><span class="deva verse-first">तस्मादयोनिजे पुत्रे मृत्युहीने प्रयत्नतः । परित्यजाशां विप्रेन्द्र गृहाणात्मक्षमं सुतम्</span><span class="verse-spk">शक्रः &rarr; शिलादः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">3.6.14</span>
+  <span><span class="deva verse-first">किन्तु देवेश्वरो रुद्रः प्रसीदति महेश्वरः । सुदुर्लभो मृत्युहीनस्तव पुत्रो ह्ययोनिजः</span><span class="verse-spk">शक्रः &rarr; शिलादः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">3.6.15</span>
+  <span><span class="deva verse-first">अहं च विष्णुर्भगवान् द्रुहिणश्च महामुने । अयोनिजं मृत्युहीनं पुत्रं दातुं न शक्नुमः</span><span class="verse-spk">शक्रः &rarr; शिलादः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">3.6.16</span>
+  <span><span class="deva verse-first">आराधय महादेवं तत्पुत्रविनिकाम्यया । सर्वेश्वरो महाशक्तः स ते पुत्रं प्रदास्यति</span><span class="verse-spk">शक्रः &rarr; शिलादः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">3.6.17</span>
+  <span><span class="deva verse-first">एवं व्याहृत्य विप्रेन्द्रमनुगृह्य च तं घृणी । देवैर्वृतः सुरेशानः स्वलोकं समगान्मुने</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">3.6.18</span>
+  <span><span class="deva verse-first">गते तस्मिंश्च वरदे सहस्राक्षे शिलाशनः । आराधयन्महादेवं तपसाऽतोषयद्भवम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">3.6.19</span>
+  <span><span class="deva verse-first">अथ तस्यैवमनिशं तत्परस्य द्विजस्य वै । दिव्यं वर्षसहस्रं तु गतं क्षणमिवाद्भुतम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">3.6.20</span>
+  <span><span class="deva verse-first">वल्मीकेन वृताङ्गश्च लक्षकोटगणैर्मुनिः । वज्रसूचीमुखैश्चान्यै रक्तभुग्भिश्च सर्वतः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">3.6.21</span>
+  <span><span class="deva verse-first">निर्मांसरुधिरत्वग्वै बिले तस्मिन्नवस्थितः । अस्थिशेषोऽभवत्पश्चाच्छिलादो मुनिसत्तमः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">3.6.22</span>
+  <span><span class="deva verse-first">तुष्टः प्रभुस्तदा तस्मै दर्शयामास स्वां तनुम् । दिव्यां दिव्यगुणैर्युक्तामलभ्यां वामबुद्धिभिः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">3.6.23</span>
+  <span><span class="deva verse-first">दिव्यवर्षसहस्रेण तप्यमानाय शूलधृक् । सर्वदेवाधिपस्तस्मै वरदोऽस्मीत्यभाषत</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">3.6.24</span>
+  <span><span class="deva verse-first">महासमाधिसंलीनः स शिलादो महामुनिः । नाशृणोत्तद्गिरं शम्भोर्भक्त्यधीनतरस्य वै</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">3.6.25</span>
+  <span><span class="deva verse-first">यदा स्पृष्टो मुनिस्तेन करेण त्रिपुरारिणा । तदैव मुनिशार्दूल उत्ससर्ज तपःक्रमम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">3.6.26</span>
+  <span><span class="deva verse-first">अथोन्मील्य मुनिर्नेत्रे सोमं शम्भुं विलोकयन् । द्रुतं प्रणम्य समुदा पादयोर्न्यपतन्मुने</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">3.6.27</span>
+  <span><span class="deva verse-first">हर्षगद्गदया वाचा नतस्कन्धः कृताञ्जलिः । प्रसन्नात्मा शिलादः स तुष्टाव परमेश्वरम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">3.6.28</span>
+  <span><span class="deva verse-first">ततः प्रसन्नो भगवान्देवदेवस्त्रिलोचनः । वरदोऽस्मीति तं प्राह शिलादं मुनिपुङ्गवम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">3.6.29</span>
+  <span><span class="deva verse-first">तपसानेन किं कार्यं भवते हि महामते । ददामि पुत्रं सर्वज्ञं सर्वशास्त्रार्थपारगम्</span><span class="verse-spk">शिवः &rarr; शिलादः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">3.6.30</span>
+  <span><span class="deva verse-first">ततः प्रणम्य देवेशं तच्छ्रुत्वा च शिलाशनः । हर्षगद्गदया वाचोवाच सोमविभूषणम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">3.6.31</span>
+  <span><span class="deva verse-first">महेश यदि तुष्टोऽसि यदि वा वरदश्च मे । इच्छामि त्वत्समं पुत्रं मृत्युहीनमयोनिजम्</span><span class="verse-spk">शिलादः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">3.6.32</span>
+  <span><span class="deva verse-first">एवमुक्तस्ततो देवस्त्र्यम्बकस्तेन शङ्करः । प्रत्युवाच प्रसन्नात्मा शिलादं मुनिसत्तमम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">3.6.33</span>
+  <span><span class="deva verse-first">पूर्वमाराधितो विप्र ब्रह्मणाऽहं तपोधन । तपसा चावतारार्थं मुनिभिश्च सुरोत्तमैः</span><span class="verse-spk">शिवः &rarr; शिलादः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">3.6.34</span>
+  <span><span class="deva verse-first">तव पुत्रो भविष्यामि नन्दी नाम्ना त्वयोनिजः । पिता भविष्यसि मम पितुर्वै जगतां मुने</span><span class="verse-spk">शिवः &rarr; शिलादः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">3.6.35</span>
+  <span><span class="deva verse-first">एवमुक्त्वा मुनिं प्रेक्ष्य प्रणिपत्यास्थितं घृणी । सोमस्तूर्णं तमादिश्य तत्रैवान्तर्दधे हरः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">3.6.36</span>
+  <span><span class="deva verse-first">गते तस्मिन्महादेवे स शिलादो महामुनिः । स्वमाश्रममुपागम्य ऋषिभ्योऽकथयत्ततः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">3.6.37</span>
+  <span><span class="deva verse-first">कियता चैव कालेन तदासौ जनकः स मे । यज्ञाङ्गणं चकर्षाशु यज्ञार्थं यज्ञवित्तमः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">3.6.38</span>
+  <span><span class="deva verse-first">ततः क्षणादहं शम्भोस्तनुजस्तस्य चाज्ञया । स जातः पूर्वमेवाहं युगान्ताग्निसमप्रभः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">3.6.39</span>
+  <span><span class="deva verse-first">अवर्षंस्तदा पुष्करावर्तकाद्या जगुः खेचराः किन्नराः सिद्धसाध्याः । शिलादात्मजत्वं गते मय्यृषीन्द्राः समन्ताच्च वृष्टिं व्यधुः कौसुमीं ते</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">3.6.40</span>
+  <span><span class="deva verse-first">अथ ब्रह्मादयो देवा देवपत्न्यश्च सर्वशः । तत्राजग्मुश्च सुप्रीत्या हरिश्चैव शिवोऽम्बिका</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">3.6.41</span>
+  <span><span class="deva verse-first">तदोत्सवो महानासीन्ननृतुश्चाप्सरोगणाः । आदृत्य मां तथालिङ्ग्य तुष्टुवुर्हर्षिताश्च ते</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">3.6.42</span>
+  <span><span class="deva verse-first">सुप्रशस्य शिलादं तं स्तुत्वा च सुस्तवैः शिवौ । सर्वे जग्मुश्च धामानि शिवावप्यखिलेश्वरौ</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">3.6.43</span>
+  <span><span class="deva verse-first">शिलादोऽपि च मां दृष्ट्वा कालसूर्यानलप्रभम् । त्र्यक्षं चतुर्भुजं बालं जटामुकुटधारिणम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">3.6.44</span>
+  <span><span class="deva verse-first">त्रिशूलाद्यायुधं दीप्तं सर्वथा रुद्ररूपिणम् । महानन्दभरः प्रीत्या प्रणम्यं प्रणनाम च</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">3.6.45</span>
+  <span><span class="deva verse-first">त्वयाहं नन्दितो यस्मान्नन्दी नाम्ना सुरेश्वर । तस्मात्त्वां देवमानन्दं नमामि जगदीश्वरम्</span><span class="verse-spk">शिलादः &rarr; नन्दीश्वरः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">3.6.46</span>
+  <span><span class="deva verse-first">मया सह पिता हृष्टः सुप्रणम्य महेश्वरम् । उटजं स्वं जगामाशु निधिं लब्ध्वेव निर्धनः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">3.6.47</span>
+  <span><span class="deva verse-first">यदा गतोऽहमुटजं शिलादस्य महामुने । तदाहं तादृशं रूपं त्यक्त्वा मानुष्यमास्थितः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">3.6.48</span>
+  <span><span class="deva verse-first">मानुष्यमास्थितं दृष्ट्वा पिता मे लोकपूजितः । विललापातिदुःखार्त्तः स्वजनैश्च समावृतः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">3.6.49</span>
+  <span><span class="deva verse-first">जातकर्मादिकान्येव सर्वाण्यपि चकार मे । शालङ्कायनपुत्रो वै शिलादः पुत्रवत्सलः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">3.6.50</span>
+  <span><span class="deva verse-first">वेदानध्यापयामास साङ्गोपाङ्गानशेषतः । शास्त्राण्यन्यान्यपि तथा पञ्चवर्षे पिता च माम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">3.6.51</span>
+  <span><span class="deva verse-first">सम्पूर्णे सप्तमे वर्षे मित्रावरुणसञ्ज्ञकौ । मुनी तस्याश्रमं प्राप्तौ द्रष्टुं मां चाज्ञया विभोः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">3.6.52</span>
+  <span><span class="deva verse-first">सत्कृतौ मुनिना तेन सूपविष्टो महामुनी । ऊचतुश्च महात्मानौ मां निरीक्ष्य मुहुर्मुहुः</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">3.6.53</span>
+  <span><span class="deva verse-first">तात नन्दी तवाल्पायुः सर्वशास्त्रार्थपारगः । न दृष्टमेव चापश्यं ह्यायुर्वर्षादतः परम्</span><span class="verse-spk">मित्रावरुणौ &rarr; नन्दीश्वरः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">3.6.54</span>
+  <span><span class="deva verse-first">विप्रयोरित्युक्तवतोः शिलादः पुत्रवत्सलः । तमालिङ्ग्य च दुःखार्तो रुरोदातीव विस्वरम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">3.6.55</span>
+  <span><span class="deva verse-first">मृतवत्पतितं दृष्ट्वा पितरं च पितामहम् । प्रत्यवोचत्प्रसन्नात्मा स्मृत्वा शिवपदाम्बुजम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">3.6.56</span>
+  <span><span class="deva verse-first">केन त्वं तात दुःखेन वेपमानश्च रोदिषि । दुःखं ते कुत उत्पन्नं ज्ञातुमिच्छामि तत्त्वतः</span><span class="verse-spk">नन्दीश्वरः &rarr; शिलादः</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">3.6.57</span>
+  <span><span class="deva verse-first">तवाल्पमृत्युदुःखेन दुःखितोऽतीव पुत्रक । को मे दुःखं हरतु वै शरणं तं प्रयामि हि</span><span class="verse-spk">शिलादः &rarr; नन्दीश्वरः</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">3.6.58</span>
+  <span><span class="deva verse-first">देवो वा दानवो वापि यमः कालोऽथवापि हि । ऋध्येयुर्यद्यपि ह्येते मामन्येऽपि जनास्तथा</span><span class="verse-spk">नन्दीश्वरः &rarr; शिलादः</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">3.6.59</span>
+  <span><span class="deva verse-first">अथापि चाल्पमृत्युर्मे न भविष्यति मा तुदः । सत्यं ब्रवीमि जनक शपथं ते करोम्यहम्</span><span class="verse-spk">नन्दीश्वरः &rarr; शिलादः</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num">3.6.60</span>
+  <span><span class="deva verse-first">किं तपः किं परिज्ञानं को योगश्च प्रभुश्च ते । येन त्वं दारुणं दुःखं वञ्चयिष्यसि पुत्र मे</span><span class="verse-spk">शिलादः &rarr; नन्दीश्वरः</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num">3.6.61</span>
+  <span><span class="deva verse-first">न तात तपसा मृत्युं वञ्चयिष्ये न विद्यया । महादेवस्य भजनान्मृत्युं जेष्यामि नान्यथा</span><span class="verse-spk">नन्दीश्वरः &rarr; शिलादः</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num">3.6.62</span>
+  <span><span class="deva verse-first">इत्युक्त्वाहं पितुः पादौ प्रणम्य शिरसा मुने । प्रदक्षिणीकृत्य च तमगच्छं वनमुत्तमम्</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-05/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 5 — Nineteen Avatāras</div></a><a class="next" href="../adhyaya-07/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 7 — Nandikeśvara: Incarnation, Consecration, Marriage</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 4 — Ṛṣabha-caritra — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Śatarudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 4 — Ṛṣabha-caritra</a><span>&rsaquo;</span><span class="here">Adhyāya 4 — Ṛṣabha-caritra</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 4 — Ṛṣabha-caritra</span><span class="bl-mr lang-mr">चतुर्थोऽध्यायः — ऋषभचरित्रवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">चतुर्थोऽध्यायः — ऋषभचरित्रवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Śiva tells Brahmā of his nine avatāras in the successive Dvāpara ages, each with four disciples who strengthen the path of renunciation, ending with Ṛṣabha, who restores the dead prince Bhadrāyu to life</span><span class="bl-mr lang-mr">शिव ब्रह्मदेवांना क्रमशः द्वापर युगांतील आपल्या नऊ अवतारांबद्दल सांगतात, प्रत्येकासोबत निवृत्तिमार्ग दृढ करणारे चार शिष्य, शेवटी ऋषभ जे मृत राजकुमार भद्रायूला पुन्हा जिवंत करतात</span> &middot; <span class="bl-en lang-en">48 verses</span><span class="bl-mr lang-mr">48 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The fourth chapter is a prophecy of nine avatāras, one for each Dvāpara age, each announced by the Vyāsa of that age and each attended by four disciples. The pattern is the same every time — Śiva comes, teaches, and lifts his knowers to his city — and it culminates in the ninth avatāra, Ṛṣabha, whose story is told at length: the dead prince brought back to life, taught rājayoga, and armed with divine weapons. The chapter shows the avatāra not as a single event but as a rhythm of history, returning age after age to keep the path of renunciation alive.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चौथा अध्याय नऊ अवतारांची भविष्यवाणी आहे, प्रत्येक द्वापर युगासाठी एक, प्रत्येकाची घोषणा त्या युगाच्या व्यासाकडून आणि प्रत्येकासोबत चार शिष्य. नमुना प्रत्येक वेळी तोच आहे — शिव येतात, शिकवतात, आणि जाणणाऱ्यांना आपल्या नगरीस नेतात — आणि तो नवव्या अवतारात, ऋषभात, शिखराला पोहोचतो, ज्यांची कथा विस्ताराने सांगितली आहे: मृत राजकुमार पुन्हा जिवंत, राजयोग शिकवलेला, आणि दिव्य शस्त्रांनी सज्ज. अवतार ही एकच घटना नसून इतिहासाची लय आहे, हे अध्याय दाखवतो — युगायुगांनी परत येणारा, निवृत्तिमार्ग जिवंत ठेवणारा.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. The colophon of this chapter as printed in the ITRANS text reads &#x27;śatarudrasaṁhitāyām&#x27; in a fused, variant spelling (&#x27;saṁhitāyāmR̥ṣabhacharitra...&#x27;) — a transcription slip, kept as printed in the source record and not emended here. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">The nine Dvāpara avatāras of Śiva</span><span class="bl-mr lang-mr">शिवाचे नऊ द्वापर अवतार</span></li><li><span class="bl-en lang-en">Śveta, Sutāra, Damana, Suhotra, Kaṅka, Lokākṣi, Jaigīṣavya, Dadhivāhana, Ṛṣabha</span><span class="bl-mr lang-mr">श्वेत, सुतार, दमन, सुहोत्र, कंक, लोकाक्षि, जैगीषव्य, दधिवाहन, ऋषभ</span></li><li><span class="bl-en lang-en">Four disciples in each avatāra</span><span class="bl-mr lang-mr">प्रत्येक अवतारात चार शिष्य</span></li><li><span class="bl-en lang-en">The path of renunciation kept alive age after age</span><span class="bl-mr lang-mr">निवृत्तिमार्ग युगायुगांनी जिवंत ठेवलेला</span></li><li><span class="bl-en lang-en">Śiva seen only through meditation, not through gifts or rites</span><span class="bl-mr lang-mr">शिव केवळ ध्यानाने दिसतात, दान किंवा कर्मकांडांनी नाही</span></li><li><span class="bl-en lang-en">Bhadrāyu restored from death; rājayoga, divine weapons, elephant-strength</span><span class="bl-mr lang-mr">भद्रायू मृत्यूपासून परत; राजयोग, दिव्य शस्त्रे, हत्तींचे बळ</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 47 verses</a></li><li>Held &mdash; no pill yet &middot; 1 verse</li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">3.4.1</span>
+  <span><span class="deva verse-first">सनत्कुमार सर्वज्ञ चरितं शाङ्करं मुदा । रुद्रेण कथितं प्रीत्या ब्रह्मणे सुखदं सदा</span><span class="verse-spk">नन्दीश्वरः &rarr; सनत्कुमारः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">3.4.2</span>
+  <span><span class="deva verse-first">सप्तमे चैव वाराहे कल्पे मन्वन्तराभिधे । कल्पेश्वरोऽथ भगवान्सर्वलोकप्रकाशनः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">3.4.3</span>
+  <span><span class="deva verse-first">मनोर्वैवस्वतस्यैव ते प्रपुत्रो भविष्यति । तदा चतुर्युगाश्चैव तस्मिन्मन्वन्तरे विधे</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">3.4.4</span>
+  <span><span class="deva verse-first">अनुग्रहार्थं लोकानां ब्राह्मणानां हिताय च । उत्पत्स्यामि विधे ब्रह्मन्द्वापराख्ययुगान्तिके</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">3.4.5</span>
+  <span><span class="deva verse-first">युगप्रवृत्त्या च तदा तस्मिंश्च प्रथमे युगे । द्वापरे प्रथमे ब्रह्मन्यदा व्यासः स्वयम्प्रभुः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">3.4.6</span>
+  <span><span class="deva verse-first">तदाहं ब्राह्मणार्थाय कलौ तस्मिन्युगान्तिके । भविष्यामि शिवायुक्तः श्वेतो नाम महामुनिः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">3.4.7</span>
+  <span><span class="deva verse-first">हिमवच्छिखरे रम्ये छागले पर्वतोत्तमे । तदा शिष्याः शिखायुक्ता भविष्यन्ति विधे मम</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">3.4.8</span>
+  <span><span class="deva verse-first">श्वेतः श्वेतशिखश्चैव श्वेताश्वः श्वेतलोहितः । चत्वारो ध्यानयोगात्ते गमिष्यन्ति पुरं मम</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">3.4.9</span>
+  <span><span class="deva verse-first">ततो भक्ता भविष्यन्ति ज्ञात्वा मां तत्त्वतोऽव्ययम् । जन्ममृत्युजराहीनाः परब्रह्मसमाधयः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">3.4.10</span>
+  <span><span class="deva verse-first">द्रष्टुं शक्यो नरैर्नाहमृते ध्यानात्पितामह । दानधर्मादिभिर्वत्स साधनैः कर्महेतुभिः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">3.4.11</span>
+  <span><span class="deva verse-first">द्वितीये द्वापरे व्यासः सत्यो नाम प्रजापतिः । यदा तदा भविष्यामि सुतारो नामतः कलौ</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">3.4.12</span>
+  <span><span class="deva verse-first">तत्रापि मे भविष्यन्ति शिष्या वेदविदो द्विजाः । दुन्दुभिः शतरूपश्च हृषीकः केतुमांस्तथा</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">3.4.13</span>
+  <span><span class="deva verse-first">चत्वारो ध्यानयोगात्ते गमिष्यन्ति पुरं मम । ततो मुक्ता भविष्यन्ति ज्ञात्वा मां तत्त्वतोऽव्ययम्</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">3.4.14</span>
+  <span><span class="deva verse-first">तृतीये द्वापरे चैव यदा व्यासस्तु भार्गवः । तदाप्यहं भविष्यामि दमनस्तु युगान्तिके</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">3.4.15</span>
+  <span><span class="deva verse-first">तत्रापि च भविष्यन्ति चत्वारो मम पुत्रकाः । विशोकश्च विशेषश्च विपापः पापनाशनः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">3.4.16</span>
+  <span><span class="deva verse-first">शिष्यैः साहायं व्यासस्य करिष्ये चतुरानन । निवृत्तिमार्गं सुदृढं वर्त्तयिष्ये कलाविह</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">3.4.17</span>
+  <span><span class="deva verse-first">चतुर्थे द्वापरे चैव यदा व्यासोंऽगिरा स्मृतः । तदाप्यहं भविष्यामि सुहोत्रो नाम नामतः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">3.4.18</span>
+  <span><span class="deva verse-first">तत्रापि मम ते पुत्राश्चत्वारो योगसाधकाः । भविष्यन्ति महात्मानस्तन्नामानि ब्रुवे विधे</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">3.4.19</span>
+  <span><span class="deva verse-first">सुमुखो दुर्मुखश्चैव दुर्दमो दुरतिक्रमः । शिष्यैः साहायं व्यासस्य करिष्येऽहं तदा विधे</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">3.4.20</span>
+  <span><span class="deva verse-first">पञ्चमे द्वापरे चैव व्यासस्तु सविता स्मृतः । तदा योगी भविष्यामि कङ्को नाम महातपाः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">3.4.21</span>
+  <span><span class="deva verse-first">तत्रापि मम ते पुत्राश्चत्वारो योगसाधकाः । भविष्यन्ति महात्मानस्तन्नामानि शृणुष्व मे</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">3.4.22</span>
+  <span><span class="deva verse-first">सनकः सनातनश्चैव प्रभुर्यश्च सनन्दनः । विभुः सनत्कुमारश्च निर्मलो निरहङ्कृतिः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">3.4.23</span>
+  <span><span class="deva verse-first">तत्रापि कङ्कनामाहं साहाय्यं सवितुर्विधे । व्यासस्य हि करिष्यामि निवृत्तिपथवर्द्धकः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">3.4.24</span>
+  <span><span class="deva verse-first">परिवर्त्ते पुनः षष्ठे द्वापरे लोककारकः । कर्ता वेदविभागस्य मृत्युर्व्यासो भविष्यति</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">3.4.25</span>
+  <span><span class="deva verse-first">तदाऽप्यहं भविष्यामि लोकाक्षिर्नाम नामतः । व्यासस्य सुसहायार्थं निवृत्तिपथवर्द्धनः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">3.4.26</span>
+  <span><span class="deva verse-first">तत्रापि शिष्याश्चत्वारो भविष्यन्ति दृढव्रताः । सुधामा विरजाश्चैव सञ्जयो विजयस्तथा</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">3.4.27</span>
+  <span><span class="deva verse-first">सप्तमे परिवर्त्ते तु यदा व्यासः शतक्रतुः । तदाप्यहं भविष्यामि जैगीषव्यो विभुर्विधे</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">3.4.28</span>
+  <span><span class="deva verse-first">योगं सन्द्रढयिष्यामि महायोगविचक्षणः । काश्यां गुहान्तरे संस्थो दिव्यदेशे कुशास्तरिः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">3.4.29</span>
+  <span><span class="deva verse-first">साहाय्यं च करिष्यामि व्यासस्य हि शतक्रतोः । उद्धरिष्यामि भक्तांश्च संसारभयतो विधे</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">3.4.30</span>
+  <span><span class="deva verse-first">तत्रापि मम चत्वारो भविष्यन्ति सुता युगे । सारस्वतश्च योगीशो मेघवाहः सुवाहनः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">3.4.31</span>
+  <span><span class="deva verse-first">अष्टमे परिवर्त्ते हि वसिष्ठो मुनिसत्तमः । कर्त्ता वेदविभागस्य वेदव्यासो भविष्यति</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">3.4.32</span>
+  <span><span class="deva verse-first">तत्राप्यहं भविष्यामि नामतो दधिवाहनः । व्यासस्य हि करिष्यामि साहाय्यं योगवित्तम</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">3.4.33</span>
+  <span><span class="deva verse-first">कपिलश्चासुरिः पञ्चशिखः शाल्वलपूर्वकः । चत्वारो योगिनः पुत्रा भविष्यन्ति समा मम</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">3.4.34</span>
+  <span><span class="deva verse-first">नवमे परिवर्त्ते तु तस्मिन्नेव युगे विधे । भविष्यति मुनिश्रेष्ठो व्यासः सारस्वताह्वयः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">3.4.35</span>
+  <span><span class="deva verse-first">व्यासस्य ध्यायतस्तस्य निवृत्तिपथवृद्धये । तदाप्यहं भविष्यामि ऋषभो नामतः स्मृतः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">3.4.36</span>
+  <span><span class="deva verse-first">पराशरश्च गर्गश्च भार्गवो गिरिशस्तथा । चत्वारस्तत्र शिष्या मे भविष्यन्ति सुयोगिनः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">3.4.37</span>
+  <span><span class="deva verse-first">तैः साकं द्रढयिष्यामि योगमार्गं प्रजापते । करिष्यामि सहायं वै वेदव्यासस्य सन्मुने</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">3.4.38</span>
+  <span><span class="deva verse-first">तेन रूपेण भक्तानां बहूनां दुःखिनां विधे । उद्धारं भवतोऽहं वै करिष्यामि दयाकरः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">3.4.39</span>
+  <span><span class="deva verse-first">सोऽवतारो विधे मे हि ऋषभाख्यः सुयोगकृत् । सारस्वतव्यासमनःकर्त्ता नानोतिकारकः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">3.4.40</span>
+  <span><span class="deva verse-first">अवतारेण मे येन भद्रायुर्नृपबालकः । जीवितो हि मृतः क्ष्वेडदोषतो जनकोज्झितः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">3.4.41</span>
+  <span><span class="deva verse-first">प्राप्तेऽथ षोडशे वर्षे तस्य राजशिशोः पुनः । ययौ तद्वेश्म सहसा ऋषभः स मदात्मकः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">3.4.42</span>
+  <span><span class="deva verse-first">पूजितस्तेन स मुनिः सद्रूपश्च कृपानिधिः । उपादिदेश तद्धर्मान् राजयोगान्प्रजापते</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">3.4.43</span>
+  <span><span class="deva verse-first">ततः स कवचं दिव्यं शङ्खं खड्गं च भास्वरम् । ददौ तस्मै प्रसन्नात्मा सर्वशत्रुविनाशनम्</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">3.4.44</span>
+  <span><span class="deva verse-first">तदङ्ग भस्मनामृश्य कृपया दीनवत्सलः । स द्वादशसहस्रस्य गजानां च बलं ददौ</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">3.4.45</span>
+  <span><span class="deva verse-first">इति भद्रायुषं सम्यगनुश्वास्य समातृकम् । ययौ स्वैरगतिस्ताभ्यां पूजितस्त्वृषभः प्रभुः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">3.4.46</span>
+  <span><span class="deva verse-first">भद्रायुरपि राजर्षिर्जित्वा रिपुगणान्विधे । राज्यं चकार धर्मेण विवाह्य कीर्त्तिमालिनीम्</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">3.4.47</span>
+  <span><span class="deva verse-first">इत्थम्प्रभावं ऋषभोऽवतारः शङ्करस्य मे । सतां गतिर्दीनबन्धुर्नवमः कथितस्तव</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">3.4.48</span>
+  <span><span class="deva verse-first">ऋषभस्य चरित्रं हि परमं पावनं महत् । स्वर्ग्यं यशस्यमायुष्यं श्रोतव्यं च प्रयत्नतः</span><span class="verse-spk">शिवः &rarr; ब्रह्मा</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-03/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 3 — Ardhanārī-nara</div></a><a class="next" href="../adhyaya-05/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 5 — Nineteen Avatāras</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
