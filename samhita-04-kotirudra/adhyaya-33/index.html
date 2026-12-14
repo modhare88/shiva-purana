@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 33 — Ghuśmā and Sudehā — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Koṭirudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 33 — Ghuśmā and Sudehā</a><span>&rsaquo;</span><span class="here">Adhyāya 33 — Ghuśmā and Sudehā</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 33 — Ghuśmā and Sudehā</span><span class="bl-mr lang-mr">त्रयस्त्रिंशोऽध्यायः — घुश्मेशज्योतिर्लिङ्गोत्पत्तिमाहात्म्यवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">त्रयस्त्रिंशोऽध्यायः — घुश्मेशज्योतिर्लिङ्गोत्पत्तिमाहात्म्यवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Sudehā murders Ghuśmā&#x27;s son; Ghuśmā finishes her worship unshaken, the son lives, and she asks Śiva to spare her sister and stay as Ghuśmeśa</span><span class="bl-mr lang-mr">सुदेहा घुश्माच्या पुत्राचा वध करते; घुश्मा न डगमगता पूजा पूर्ण करते, पुत्र जिवंत होतो आणि ती शिवांना बहिणीला क्षमा करून घुश्मेश म्हणून राहण्यास सांगते</span> &middot; <span class="bl-en lang-en">56 verses</span><span class="bl-mr lang-mr">56 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>This is the moral centre of the Ghuśmeśa legend: a murdered son, a mother who finishes her worship before she grieves, and a boon spent not on revenge but on the murderer&#x27;s protection. Ghuśmā&#x27;s equanimity — neither overjoyed at the resurrection nor sorrowful before it — is presented as the fruit of a lakh of earthen liṅgas, and Śiva stays bearing her name, the only Jyotirliṅga named for a devotee woman.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे घुश्मेश आख्यानाचे नैतिक केंद्र आहे: वध झालेला पुत्र, दुःख करण्याआधी पूजा पूर्ण करणारी आई आणि सूडावर नव्हे तर मारेकरीच्या रक्षणावर खर्च केलेला वर. घुश्माची समता — पुनर्जीवनाने अत्यानंद नाही, त्याआधी दुःख नाही — लक्ष पार्थिव लिंगांचे फळ म्हणून सादर केली आहे, आणि शिव तिचे नाव धारण करून राहतात, भक्त स्त्रीच्या नावाचे एकमेव ज्योतिर्लिंग.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident print/OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Sudehā&#x27;s heart burns like fire</span><span class="bl-mr lang-mr">सुदेहाचे हृदय अग्नीसारखे जळते</span></li><li><span class="bl-en lang-en">The son&#x27;s marriage; honours to Ghuśmā</span><span class="bl-mr lang-mr">पुत्राचा विवाह; घुश्माचा मान</span></li><li><span class="bl-en lang-en">The resolve: calm by Ghuśmā&#x27;s tears</span><span class="bl-mr lang-mr">निश्चय: घुश्माच्या अश्रूंनी शांती</span></li><li><span class="bl-en lang-en">Murder at night, pieces cast in the lake</span><span class="bl-mr lang-mr">रात्री वध, खंड तळ्यात</span></li><li><span class="bl-en lang-en">Ghuśmā unshaken: worship finished first</span><span class="bl-mr lang-mr">घुश्मा न डगमगता: आधी पूजा पूर्ण</span></li><li><span class="bl-en lang-en">The son alive on the shore</span><span class="bl-mr lang-mr">पुत्र किनाऱ्यावर जिवंत</span></li><li><span class="bl-en lang-en">Boon of protection for Sudehā</span><span class="bl-mr lang-mr">सुदेहाच्या रक्षणाचा वर</span></li><li><span class="bl-en lang-en">Śiva stays as Ghuśmeśa; the lake Śivālaya</span><span class="bl-mr lang-mr">शिव घुश्मेश म्हणून राहतात; तळे शिवालय</span></li><li><span class="bl-en lang-en">Reconciliation and the twelve Jyotirliṅgas</span><span class="bl-mr lang-mr">समेट व बारा ज्योतिर्लिंगे</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 55 verses</a></li><li>Held &mdash; no pill yet &middot; 1 verse</li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">4.33.1</span>
+  <span><span class="deva verse-first">पुत्रं दृष्ट्वा कनिष्ठाया ज्येष्ठा दुःखमुपागता । विरोधं सा चकाराशु न सहन्ती च तत्सुखम्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">4.33.2</span>
+  <span><span class="deva verse-first">सर्वे पुत्रप्रसूतिं तां प्रशसंसुर्निरन्तरम् । तया तत्सह्यते न स्म शिशो रूपादिकं तथा</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">4.33.3</span>
+  <span><span class="deva verse-first">सुप्रियं तनयं तं च पित्रोः सद्गुणभाजनम् । दृष्ट्वाभवत्तदा तस्या हृदयं तप्तमग्निवत्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">4.33.4</span>
+  <span><span class="deva verse-first">एतस्मिन्नन्तरे विप्राः कन्यां दातुं समागताः । विवाहं तस्य तत्रैव चकार विधिवच्च सः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">4.33.5</span>
+  <span><span class="deva verse-first">सुधर्मा घुश्मया सार्धमानन्दं परं गतः । सर्वे सम्बन्धिनस्तस्यां घुश्मायां मानमादधुः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">4.33.6</span>
+  <span><span class="deva verse-first">तं दृष्ट्वा सा सुदेहा हि मनसि ज्वलिता तदा । अत्यन्तं दुःखमापन्ना हा हतास्मीति वादिनी</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">4.33.7</span>
+  <span><span class="deva verse-first">सुधर्मा गृहमागत्य वधूं पुत्रं विवाहितम् । उत्साहं दर्शयामास प्रियाभ्यां हर्षयन्निव</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">4.33.8</span>
+  <span><span class="deva verse-first">अभवद् हर्षिता घुश्मा सुदेहा दुःखमागता । न सहन्ती सुखं तच्च दुःखं कृत्वापतद्भुवि</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">4.33.9</span>
+  <span><span class="deva verse-first">घुश्मावदद्वधूपुत्रौ त्वदीयौ न मदीयकौ । वधूः पुत्रश्च तां प्रीत्या प्रसूं श्वश्रूममन्यत</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">4.33.10</span>
+  <span><span class="deva verse-first">भर्ता प्रियां तां ज्येष्ठां च मेने नैव कनिष्ठिकाम् । तथापि सा तदा ज्येष्ठा स्वान्तर्मलवती ह्यभूत्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">4.33.11</span>
+  <span><span class="deva verse-first">एकस्मिन्दिवसे ज्येष्ठा सा सुदेहा च दुःखिनी । हृदये सञ्चिचिन्तेति दुःखशान्तिः कथं भवेत्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">4.33.12</span>
+  <span><span class="deva verse-first">मदीयो हृदयाग्निश्च घुश्मानेत्रजलेन वै । भविष्यति ध्रुवं शान्तो नान्यथा दुःखजेन हि</span><span class="verse-spk">सुदेहा</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">4.33.13</span>
+  <span><span class="deva verse-first">अतोऽहं मारयाम्यद्य तत्पुत्रं प्रियवादिनम् । अग्रे भावि भवेदेवं निश्चयः परमो मम</span><span class="verse-spk">सुदेहा</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">4.33.14</span>
+  <span><span class="deva verse-first">कदर्याणां विचारश्च कृत्याकृत्ये भवेन्नहि । कठोरः प्रायशो विप्राः सापत्नो भाव आत्महा</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">4.33.15</span>
+  <span><span class="deva verse-first">एकस्मिन्दिवसे ज्येष्ठा सुप्तं पुत्रं वधूयुतम् । चिच्छिदे निशि चाङ्गेषु गृहीत्वा छुरिकां च सा</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">4.33.16</span>
+  <span><span class="deva verse-first">सर्वाङ्गं खण्डयामास रात्रौ घुश्मासुतस्य सा । नीत्वा सरसि तत्रैवाक्षिपद् दृप्ता महाबला</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">4.33.17</span>
+  <span><span class="deva verse-first">यत्र क्षिप्तानि लिङ्गानि घुश्मया नित्यमेव हि । तत्र क्षिप्त्वा समायाता सुष्वाप सुखमागता</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">4.33.18</span>
+  <span><span class="deva verse-first">प्रातश्चैव समुत्थाय घुश्मा नित्यं तथाकरोत् । सुधर्मा च स्वयं श्रेष्ठो नित्यकर्म समाचरत्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">4.33.19</span>
+  <span><span class="deva verse-first">एतस्मिन्नन्तरे सा च ज्येष्ठा कार्यं गृहस्य वै । चकारानन्दसंयुक्ता सुशान्तहृदयानला</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">4.33.20</span>
+  <span><span class="deva verse-first">प्रातःकाले समुत्थाय वधूः शय्यां विलोक्य सा । रुधिरार्द्रां देहखण्डैर्युक्तां दुःखमुपागता</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">4.33.21</span>
+  <span><span class="deva verse-first">श्वश्रूं निवेदयामास पुत्रस्ते च कुतो गतः । शय्या च रुधिरार्द्रा वै दृश्यन्ते देहखण्डकाः</span><span class="verse-spk">वधूः &rarr; सुदेहा</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">4.33.22</span>
+  <span><span class="deva verse-first">हा हतास्मि कृतं केन दुष्टं कर्म शुचिव्रते । इत्युच्चार्य रुरोदाति विविधं तत्प्रिया च सा</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">4.33.23</span>
+  <span><span class="deva verse-first">ज्येष्ठा दुःखं तदापन्ना हा हतास्मि किलेति च । बहिर्दुःखं चकारासौ मनसा हर्षसंयुता</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">4.33.24</span>
+  <span><span class="deva verse-first">घुश्मा चापि तदा तस्या वध्वा दुःखं निशम्य सा । न चचाल व्रतात्तस्मान्नित्यपार्थिवपूजनात्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">4.33.25</span>
+  <span><span class="deva verse-first">मनश्चैवोत्सुकं नैव जातं तस्या मनागपि । भर्तापि च तथैवासीद्यावद् व्रतविधिर्भवेत्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">4.33.26</span>
+  <span><span class="deva verse-first">मध्याह्ने पूजनान्ते च दृष्ट्वा शय्यां भयावहाम् । तथापि न तदा किञ्चित्कृतं दुःखं हि घुश्मया</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">4.33.27</span>
+  <span><span class="deva verse-first">येनैव चार्पितश्चायं स वै रक्षां करिष्यति । भक्तप्रियः स विख्यातः कालकालः सतां गतिः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">4.33.28</span>
+  <span><span class="deva verse-first">यदि नो रक्षिता शम्भुरीश्वरः प्रभुरेकलः । मालाकार इवासौ यान्युङ्क्ते तान्वियुनक्ति च</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">4.33.29</span>
+  <span><span class="deva verse-first">अद्य मे चिन्तया किं स्यादिति तत्त्वं विचार्य सा । न चकार तदा दुःखं शिवे धैर्यं समागता</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">4.33.30</span>
+  <span><span class="deva verse-first">पार्थिवांश्च गृहीत्वा सा पूर्ववत्स्वस्थमानसा । शम्भोर्नामान्युच्चरन्ती जगाम सरसस्तटे</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">4.33.31</span>
+  <span><span class="deva verse-first">क्षिप्त्वा च पार्थिवांस्तत्र परावर्तत सा यदा । तदा पुत्रस्तडागस्थो दृश्यते स्म तटे तया</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">4.33.32</span>
+  <span><span class="deva verse-first">मातरेहि मिलिष्यामि मृतोऽहं जीवितोऽधुना । तव पुण्यप्रभावाद्धि कृपया शङ्करस्य वै</span><span class="verse-spk">पुत्रः &rarr; घुश्मा</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">4.33.33</span>
+  <span><span class="deva verse-first">जीवितं तं सुतं दृष्ट्वा घुश्मा सा तत्प्रसूर्द्विजाः । प्रहृष्टा नाभवत्तत्र दुःखिता न यथा पुरा</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">4.33.34</span>
+  <span><span class="deva verse-first">एतस्मिन्समये तत्र स्वाविरासीच्छिवो द्रुतम् । ज्योतीरूपो महेशश्च सन्तुष्टः प्रत्युवाच ह</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">4.33.35</span>
+  <span><span class="deva verse-first">प्रसन्नोऽस्मि वरं ब्रूहि दुष्टया मारितो ह्ययम् । एनां च मारयिष्यामि त्रिशूलेन वरानने</span><span class="verse-spk">शिवः &rarr; घुश्मा</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">4.33.36</span>
+  <span><span class="deva verse-first">घुश्मा तदा वरं वव्रे सुप्रणम्य शिवं नता । रक्षणीया त्वया नाथ सुदेहेयं स्वसा मम</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">4.33.37</span>
+  <span><span class="deva verse-first">अपकारः कृतस्तस्यामुपकारः कथं त्वया । क्रियते हननीया च सुदेहा दुष्टकारिणी</span><span class="verse-spk">शिवः &rarr; घुश्मा</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">4.33.38</span>
+  <span><span class="deva verse-first">तव दर्शनमात्रेण पातकं नैव तिष्ठति । इदानीं त्वां च वै दृष्ट्वा तत्पापं भस्मतां व्रजेत्</span><span class="verse-spk">घुश्मा &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">4.33.39</span>
+  <span><span class="deva verse-first">अपकारेषु यश्चैव ह्युपकारं करोति च । तस्य दर्शनमात्रेण पापं दूरतरं व्रजेत्</span><span class="verse-spk">घुश्मा &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">4.33.40</span>
+  <span><span class="deva verse-first">इति श्रुतं मया देव भगवद्वाक्यमद्भुतम् । तस्माच्चैवं कृतं येन क्रियतां च सदाशिव</span><span class="verse-spk">घुश्मा &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">4.33.41</span>
+  <span><span class="deva verse-first">इत्युक्तस्तु तया तत्र प्रसन्नोऽत्यभवत्पुनः । महेश्वरः कृपासिन्धुः तामूचे भक्तवत्सलः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">4.33.42</span>
+  <span><span class="deva verse-first">अन्यद्वरं ब्रूहि घुश्मे ददामि च हितं तव । त्वद्भक्त्या सुप्रसन्नोऽस्मि निर्विकारस्वभावतः</span><span class="verse-spk">शिवः &rarr; घुश्मा</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">4.33.43</span>
+  <span><span class="deva verse-first">सोवाच तद्वचः श्रुत्वा यदि देवो वरस्त्वया । लोकानां चैव रक्षार्थमत्र स्थेयं मदाख्यया</span><span class="verse-spk">घुश्मा &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">4.33.44</span>
+  <span><span class="deva verse-first">तदोवाच शिवस्तत्र सुप्रसन्नो महेश्वरः । स्थास्येऽत्र तव नाम्नाहं घुश्मेशाख्यः सुखप्रदः</span><span class="verse-spk">शिवः &rarr; घुश्मा</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">4.33.45</span>
+  <span><span class="deva verse-first">घुश्मेशाख्यं सुप्रसिद्धं लिङ्गं मे जायतां शुभम् । इदं सरस्तु लिङ्गानामालयं जायतां सदा</span><span class="verse-spk">शिवः &rarr; घुश्मा</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">4.33.46</span>
+  <span><span class="deva verse-first">तस्माच्छिवालयं नाम प्रसिद्धं भुवनत्रये । सर्वकामप्रदं ह्येतद्दर्शनात्स्यात्सदा सरः</span><span class="verse-spk">शिवः &rarr; घुश्मा</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">4.33.47</span>
+  <span><span class="deva verse-first">तव वंशे शतं चैकं पुरुषावधि सुव्रते । ईदृशाः पुत्रकाः श्रेष्ठा भविष्यन्ति न संशयः</span><span class="verse-spk">शिवः &rarr; घुश्मा</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">4.33.48</span>
+  <span><span class="deva verse-first">सुस्त्रीकाः सुधनाश्चैव स्वायुष्याश्च विचक्षणाः । विद्यावन्तो ह्युदाराश्च भुक्तिमुक्तिफलाप्तये</span><span class="verse-spk">शिवः &rarr; घुश्मा</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">4.33.49</span>
+  <span><span class="deva verse-first">शतमेकोत्तरं चैव भविष्यन्ति गुणाधिकाः । ईदृशो वंशविस्तारो भविष्यति सुशोभनः</span><span class="verse-spk">शिवः &rarr; घुश्मा</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">4.33.50</span>
+  <span><span class="deva verse-first">इत्युक्त्वा च शिवस्तत्र लिङ्गरूपोऽभवत्तदा । घुश्मेशो नाम विख्यातः सरश्चैव शिवालयम्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">4.33.51</span>
+  <span><span class="deva verse-first">सुधर्मा स च घुश्मा च सुदेहा च समागताः । प्रदक्षिणं शिवस्याशु शतमेकोत्तरं दधुः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">4.33.52</span>
+  <span><span class="deva verse-first">पूजां कृत्वा महेशस्य मिलित्वा च परस्परम् । हित्वा चान्तर्मलं तत्र लेभिरे परमं सुखम्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">4.33.53</span>
+  <span><span class="deva verse-first">पुत्रं दृष्ट्वा सुदेहा सा जीवितं लज्जिताभवत् । तौ क्षमाप्याचरद्विप्रा निजपापापहं व्रतम्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">4.33.54</span>
+  <span><span class="deva verse-first">घुश्मेशाख्यमिदं लिङ्गमित्थं जातं मुनीश्वराः । तद् दृष्ट्वा पूजयित्वा हि सुखं संवर्धते सदा</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">4.33.55</span>
+  <span><span class="deva verse-first">इति वश्च समाख्याता ज्योतिर्लिङ्गावली मया । द्वादशप्रमिता सर्वकामदा भुक्तिमुक्तिदा</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">4.33.56</span>
+  <span><span class="deva verse-first">एतज्ज्योतिर्लिङ्गकथां यः पठेच्छृणुयादपि । मुच्यते सर्वपापेभ्यो भुक्तिं मुक्तिं च विन्दति</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-32/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 32 — Ghuśmeśa</div></a><a class="next" href="../adhyaya-34/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 34 — Harīśvara-liṅga and Sudarśana</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 31 — Rāmeśvara — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Koṭirudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 31 — Rāmeśvara</a><span>&rsaquo;</span><span class="here">Adhyāya 31 — Rāmeśvara</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 31 — Rāmeśvara</span><span class="bl-mr lang-mr">एकत्रिंशोऽध्यायः — रामेश्वरमाहात्म्यवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">एकत्रिंशोऽध्यायः — रामेश्वरमाहात्म्यवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Rāma, thirsty on the shore, refuses water before worshipping Śiva; the Pārthiva worship wins victory and Śiva stays as Rāmeśvara</span><span class="bl-mr lang-mr">किनाऱ्यावर तहानलेले राम शिवपूजेशिवाय पाणी घेत नाहीत; पार्थिव पूजेने विजय मिळतो आणि शिव रामेश्वर म्हणून राहतात</span> &middot; <span class="bl-en lang-en">45 verses</span><span class="bl-mr lang-mr">45 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The Rāmeśvara chapter retells the Rāmāyaṇa&#x27;s turning point from a Śaiva angle: the hero who is about to cross the ocean stops first for water, and then stops again — because a Śaiva does not drink before he has seen his Lord. The Pārthiva liṅga worshipped on the shore, the dance of melted love, and Śiva&#x27;s promise to stay for the world&#x27;s purification make this one of the twelve Jyotirliṅgas a gift of devotion rather than of conquest.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामेश्वर अध्याय रामायणाचा निर्णायक क्षण शैव दृष्टिकोनातून पुन्हा सांगतो: समुद्र ओलांडण्यास निघालेला वीर आधी पाण्यासाठी थांबतो आणि मग पुन्हा थांबतो — कारण शैव आपल्या स्वामीचे दर्शन केल्याशिवाय पाणी पीत नाही. किनाऱ्यावर पूजलेले पार्थिव लिंग, प्रेमाने वितळून केलेले नृत्य आणि लोकांच्या पावित्र्यासाठी राहण्याचे शिवांचे वचन यामुळे बारा ज्योतिर्लिंगांपैकी हे एक विजयाची नव्हे तर भक्तीची देणगी ठरते.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident print/OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Rāma reaches the southern shore with the monkey host</span><span class="bl-mr lang-mr">राम वानरसेनेसह दक्षिण किनाऱ्यावर येतात</span></li><li><span class="bl-en lang-en">Thirst, and water refused before Śiva&#x27;s darśana</span><span class="bl-mr lang-mr">तहान आणि शिवदर्शनाशिवाय पाणी नाकारणे</span></li><li><span class="bl-en lang-en">Pārthiva worship with sixteen services</span><span class="bl-mr lang-mr">सोळा उपचारांनी पार्थिव पूजा</span></li><li><span class="bl-en lang-en">Rāma&#x27;s prayer: Rāvaṇa is yours, I am your servant</span><span class="bl-mr lang-mr">रामांची प्रार्थना: रावण तुमचाच, मी तुमचा दास</span></li><li><span class="bl-en lang-en">Śiva appears and grants victory</span><span class="bl-mr lang-mr">शिव प्रकट होऊन विजय देतात</span></li><li><span class="bl-en lang-en">Śiva stays as Rāmeśvara for the worlds&#x27; purification</span><span class="bl-mr lang-mr">लोकांच्या पावित्र्यासाठी शिव रामेश्वर म्हणून राहतात</span></li><li><span class="bl-en lang-en">Gaṅgā-water bathing and liberation while living</span><span class="bl-mr lang-mr">गंगाजल स्नान आणि जीवन्मुक्ती</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 44 verses</a></li><li><a href="verse-2.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 2 &middot; 1 verse</a></li></ul><p class="meta"><a href="../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">4.31.1</span>
+  <span><span class="deva verse-first">अतः परं प्रवक्ष्यामि लिङ्गं रामेश्वराभिधम् । उत्पन्नं च यथा पूर्वमृषयः शृणुतादरात्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">4.31.2</span>
+  <span><span class="deva verse-first">पुरा विष्णुः पृथिव्यां चावततार सतां प्रियः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">4.31.3</span>
+  <span><span class="deva verse-first">तत्र सीता हृता विप्रा रावणेनोरुमायिना । प्रापिता स्वगृहं सा हि लङ्कायां जनकात्मजा</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">4.31.4</span>
+  <span><span class="deva verse-first">अन्वेषणपरस्तस्याः किष्किन्धाख्यां पुरीमगात् । सुग्रीवहितकृद्भूत्वा वालिनं सञ्जघान ह</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">4.31.5</span>
+  <span><span class="deva verse-first">तत्र स्थित्वा कियत्कालं तदन्वेषणतत्परः । सुग्रीवाद्यैर्लक्ष्मणेन विचारं कृतवान्स वै</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">4.31.6</span>
+  <span><span class="deva verse-first">कपीन् सम्प्रेषयामास चतुर्दिक्षु नृपात्मजः । हनुमत्प्रमुखान् रामस्तदन्वेषणहेतवे</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">4.31.7</span>
+  <span><span class="deva verse-first">अथ ज्ञात्वा गतां लङ्कां सीतां कपिवराननात् । सीताचूडामणिं प्राप्य मुमुदे सोऽति राघवः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">4.31.8</span>
+  <span><span class="deva verse-first">सकपीशस्तदा रामो लक्ष्मणेन युतो द्विजाः । सुग्रीवप्रमुखैः पुण्यैर्वानरैर्बलवत्तरैः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">4.31.9</span>
+  <span><span class="deva verse-first">पद्मैरष्टादशाख्यैश्च ययौ तीरं पयोनिधेः । दक्षिणे सागरे यो वै दृश्यते लवणाकरः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">4.31.10</span>
+  <span><span class="deva verse-first">तत्रागत्य स्वयं रामो वेलायां संस्थितो हि सः । वानरैः सेव्यमानस्तु लक्ष्मणेन शिवप्रियः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">4.31.11</span>
+  <span><span class="deva verse-first">हा जानकि कुतो याता कदा चेयं मिलिष्यति । अगाधः सागरश्चैवातार्या सेना च वानरी</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">4.31.12</span>
+  <span><span class="deva verse-first">राक्षसो गिरिधर्ता च महाबलपराक्रमः । लङ्काख्यो दुर्गमो दुर्ग इन्द्रजित्तनयोऽस्य वै</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">4.31.13</span>
+  <span><span class="deva verse-first">इत्येवं स विचार्यैव तटे स्थित्वा सलक्ष्मणः । आश्वासितो वनौकोभिरङ्गदादिपुरः सरैः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">4.31.14</span>
+  <span><span class="deva verse-first">एतस्मिन्नन्तरे तत्र राघवः शैवसत्तमः । उवाच भ्रातरं प्रीत्या जलार्थी लक्ष्मणाभिधम्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">4.31.15</span>
+  <span><span class="deva verse-first">भ्रातर्लक्ष्मण वीरेशाहं जलार्थी पिपासितः । तदानय द्रुतं पाथो वानरैः कैश्चिदेव हि</span><span class="verse-spk">श्रीरामः &rarr; लक्ष्मणः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">4.31.16</span>
+  <span><span class="deva verse-first">तच्छ्रुत्वा वानरास्तत्र ह्यधावन्त दिशो दश । नीत्वा जलं च ते प्रोचुः प्रणिपत्य पुरः स्थिताः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">4.31.17</span>
+  <span><span class="deva verse-first">जलं च गृह्यतां स्वामिन्नानीतं तत्त्वदाज्ञया । महोत्तमं च सुस्वादु शीतलं प्राणतर्पणम्</span><span class="verse-spk">वानराः &rarr; रामः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">4.31.18</span>
+  <span><span class="deva verse-first">सुप्रसन्नतरो भूत्वा कृपादृष्ट्या विलोक्य तान् । तच्छ्रुत्वा रामचन्द्रोऽसौ स्वयं जग्राह तज्जलम्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">4.31.19</span>
+  <span><span class="deva verse-first">स शैवस्तज्जलं नीत्वा पातुमारब्धवान्यदा । तदा च स्मरणं जातमित्थमस्य शिवेच्छया</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">4.31.20</span>
+  <span><span class="deva verse-first">न कृतं दर्शनं शम्भोर्गृह्यते च जलं कथम् । स्वस्वामिनः परेशस्य सर्वानन्दप्रदस्य वै</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">4.31.21</span>
+  <span><span class="deva verse-first">इत्युक्त्वा च जलं मुक्तं तदा रघुवरेण च । पश्चाच्च पार्थिवीं पूजां चकार रघुनन्दनः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">4.31.22</span>
+  <span><span class="deva verse-first">आवाहनादिकांश्चैव ह्युपचारान्प्रकल्प्य वै । विधिवत्षोडशं प्रीत्या देवमानर्च शङ्करम्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">4.31.23</span>
+  <span><span class="deva verse-first">प्रणिपातैः स्तवैर्दिव्यैः शिवं सन्तोष्य यत्नतः । प्रार्थयामास सद्भक्त्या स रामः शङ्करं मुदा</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">4.31.24</span>
+  <span><span class="deva verse-first">स्वामिन् शम्भो महादेव सर्वदा भक्तवत्सल । पाहि मां शरणापन्नं त्वद्भक्तं दीनमानसम्</span><span class="verse-spk">श्रीरामः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">4.31.25</span>
+  <span><span class="deva verse-first">एतज्जलमगाधं च वारिधेर्भवतारण । रावणाख्यो महावीरो राक्षसो बलवत्तरः</span><span class="verse-spk">श्रीरामः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">4.31.26</span>
+  <span><span class="deva verse-first">वानराणां बलं ह्येतच्चञ्चलं युद्धसाधनम् । मम कार्यं कथं सिद्धं भविष्यति प्रियाप्तये</span><span class="verse-spk">श्रीरामः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">4.31.27</span>
+  <span><span class="deva verse-first">तस्मिन्देव त्वया कार्यं साहाय्यं मम सुव्रत । साहाय्यं ते विना नाथ मम कार्यं हि दुर्लभम्</span><span class="verse-spk">श्रीरामः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">4.31.28</span>
+  <span><span class="deva verse-first">त्वदीयो रावणोऽपीह दुर्जयः सर्वथाखिलैः । त्वद्दत्तवरदृप्तश्च महावीरस्त्रिलोकजित्</span><span class="verse-spk">श्रीरामः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">4.31.29</span>
+  <span><span class="deva verse-first">अप्यहं तव दासोऽस्मि त्वदधीनश्च सर्वथा । विचार्येति त्वया कार्यः पक्षपातः सदाशिव</span><span class="verse-spk">श्रीरामः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">4.31.30</span>
+  <span><span class="deva verse-first">इत्येवं स च सम्प्रार्थ्य नमस्कृत्य पुनः पुनः । तदा जय जयेत्युच्चैरुद्घोषैः शङ्करेति च</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">4.31.31</span>
+  <span><span class="deva verse-first">इति स्तुत्वा शिवं तत्र मन्त्रध्यानपरायणः । पुनः पूजां ततः कृत्वा स्वाम्यग्रे स ननर्त ह</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">4.31.32</span>
+  <span><span class="deva verse-first">प्रेमविक्लिन्नहृदयो गल्लनादं यदाकरोत् । तदा च शङ्करो देवः सुप्रसन्नो बभूव ह</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">4.31.33</span>
+  <span><span class="deva verse-first">साङ्गः सपरिवारश्च ज्योतीरूपो महेश्वरः । यथोक्तरूपममलं कृत्वाविरभवद् द्रुतम्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">4.31.34</span>
+  <span><span class="deva verse-first">ततः सन्तुष्टहृदयो रामभक्त्या महेश्वरः । शिवमस्तु वरं ब्रूहि रामेति स तदाब्रवीत्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">4.31.35</span>
+  <span><span class="deva verse-first">तद्रूपं च तदा दृष्ट्वा सर्वे पूतास्ततः स्वयम् । कृतवान् राघवः पूजां शिवधर्मपरायणः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">4.31.36</span>
+  <span><span class="deva verse-first">स्तुतिं च विविधां कृत्वा प्रणिपत्य शिवं मुदा । जयं च प्रार्थयामास रावणाजौ तदात्मनः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">4.31.37</span>
+  <span><span class="deva verse-first">ततः प्रसन्नहृदयो रामभक्त्या महेश्वरः । जयोऽस्तु ते महाराज प्रीत्या स पुनरब्रवीत्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">4.31.38</span>
+  <span><span class="deva verse-first">शिवदत्तं जयं प्राप्य ह्यनुज्ञां समवाप्य च । पुनश्च प्रार्थयामास साञ्जलिर्नतमस्तकः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">4.31.39</span>
+  <span><span class="deva verse-first">त्वया स्थेयमिह स्वामिंल्लोकानां पावनाय च । परेषामुपकारार्थं यदि तुष्टोऽसि शङ्कर</span><span class="verse-spk">श्रीरामः &rarr; शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">4.31.40</span>
+  <span><span class="deva verse-first">इत्युक्तस्तु शिवस्तत्र लिङ्गरूपोऽभवत्तदा । रामेश्वरश्च नाम्ना वै प्रसिद्धो जगतीतले</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">4.31.41</span>
+  <span><span class="deva verse-first">रामस्तु तत्प्रभावाद्वै सिन्धुमुत्तीर्य चाञ्जसा । रावणादीन्निहत्याशु राक्षसान्प्राप तां प्रियाम्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">4.31.42</span>
+  <span><span class="deva verse-first">रामेश्वरस्य महिमाद्भुतोऽभूद्भुवि चातुलः । भुक्तिमुक्तिप्रदश्चैव सर्वदा भक्तकामदः</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">4.31.43</span>
+  <span><span class="deva verse-first">दिव्यगङ्गाजलेनैव स्नापयिष्यति यः शिवम् । रामेश्वरं च सद्भक्त्या स जीवन्मुक्त एव हि</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">4.31.44</span>
+  <span><span class="deva verse-first">इह भुक्त्वाखिलान्भोगान्देवानां दुर्लभानपि । अन्ते प्राप्य परं ज्ञानं कैवल्यं प्राप्नुयाद् ध्रुवम्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">4.31.45</span>
+  <span><span class="deva verse-first">इति वश्च समाख्यातं ज्योतिर्लिगं शिवस्य तु । रामेश्वराभिधं दिव्यं शृण्वतां पापहारकम्</span><span class="verse-spk">सूतः &rarr; ऋषयः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-30/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 30 — Nāgeśvara Jyotirliṅga: Supriya&#x27;s Prayer, the Divine Couple&#x27;s Compromise and Vīrasena</div></a><a class="next" href="../adhyaya-32/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 32 — Ghuśmeśa</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
