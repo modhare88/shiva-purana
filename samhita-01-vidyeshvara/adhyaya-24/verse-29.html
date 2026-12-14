@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verse 1.24.29 — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Vidyeśvara Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 24 — Bhasmadhāraṇavarṇana</a><span>&rsaquo;</span><span class="here">Verse 1.24.29</span>
+</div>
+<h1><span class="bl-en lang-en">Verse 1.24.29</span><span class="bl-mr lang-mr">श्लोक 1.24.29</span></h1>
+<p class="meta">Vidyeśvara Saṁhitā &middot; Adhyāya 24 — Bhasmadhāraṇavarṇana &middot; <span class="deva">चतुर्विंशोऽध्यायः — भस्मधारणवर्णनम्</span></p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">सूतः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Sūta</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">अनुष्टुभ्</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Anuṣṭubh</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">इति वर्णाश्रमाचारो लुप्तवर्णक्रियोऽपि च । पापात्सकृत्त्रिपुण्ड्रस्य धारणात्सोऽपि मुच्यते ॥</div>
+  <div class="verse-iast">iti varṇāśramācāro luptavarṇakriyo&#x27;pi ca | pāpātsakṛttripuṇḍrasya dhāraṇātso&#x27;pi mucyate ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">इति वर्णाश्रमाचारो लुप्तवर्णक्रियः अपि च । पापात् सकृत्-त्रिपुण्ड्रस्य धारणात् सोऽपि मुच्यते ॥</div><div class="vig-iast">iti varṇāśramācāro luptavarṇakriyaḥ api ca | pāpāt sakṛt-tripuṇḍrasya dhāraṇāt so&#x27;pi mucyate  ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">इति वर्णाश्रमाचारो लुप्तवर्णक्रियः अपि च पापात् सकृत्-त्रिपुण्ड्रस्य धारणात् सोऽपि मुच्यते ॥</div><div class="vig-iast">iti varṇāśramācāro luptavarṇakriyaḥ api ca pāpāt sakṛt-tripuṇḍrasya dhāraṇāt so&#x27;pi mucyate  ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Thus the conduct of varṇa and āśrama, and one whose observances of varṇa are lost too, is freed from sin by wearing the tripundra even once.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अशा प्रकारे वर्णाश्रमाचा आचार, आणि ज्याचे वर्णकर्म लुप्त झाले आहे तोही, त्रिपुण्ड्र एकदाच धारण केल्याने पापापासून मुक्त होतो.</p></div></div>
+</div>
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar">indeclinable; particle (marks a quotation)</span></div>
+  
+  <p class="word-meaning lang-en">thus, (end quote)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे</p>
+  <div class="word-usage">
+    <div class="deva">शिव एव गतिः इति मुनयः वदन्ति ।</div>
+    <div class="usage-iast">śiva eva gatiḥ iti munayaḥ vadanti |</div>
+    <div class="usage-meaning lang-en">The sages say that Śiva alone is the refuge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिवच गती आहे असे मुनी सांगतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वर्णाश्रमाचार</span>
+    <span class="word-iast">varṇāśramācāra</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, vocative singular</span></div>
+  <div class="word-form">In this verse: वर्णाश्रमाचारो</div>
+  <p class="word-meaning lang-en">the conduct of varṇa and āśrama</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर्णाश्रमाचार</p>
+  <div class="word-usage">
+    <div class="deva">साधकः वर्णाश्रमाचारो स्मरन् शिवं भजते ।</div>
+    <div class="usage-iast">sādhakaḥ varṇāśramācāro smaran śivaṃ bhajate |</div>
+    <div class="usage-meaning lang-en">The seeker worships Śiva remembering the conduct of varṇa and āśrama.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधक वर्णाश्रमाचार स्मरून शिवाची पूजा करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लुप्तवर्णक्रिया</span>
+    <span class="word-iast">luptavarṇakriyā</span>
+  </div>
+  <div><span class="word-grammar">feminine noun, nominative singular; tatpuruṣa (लुप्त + वर्ण + क्रिया)</span></div>
+  <div class="word-form">In this verse: लुप्तवर्णक्रियः</div>
+  <p class="word-meaning lang-en">lost, fallen away varṇa (class); colour rite, action</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लुप्त वर्ण (जात); रंग क्रिया</p>
+  <div class="word-usage">
+    <div class="deva">मुनयः लुप्तवर्णक्रियः आदरेण पश्यन्ति ।</div>
+    <div class="usage-iast">munayaḥ luptavarṇakriyaḥ ādareṇa paśyanti |</div>
+    <div class="usage-meaning lang-en">The sages regard lost, fallen away varṇa (class); colour rite, action with reverence.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुनी लुप्त वर्ण (जात); रंग क्रिया आदराने पाहतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">also, even</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देखील, सुद्धा</p>
+  <div class="word-usage">
+    <div class="deva">दुःखे अपि साधकः शिवं न त्यजति ।</div>
+    <div class="usage-iast">duḥkhe api sādhakaḥ śivaṃ na tyajati |</div>
+    <div class="usage-meaning lang-en">Even in sorrow the seeker does not abandon Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःखातही साधक शिवाला सोडत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable; conjunction</span></div>
+  
+  <p class="word-meaning lang-en">and, also</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि, सुद्धा</p>
+  <div class="word-usage">
+    <div class="deva">शिवश्च विष्णुश्च पूज्यौ भवतः ।</div>
+    <div class="usage-iast">śivaśca viṣṇuśca pūjyau bhavataḥ |</div>
+    <div class="usage-meaning lang-en">Śiva and Viṣṇu are both worshipped.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिव आणि विष्णू दोघेही पूजनीय आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पाप</span>
+    <span class="word-iast">pāpa</span>
+  </div>
+  <div><span class="word-grammar">neuter noun, ablative singular</span></div>
+  <div class="word-form">In this verse: पापात्</div>
+  <p class="word-meaning lang-en">sin</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाप</p>
+  <div class="word-usage">
+    <div class="deva">साधकः पापात् स्मरन् शिवं भजते ।</div>
+    <div class="usage-iast">sādhakaḥ pāpāt smaran śivaṃ bhajate |</div>
+    <div class="usage-meaning lang-en">The seeker worships Śiva remembering sin.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधक पाप स्मरून शिवाची पूजा करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सकृत्</span>
+    <span class="word-iast">sakṛt</span>
+  </div>
+  <div><span class="word-grammar">masculine noun</span></div>
+  
+  <p class="word-meaning lang-en">once</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकदा</p>
+  <div class="word-usage">
+    <div class="deva">साधकः सकृत् स्मरन् शिवं भजते ।</div>
+    <div class="usage-iast">sādhakaḥ sakṛt smaran śivaṃ bhajate |</div>
+    <div class="usage-meaning lang-en">The seeker worships Śiva remembering once.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधक एकदा स्मरून शिवाची पूजा करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रिपुण्ड्र</span>
+    <span class="word-iast">tripuṇḍra</span>
+  </div>
+  <div><span class="word-grammar">neuter noun, genitive singular; tatpuruṣa (त्रि + पुण्ड्र)</span></div>
+  <div class="word-form">In this verse: त्रिपुण्ड्रस्य</div>
+  <p class="word-meaning lang-en">the three ash-lines (tripuṇḍra)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रिपुण्ड्र (भस्माच्या तीन रेषा)</p>
+  <div class="word-usage">
+    <div class="deva">साधकः त्रिपुण्ड्रस्य स्मरन् शिवं भजते ।</div>
+    <div class="usage-iast">sādhakaḥ tripuṇḍrasya smaran śivaṃ bhajate |</div>
+    <div class="usage-meaning lang-en">The seeker worships Śiva remembering the three ash-lines (tripuṇḍra).</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधक त्रिपुण्ड्र (भस्माच्या तीन रेषा) स्मरून शिवाची पूजा करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धारण</span>
+    <span class="word-iast">dhāraṇa</span>
+  </div>
+  <div><span class="word-grammar">neuter noun, ablative singular</span></div>
+  <div class="word-form">In this verse: धारणात्</div>
+  <p class="word-meaning lang-en">wearing, holding</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धारण</p>
+  <div class="word-usage">
+    <div class="deva">साधकः धारणात् पापात् मुच्यते ।</div>
+    <div class="usage-iast">sādhakaḥ dhāraṇāt pāpāt mucyate |</div>
+    <div class="usage-meaning lang-en">By the wearing of the ash the seeker is freed from sin.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धारणामुळे साधक पापातून मुक्त होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सोऽपि</span>
+    <span class="word-iast">so&#x27;pi</span>
+  </div>
+  <div><span class="word-grammar">masculine noun</span></div>
+  
+  <p class="word-meaning lang-en">he too</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तोही</p>
+  <div class="word-usage">
+    <div class="deva">साधकः सोऽपि स्मरन् शिवं भजते ।</div>
+    <div class="usage-iast">sādhakaḥ so&#x27;pi smaran śivaṃ bhajate |</div>
+    <div class="usage-meaning lang-en">The seeker worships Śiva remembering he too.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधक तोही स्मरून शिवाची पूजा करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुच्</span>
+    <span class="word-iast">muc</span>
+  </div>
+  <div><span class="word-grammar">verb, 3rd person singular, present passive (√muc)</span></div>
+  <div class="word-form">In this verse: मुच्यते</div>
+  <p class="word-meaning lang-en">he is freed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो मुक्त होतो</p>
+  <div class="word-usage">
+    <div class="deva">भक्तः सर्वपापैः मुच्यते ।</div>
+    <div class="usage-iast">bhaktaḥ sarvapāpaiḥ mucyate |</div>
+    <div class="usage-meaning lang-en">The devotee is freed from all sins.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त सर्व पापांपासून मुक्त होतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The promise is widened to its furthest edge: even one who has lost the observances of his varṇa is freed by a single wearing. The mark is offered as a fresh start for those who have fallen out of every rule.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>वचन त्याच्या दूरच्या टोकापर्यंत रुंदावले आहे: ज्याचे वर्णकर्म लुप्त झाले आहे तोही एकदाच धारण केल्याने मुक्त होतो. प्रत्येक नियमाबाहेर पडलेल्यांसाठी चिन्ह नव्या सुरुवाती म्हणून दिले आहे.</p></div>
+
+
+<div class="pagenav"><a href="verse-28.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 1.24.28</div></a><a class="next" href="verse-30.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 1.24.30</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
