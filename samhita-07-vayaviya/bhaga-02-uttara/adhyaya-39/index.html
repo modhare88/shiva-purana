@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 39 — The Śaiva Yoga — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Vāyavīya Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Uttara Bhāga</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 39 — The Śaiva Yoga</a><span>&rsaquo;</span><span class="here">Adhyāya 39 — The Śaiva Yoga</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 39 — The Śaiva Yoga</span><span class="bl-mr lang-mr">एकोनचत्वारिंशोऽध्यायः — शैवयोगवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">एकोनचत्वारिंशोऽध्यायः — शैवयोगवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">Upamanyu teaches Kṛṣṇa meditation on Śiva — gross and subtle, seeded and seedless — its fruits, the honour due to Śiva-yogins, and the discipline of a devoted death in a Śiva-field.</span><span class="bl-mr lang-mr">उपमन्यू कृष्णाला शिवध्यान शिकवतात — स्थूल व सूक्ष्म, सबीज व निर्बीज — त्याचे फळ, शिवयोगींचा सन्मान व शिवक्षेत्रातील भक्तिमय मृत्यूची साधना.</span> &middot; <span class="bl-en lang-en">60 verses</span><span class="bl-mr lang-mr">60 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>This is Upamanyu&#x27;s teaching on meditation, the heart of the Pāśupata instruction he gave Kṛṣṇa. It defines meditation carefully — gross to subtle, seeded to seedless — praises it above ford, austerity and sacrifice, sets out the honour due to Śiva-yogins and the fault of reviling them, and closes with the discipline of dying in a Śiva-field and the treatment of such a yogin&#x27;s body and wealth. Two verses are half-verses as printed (16, 18) and four are three-pāda verses (14, 39, 58, 60); their metre is held rather than forced.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा उपमन्यूंचा ध्यानाविषयीचा उपदेश आहे, त्यांनी कृष्णाला दिलेल्या पाशुपत उपदेशाचे हृदय. तो ध्यानाची काळजीपूर्वक व्याख्या करतो — स्थूलापासून सूक्ष्मापर्यंत, सबीजापासून निर्बीजापर्यंत — त्याला तीर्थ, तप व यज्ञाहून श्रेष्ठ म्हणतो, शिवयोगींचा सन्मान व त्यांची निंदा करण्याचा दोष सांगतो, आणि शिवक्षेत्रात मरण्याची साधना व अशा योग्याच्या शरीराचा व धनाचा व्यवहार सांगून संपतो. दोन श्लोक छापल्याप्रमाणे अर्धश्लोक आहेत (१६, १८) व चार त्रिपाद आहेत (१४, ३९, ५८, ६०); त्यांचा छंद जबरदस्तीने न लावता धरून ठेवला आहे.</p></div>
+<div class="recnote"><b>Textual note.</b> Source: the Kashi 1906 seven-saṁhitā text as printed by Gita Press and translated by J. L. Shastri (Motilal Banarsidass, 1970). Devanagari follows the proofread sanskritdocuments.org edition (class nasals, e.g. सञ्ज्ञ); evident print/OCR corruptions are corrected per verse and recorded in each verse&#x27;s textual note. No classical commentary is carried for these verses — none is attested for the Śiva Purāṇa in the sources consulted.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Meditation gross to subtle, seeded to seedless</span><span class="bl-mr lang-mr">स्थूलापासून सूक्ष्मापर्यंत, सबीजापासून निर्बीजापर्यंत ध्यान</span></li><li><span class="bl-en lang-en">Peace, deep peace, radiance and clarity by prāṇāyāma</span><span class="bl-mr lang-mr">प्राणायामाने शांती, प्रशांती, दीप्ती व प्रसाद</span></li><li><span class="bl-en lang-en">The fourfold: meditator, meditation, object, purpose</span><span class="bl-mr lang-mr">चौघे: ध्याता, ध्यान, ध्येय, प्रयोजन</span></li><li><span class="bl-en lang-en">Meditation above ford, austerity and sacrifice</span><span class="bl-mr lang-mr">तीर्थ, तप व यज्ञाहून श्रेष्ठ ध्यान</span></li><li><span class="bl-en lang-en">Honouring Śiva-yogins; the fault of reviling them</span><span class="bl-mr lang-mr">शिवयोगींचा सन्मान; त्यांची निंदा करण्याचा दोष</span></li><li><span class="bl-en lang-en">Death in a Śiva-field and the yogin&#x27;s funeral</span><span class="bl-mr lang-mr">शिवक्षेत्रातील मृत्यू व योग्याचे और्ध्वदैहिक</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 54 verses</a></li><li>Held &mdash; no pill yet &middot; 6 verses</li></ul><p class="meta"><a href="../../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">7.2.39.1</span>
+  <span><span class="deva verse-first">श्रीकण्ठनाथं स्मरतां सद्यः सर्वार्थसिद्धयः । प्रसिध्यन्तीति मत्वैके तं वै ध्यायन्ति योगिनः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">7.2.39.2</span>
+  <span><span class="deva verse-first">स्थित्यर्थं मनसः केचित्स्थूलध्यानं प्रकुर्वते । स्थूले तु निश्चलं चेतो भवेत्सूक्ष्मे तु तत्स्थिरम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">7.2.39.3</span>
+  <span><span class="deva verse-first">शिवे तु चिन्तिते साक्षात्सर्वाः सिध्यन्ति सिद्धयः । मूर्त्यन्तरेषु ध्यातेषु शिवरूपं विचिन्तयेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">7.2.39.4</span>
+  <span><span class="deva verse-first">लक्षयेन्मनसः स्थैर्यं तत्तद्ध्यायेत्पुनः पुनः । ध्यानमादौ सविषयं ततो निर्विषयं जगुः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">7.2.39.5</span>
+  <span><span class="deva verse-first">तत्र निर्विषयं ध्यानं नास्तीत्येव सतां मतम् । बुद्धेर्हि सन्ततिः काचिद्ध्यानमित्यभिधीयते</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">7.2.39.6</span>
+  <span><span class="deva verse-first">तेन निर्विषया बुद्धिः केवलेह प्रवर्तते । तस्मात्सविषयं ध्यानं बालार्ककिरणाश्रयम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">7.2.39.7</span>
+  <span><span class="deva verse-first">सूक्ष्माश्रयं निर्विषयं नापरं परमार्थतः । यद्वा सविषयं ध्यानं तत्साकारसमाश्रयम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">7.2.39.8</span>
+  <span><span class="deva verse-first">निराकारात्मसंवित्तिर्ध्यानं निर्विषयं मतम् । निर्बीजं च सबीजं च तदेव ध्यानमुच्यते</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">7.2.39.9</span>
+  <span><span class="deva verse-first">निराकारश्रयत्वेन साकाराश्रयतस्तथा । तस्मात्सविषयं ध्यानमादौ कृत्वा सबीजकम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">7.2.39.10</span>
+  <span><span class="deva verse-first">अन्ते निर्विषयं कुर्यान्निर्बीजं सर्वसिद्धये । प्राणायामेन सिध्यन्ति देव्याः शान्त्यादयः क्रमात्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">7.2.39.11</span>
+  <span><span class="deva verse-first">शान्तिः प्रशान्तिर्दीप्तिश्च प्रसादश्च ततः परम् । शमः सर्वापदां चैव शान्तिरित्यभिधीयते</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">7.2.39.12</span>
+  <span><span class="deva verse-first">तमसोऽन्तर्बहिर्नाशः प्रशान्तिः परिगीयते । बहिरन्तःप्रकाशो यो दीप्तिरित्यभिधीयते</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">7.2.39.13</span>
+  <span><span class="deva verse-first">स्वस्थता या तु सा बुद्धेः प्रसादः परिकीर्तितः । कारणानि च सर्वाणि सबाह्याभ्यन्तराणि च</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">7.2.39.14</span>
+  <span><span class="deva verse-first">बुद्धेः प्रसादतः क्षिप्रं प्रसन्नानि भवन्त्युत । ध्याता ध्यानं तथा ध्येयं यद्वा ध्यानप्रयोजनम् । एतच्चतुष्टयं ज्ञात्वा ध्याता ध्यानं समाचरेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">7.2.39.15</span>
+  <span><span class="deva verse-first">ज्ञानवैराग्यसम्पन्नो नित्यमव्यग्रमानसः । श्रद्दधानः प्रसन्नात्मा ध्याता सद्भिरुदाहृतः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">7.2.39.16</span>
+  <span><span class="deva verse-first">ध्यै चिन्तायां स्मृतो धातुः शिवचिन्ता मुहुर्मुहुः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">7.2.39.17</span>
+  <span><span class="deva verse-first">योगाभ्यासस्तथाल्पोऽपि यथा पापं विनाशयेत् । ध्यायतः क्षणमात्रं वा श्रद्धया परमेश्वरम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">7.2.39.18</span>
+  <span><span class="deva verse-first">अव्याक्षिप्तेन मनसा ध्यानमित्यभिधीयते</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">7.2.39.19</span>
+  <span><span class="deva verse-first">बुद्धिप्रवाहरूपस्य ध्यानस्यास्यावलम्बनम् । ध्येयमित्युच्यते सद्भिस्तच्च साम्बः स्वयं शिवः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">7.2.39.20</span>
+  <span><span class="deva verse-first">विमुक्तिप्रत्ययं पूर्णमैश्वर्यं चाणिमादिकम् । शिवध्यानस्य पूर्णस्य साक्षादुक्तं प्रयोजनम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">7.2.39.21</span>
+  <span><span class="deva verse-first">यस्मात्सौख्यं च मोक्षं च ध्यानादुभयमाप्नुयात् । तस्मात्सर्वं परित्यज्य ध्यानयुक्तो भवेन्नरः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">7.2.39.22</span>
+  <span><span class="deva verse-first">नास्ति ध्यानं विना ज्ञानं नास्ति ध्यानमयोगिनः । ध्यानं ज्ञानं च यस्यास्ति तीर्णस्तेन भवार्णवः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">7.2.39.23</span>
+  <span><span class="deva verse-first">ज्ञानं प्रसन्नमेकाग्रमशेषोपाधिवर्जितम् । योगाभ्यासेन युक्तस्य योगिनस्वेव सिध्यति</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">7.2.39.24</span>
+  <span><span class="deva verse-first">प्रक्षीणाशेषपापानां ज्ञाने ध्याने भवेन्मतिः । पापोपहतबुद्धीनां तद्वार्तापि सुदुर्लभा</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">7.2.39.25</span>
+  <span><span class="deva verse-first">यथा वह्निर्महादीप्तः शुष्कमार्द्रं च निर्दहेत् । तथा शुभाशुभं कर्म ध्यानाग्निर्दहते क्षणात्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">7.2.39.26</span>
+  <span><span class="deva verse-first">अत्यल्पोऽपि यथा दीपः सुमहन्नाशयेत्तमः । योगाभ्यासस्तथाल्पोऽपि महापापं विनाशयेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">7.2.39.27</span>
+  <span><span class="deva verse-first">ध्यायतः क्षणमात्रं वा श्रद्धया परमेश्वरम् । यद्भवेत् सुमहच्छ्रेयस्तस्यान्तो नैव विद्यते</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">7.2.39.28</span>
+  <span><span class="deva verse-first">नास्ति ध्यानसमं तीर्थं नास्ति ध्यानसमं तपः । नास्ति ध्यानसमो यज्ञस्तस्माद्ध्यानं समाचरेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">7.2.39.29</span>
+  <span><span class="deva verse-first">तीर्थानि तोयपूर्णानि देवान्पाषाणमृण्मयान् । योगिनो न प्रपद्यन्ते स्वात्मप्रत्ययकारणात्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">7.2.39.30</span>
+  <span><span class="deva verse-first">योगिनां च वपुः सूक्ष्मं भवेत्प्रत्यक्षमैश्वरम् । यथा स्थूलमयुक्तानां मृत्काष्ठाद्यैः प्रकल्पितम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">7.2.39.31</span>
+  <span><span class="deva verse-first">यथेहान्तश्चरा राज्ञः प्रियाः स्युर्न बहिश्चराः । तथान्तर्ध्याननिरताः प्रियाश्शम्भोर्न कर्मिणः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">7.2.39.32</span>
+  <span><span class="deva verse-first">बहिष्करा यथा लोके नातीव फलभोगिनः । दृष्ट्वा नरेन्द्रभवने तद्वदत्रापि कर्मिणः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">7.2.39.33</span>
+  <span><span class="deva verse-first">यद्यन्तरा विपद्यन्ते ज्ञानयोगार्थमुद्यतः । योगस्योद्योगमात्रेण रुद्रलोकं गमिष्यति</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">7.2.39.34</span>
+  <span><span class="deva verse-first">अनुभूय सुखं तत्र स जातो योगिनां कुले । ज्ञानयोगं पुनर्लब्ध्वा संसारमतिवर्तते</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">7.2.39.35</span>
+  <span><span class="deva verse-first">जिज्ञासुरपि योगस्य यां गतिं लभते नरः । न तां गतिमवाप्नोति सर्वैरपि महामखैः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">7.2.39.36</span>
+  <span><span class="deva verse-first">द्विजानां वेदविदुषां कोटिं सम्पूज्य यत्फलम् । भिक्षामात्रप्रदानेन तत्फलं शिवयोगिने</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">7.2.39.37</span>
+  <span><span class="deva verse-first">यज्ञाग्निहोत्रदानेषु तीर्थहोमेषु यत्फलम् । योगिनामन्नदानेन तत्समस्तं फलं लभेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">7.2.39.38</span>
+  <span><span class="deva verse-first">ये चापवादं कुर्वन्ति विमूढाः शिवयोगिनाम् । श्रोतृभिस्ते प्रपद्यन्ते नरकेष्वामहीक्षयात्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">7.2.39.39</span>
+  <span><span class="deva verse-first">सति श्रोतरि वक्ता स्यादपवादस्य योगिनाम् । तस्माच्छ्रोता च पापीयान्दण्ड्यः सुमहतां मतः । ये पुनः सततं भक्त्या भजन्ति शिवयोगिनः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">7.2.39.40</span>
+  <span><span class="deva verse-first">ते विदन्ति महाभोगानन्ते योगं च शाङ्करम् । भोगार्थिभिर्नरैस्तस्मात्सम्पूज्याः शिवयोगिनः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">7.2.39.41</span>
+  <span><span class="deva verse-first">प्रतिश्रयान्नपानाद्यैः शय्याप्रावरणादिभिः । योगधर्मः ससारत्वादभेद्यः पापमुद्गरैः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">7.2.39.42</span>
+  <span><span class="deva verse-first">वज्रतन्दुलवज्ज्ञेयं तथा पापेन योगिनः । न लिप्यन्ते च पापौघैः पद्मपत्रं यथाम्भसा</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">7.2.39.43</span>
+  <span><span class="deva verse-first">यस्मिन्देशे वसेन्नित्यं शिवयोगरतो मुनिः । सोऽपि देशो भवेत्पूतः स पूत इति किं पुनः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">7.2.39.44</span>
+  <span><span class="deva verse-first">तस्मात्सर्वं परित्यज्य कृत्यमन्यद्विचक्षणः । सर्वदुःखप्रहाणाय शिवयोगं समभ्यसेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">7.2.39.45</span>
+  <span><span class="deva verse-first">सिद्धयोगफलो योगी लोकानां हितकाम्यया । भोगान्भुक्त्वा यथाकामं विहरेद्वात्र वर्तताम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">7.2.39.46</span>
+  <span><span class="deva verse-first">अथवा क्षुद्रमित्येव मत्वा वैषयिकं सुखम् । त्यक्त्वा विरागयोगेन स्वेच्छया कर्म मुच्यताम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">7.2.39.47</span>
+  <span><span class="deva verse-first">यस्त्वासन्नां मृतिं मर्त्यो दृष्ट्वारिष्टं च भूयसा । स योगारम्भनिरतः शिवक्षेत्रं समाश्रयेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">7.2.39.48</span>
+  <span><span class="deva verse-first">स तत्र निवसन्नेव यदि धीरमना नरः । प्राणान् विनापि रोगाद्यैः स्वयमेव परित्यजेत्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">7.2.39.49</span>
+  <span><span class="deva verse-first">कृत्वाप्यनशनं चैव हुत्वा चाङ्गं शिवानले । क्षिप्त्वा वा शिवतीर्थेषु स्वदेहमवगाहनात्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">7.2.39.50</span>
+  <span><span class="deva verse-first">शिवशास्त्रोक्तविधिवत्प्राणान्यस्तु परित्यजेत् । सद्य एव विमुच्येत नात्र कार्या विचारणा</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">7.2.39.51</span>
+  <span><span class="deva verse-first">रोगाद्यैर्वाथ विवशः शिवक्षेत्रं समाश्रितः । म्रियते यदि सोऽप्येवं मुच्यते नात्र संशयः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">7.2.39.52</span>
+  <span><span class="deva verse-first">यथा हि मरणं श्रेष्ठमुशन्त्यनशनादिभिः । शास्त्रविश्रम्भधीरेण मनसा क्रियते यतः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">7.2.39.53</span>
+  <span><span class="deva verse-first">शिवनिन्दारतं हत्वा पीडितः स्वयमेव वा । यस्त्यजेद्दुस्त्यजान्प्राणान्न स भूयः प्रजायते</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">7.2.39.54</span>
+  <span><span class="deva verse-first">शिवनिन्दारतं हन्तुमशक्तो यः स्वयं मृतः । सद्य एव प्रमुच्येत त्रिःसप्तकुलसंयुतः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">7.2.39.55</span>
+  <span><span class="deva verse-first">शिवार्थे यस्त्यजेत्प्राणान् शिवभक्तार्थमेव वा । न तेन सदृशः कश्चिन्मुक्तिमार्गस्थितो नरः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">7.2.39.56</span>
+  <span><span class="deva verse-first">तस्माच्छीघ्रतरा मुक्तिस्तस्य संसारमण्डलात् । एतेष्वन्यतमोपायं कथमप्यवलम्ब्य वा</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">7.2.39.57</span>
+  <span><span class="deva verse-first">षडध्वशुद्धिं विधिवत्प्राप्तो वा म्रियते यदि । पशूनामिव तस्येह न कुर्यादौर्ध्वदैहिकम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">7.2.39.58</span>
+  <span><span class="deva verse-first">नैवाशौचं प्रपद्येत तत्पुत्रादिर्विशेषतः । शिवचारार्थमथवा शिवविद्यार्थमेव वा । खनेद्वा भुवि तद्देहं दहेद्वा शुचिनाग्निना</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">7.2.39.59</span>
+  <span><span class="deva verse-first">क्षिपेद्वाप्सु शिवास्वेव त्यजेद्वा काष्ठलोष्टवत् । अथैनमपि चोद्दिश्य कर्म चेत्कर्तुमीप्सितम्</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num">7.2.39.60</span>
+  <span><span class="deva verse-first">कल्याणमेव कुर्वीत शक्त्या भक्तांश्च तर्पयेत् । धनं तस्य भजेच्छैवः शैवी चेत्तस्य सन्ततिः । नास्ति चेत्तच्छिवे दद्यान्नदद्यात्पशुसन्ततिः</span><span class="verse-spk">उपमन्युः &rarr; कृष्णः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-38/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 38 — Obstacles in Yoga, Powers, and the Practice</div></a><a class="next" href="../adhyaya-40/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 40 — The Journey of the Naimiṣa Ṛṣis</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
