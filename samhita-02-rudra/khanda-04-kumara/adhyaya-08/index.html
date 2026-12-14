@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 8 — Devadaityayuddhavarṇanam — Shiva Purana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.verse-spk{display:block;font-size:.9rem;color:var(--muted)}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Shiva Purana</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Shiva Purana</a><span>&rsaquo;</span><a class="crumb" href="../../index.html">Rudra Saṁhitā</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Kumāra Khaṇḍa</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 8 — Devadaityayuddhavarṇanam</a><span>&rsaquo;</span><span class="here">Adhyāya 8 — Devadaityayuddhavarṇanam</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 8 — Devadaityayuddhavarṇanam</span><span class="bl-mr lang-mr">अष्टमोऽध्यायः — देवदैत्ययुद्धवर्णनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">अष्टमोऽध्यायः — देवदैत्ययुद्धवर्णनम्</div>
+<p class="meta"><span class="bl-en lang-en">The battle of gods and demons</span><span class="bl-mr lang-mr">देवदैत्य युद्ध</span> &middot; <span class="bl-en lang-en">52 verses</span><span class="bl-mr lang-mr">52 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>This chapter is a study in escalation: each champion who enters is greater than the last — Indra falls, Vīrabhadra fights and is held back, and finally Viṣṇu himself takes the field. The hinge is Vīrabhadra’s refusal to withdraw, a short speech on the warrior’s dharma that explains why the gods must keep losing until the right champion comes.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे अध्याय वाढीचा अभ्यास आहे: येणारा प्रत्येक योद्धा मागीलपेक्षा मोठा असतो — इंद्र पडतो, वीरभद्र लढतो आणि थांबवला जातो, आणि शेवटी विष्णू स्वतः रणात येतात. गुरुकिल्ली म्हणजे वीरभद्राने माघार घेण्यास दिलेला नकार, योद्ध्याच्या धर्मावरील लहान भाषण जे देव योग्य योद्धा येईपर्यंत का हरत राहतात हे स्पष्ट करते.</p></div>
+<div class="recnote"><b>Textual note.</b> This chapter is built from the Kashi 1906 seven-samhita recension of the Śiva Purāṇa as transmitted in the Sanskrit Documents ITRANS text (shivapurANam2rudrasaMhitA4kumArakhaNDaH), checked against the Motilal Banarsidass English translation by J. L. Shastri (1970). The verse count follows the source text: 52 verses.</div>
+
+<ul class="themes"><li><span class="bl-en lang-en">Indra struck down by Tāraka, and the rout of the gods</span><span class="bl-mr lang-mr">इंद्र तारकाने पाडला, आणि देवांची पळापळ</span></li><li><span class="bl-en lang-en">Vīrabhadra’s duel with Tāraka and Nārada’s advice to withdraw</span><span class="bl-mr lang-mr">वीरभद्राचे तारकाशी द्वंद्व आणि नारदाचा माघारीचा सल्ला</span></li><li><span class="bl-en lang-en">The warrior’s dharma: why a hero does not leave the field</span><span class="bl-mr lang-mr">योद्ध्याचा धर्म: वीर रणभूमी का सोडत नाही</span></li><li><span class="bl-en lang-en">Viṣṇu’s long duel with Tāraka, neither wounded</span><span class="bl-mr lang-mr">विष्णूचे तारकाशी दीर्घ द्वंद्व, कोणीही जखमी नाही</span></li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील छंद</span></h2><ul><li><a href="verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 × 4 &middot; 51 verses</a></li><li>Held &mdash; no pill yet &middot; 1 verse</li></ul><p class="meta"><a href="../../../chandas.html">All metres in the Shiva Purana library &rarr;</a></p></div>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">2.4.8.1</span>
+  <span><span class="deva verse-first">इति ते वर्णितस्तात देवदानव सेनयोः । सङ्ग्रामस्तुमुलोऽतीव तत्प्रभ्वोः शृणु नारद ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">2.4.8.2</span>
+  <span><span class="deva verse-first">एवं युद्धेऽतितुमुले देवदानवसङ्क्षये । तारकेणैव देवेन्द्रः शक्त्या परमया सह ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">2.4.8.3</span>
+  <span><span class="deva verse-first">सद्यः पपात नागाश्च धरण्यां मूर्च्छितोऽभवत् । परं कश्मलमापेदे वज्रधारी सुरेश्वरः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">2.4.8.4</span>
+  <span><span class="deva verse-first">तथैव लोकपाः सर्वेऽसुरैश्च बलवत्तरैः । पराजिता रणे तात महारणविशारदैः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">2.4.8.5</span>
+  <span><span class="deva verse-first">अन्येऽपि निर्जरा दैत्यैर्युद्ध्यमानाः पराजिताः । असहन्तो हि तत्तेजः पलायनपरायणाः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">2.4.8.6</span>
+  <span><span class="deva verse-first">जगर्जुरसुरास्तत्र जयिनः सुकृतोद्यमाः । सिंहनादं प्रकुर्वन्तः कोलाहलपरायणाः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">2.4.8.7</span>
+  <span><span class="deva verse-first">एतस्मिन्नन्तरे तत्र वीरभद्रो रुषान्वितः । आससाद गणैर्वीरैस्तारकं वीरमानिनम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">2.4.8.8</span>
+  <span><span class="deva verse-first">निर्जरान् पृष्ठतः कृत्वा शिवकोपोद्भवो बली । तत्सम्मुखो बभूवाथ योद्धुकामो गणाग्रणीः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">2.4.8.9</span>
+  <span><span class="deva verse-first">तदा ते प्रमथाः सर्वे दैत्याश्च परमोत्सवाः । युयुधुः संयुगेऽन्योन्यं प्रसक्ताश्च महारणे ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">2.4.8.10</span>
+  <span><span class="deva verse-first">त्रिशूलैरृष्टिभिः पाशैः खड्गैः परशुपट्टिशैः । निजघ्नुःसमरेऽन्योऽन्यं रणे रणविशारदाः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">2.4.8.11</span>
+  <span><span class="deva verse-first">तारको वीरभद्रेण स त्रिशूलाहतो भृशम् । पपात सहसा भूमौ क्षणं मूर्छापरिप्लुतः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">2.4.8.12</span>
+  <span><span class="deva verse-first">उत्थाय स द्रुतं वीरस्तारको दैत्यसत्तमः । लब्धसञ्ज्ञो बलाच्छक्त्या वीरभद्रं जघान ह ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">2.4.8.13</span>
+  <span><span class="deva verse-first">वीरभद्रस्तथा वीरो महातेजा हि तारकम् । जघान त्रिशिखेनाशु घोरेण निशितेन तम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">2.4.8.14</span>
+  <span><span class="deva verse-first">सोऽपि शक्त्या वीरभद्रं जघान समरे ततः । तारको दितिजाधीशः प्रबलो वीरसम्मतः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">2.4.8.15</span>
+  <span><span class="deva verse-first">एवं संयुद्ध्यमानौ तौ जघ्नतुश्चेतरेतरम् । नानास्त्रशस्त्रैः समरे रणविद्याविशारदौ ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">2.4.8.16</span>
+  <span><span class="deva verse-first">तयोर्महात्मनोस्तत्र द्वन्द्वयुद्धमभूत्तदा । सर्वेषां पश्यतामेव तुमुलं रोमहर्षणम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">2.4.8.17</span>
+  <span><span class="deva verse-first">ततो भेरीमृदङ्गाश्च पटहानकगोमुखाः । विनेदुर्विहता वीरैः शृण्वतां सुभयानकाः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">2.4.8.18</span>
+  <span><span class="deva verse-first">युयुधातेतिसन्नद्धौ प्रहारैर्जर्जरीकृतौ । अन्योऽन्यमतिसंरब्धौ तौ बुधाङ्गारकाविव ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">2.4.8.19</span>
+  <span><span class="deva verse-first">एवं दृष्ट्वा तदा युद्धं वीरभद्रस्य तेन च । तत्र गत्वा वीरभद्रमवोचस्त्वं शिवप्रियः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">2.4.8.20</span>
+  <span><span class="deva verse-first">वीरभद्र महावीर गणानामग्रणीर्भवान् । निवर्तस्व रणादस्माद्रोचते न वधस्त्वया ॥</span><span class="verse-spk">नारदः &rarr; वीरभद्रः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">2.4.8.21</span>
+  <span><span class="deva verse-first">एवं निशम्य त्वद्वाक्यं वीरभद्रो गणाग्रणीः । अवदत्स रुषाविष्टस्त्वां तदा तु कृताञ्जलिः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">2.4.8.22</span>
+  <span><span class="deva verse-first">मुनिवर्य महाप्राज्ञ शृणु मे परमं वचः । तारकं च वधिष्यामि पश्य मेऽद्य पराक्रमम् ॥</span><span class="verse-spk">वीरभद्रः &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">2.4.8.23</span>
+  <span><span class="deva verse-first">आनयन्ति च ये वीराःस्वामिनं रणसंसदि । ते पापिनो महाक्लीबा विनश्यन्ति रणं गताः ॥</span><span class="verse-spk">वीरभद्रः &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">2.4.8.24</span>
+  <span><span class="deva verse-first">असद्गतिं प्राप्नुवन्ति तेषां च निरयो ध्रुवम् । वीरभद्रो हि विज्ञेयो न वाच्यस्ते कदाचन ॥</span><span class="verse-spk">वीरभद्रः &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">2.4.8.25</span>
+  <span><span class="deva verse-first">शस्त्रास्त्रैर्भिन्नगात्रा ये रणं कुर्वन्ति निर्भयाः । इहामुत्र प्रशंस्यास्ते लभन्ते सुखमद्भुतम् ॥</span><span class="verse-spk">वीरभद्रः &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">2.4.8.26</span>
+  <span><span class="deva verse-first">शृण्वन्तु मम वाक्यानि देवा हरिपुरोगमाः । अतारकां महीमद्य करिष्ये स्वामिवर्जितः ॥</span><span class="verse-spk">वीरभद्रः &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">2.4.8.27</span>
+  <span><span class="deva verse-first">इत्युक्त्वा प्रमथैस्सार्द्धं वीरभद्रो हि शूलधृक् । विचिन्त्य मनसा शम्भुं युयुधे तारकेण हि ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">2.4.8.28</span>
+  <span><span class="deva verse-first">वृषारूढैरनेकैश्च त्रिशूलवरधारिभिः । महावीरैः त्रिनेत्रैश्च स रेजे रणसङ्गतः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">2.4.8.29</span>
+  <span><span class="deva verse-first">कोलाहलं प्रकुर्वन्तो निर्भयाः शतशो गणाः । वीरभद्रं पुरस्कृत्य युयुधुर्दानवैः सह ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">2.4.8.30</span>
+  <span><span class="deva verse-first">असुरास्तेऽपि युयुधुः तारकासुरजीविनः । बलोत्कटा महावीरा मर्दयन्तो गणान् रुषा ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">2.4.8.31</span>
+  <span><span class="deva verse-first">पुनः पुनश्चैव बभूव सङ्गरो महोत्कटो दैत्यवरैर्गणानाम् । प्रहर्षमाणाः परमास्त्रकोविदाः तदा गणास्ते जयिनो बभूवुः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">2.4.8.32</span>
+  <span><span class="deva verse-first">गणैर्जितास्ते प्रबलैरसुरा विमुखा रणे । पलायनपरा जाता व्यथिता व्यग्रमानसाः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">2.4.8.33</span>
+  <span><span class="deva verse-first">एवं भ्रष्टं स्वसैन्यं तद् दृष्ट्वा तत्पालकोऽसुरः । तारको हि रुषाविष्टो हन्तुं देवगणान् ययौ ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">2.4.8.34</span>
+  <span><span class="deva verse-first">भुजानामयुतं कृत्वा सिंहमारुह्य वेगतः । पातयामास तान्देवान् गणांश्च रणमूर्द्धनि ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">2.4.8.35</span>
+  <span><span class="deva verse-first">स दृष्ट्वा तस्य तत्कर्म वीरभद्रो गणाग्रणीः । चकार सुमहत्कोपं तद्वधाय महाबली ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">2.4.8.36</span>
+  <span><span class="deva verse-first">स्मृत्वा शिवपदाम्भोजं जग्राह त्रिशिखं परम् । जज्वलुस्तेजसा तस्य दिशः सर्वा नभस्तथा ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">2.4.8.37</span>
+  <span><span class="deva verse-first">एतस्मिन्नन्तरे स्वामी वारयामास तं रणात् । वीरबाहुमुखान्सद्यो महाकौतुकदर्शकः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">2.4.8.38</span>
+  <span><span class="deva verse-first">तदाज्ञया वीरभद्रो निवृत्तोऽभूद्रणात्तदा । कोपं चक्रे महावीरस्तारकोऽसुरनायकः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">2.4.8.39</span>
+  <span><span class="deva verse-first">चकार बाणवृष्टिं च सुरोपरि तदाऽसुरः । तप्तोऽऽह्वासीत्सुरान्सद्यो नानास्त्ररणकोविदः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">2.4.8.40</span>
+  <span><span class="deva verse-first">एवं कृत्वा महत्कर्म तारकोऽसुरपालकः । सर्वेषामपि देवानामशक्यो बलिनां वरः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">2.4.8.41</span>
+  <span><span class="deva verse-first">एवं निहन्यमानांस्तान् दृष्ट्वा देवान् भयाकुलान् । कोपं कृत्वा रणायाशु सन्नद्धोऽभवदच्युतः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">2.4.8.42</span>
+  <span><span class="deva verse-first">चक्रं सुदर्शनं शार्ङ्गं धनुरादाय सायुधः । अभ्युद्ययौ महादैत्यं रणाय भगवान् हरिः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">2.4.8.43</span>
+  <span><span class="deva verse-first">ततःसमभवद्युद्धं हरितारकयोर्महत् । लोमहर्षणमत्युग्रं सर्वेषां पश्यतां मुने ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">2.4.8.44</span>
+  <span><span class="deva verse-first">गदामुद्यम्य स हरिर्जघानासुरमोजसा । द्विधा चकार तां दैत्यस्त्रिशिखेन महाबली ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">2.4.8.45</span>
+  <span><span class="deva verse-first">ततः स क्रुद्धो भगवान्देवानामभयङ्करः । शार्ङ्गच्युतैः शरव्यूहैर्जघानासुरनायकम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">2.4.8.46</span>
+  <span><span class="deva verse-first">सोऽपि दैत्यो महावीरस्तारकः परवीरहा । चिच्छेद सकलान्बाणान्स्वशरैर्निशितैर्द्रुतम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">2.4.8.47</span>
+  <span><span class="deva verse-first">अथ शक्त्या जघानाशु मुरारिं तारकासुरः । भूमौ पपात स हरिस्तत्प्रहारेण मूर्च्छितः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">2.4.8.48</span>
+  <span><span class="deva verse-first">जग्राह स रुषा चक्रमुत्थितः क्षणतोऽच्युतः । सिंहनादं महत्कृत्वा ज्वलज्ज्वालासमाकुलम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">2.4.8.49</span>
+  <span><span class="deva verse-first">तेन तं च जघानासौ दैत्यानामधिपं हरिः । तत्प्रहारेण महता व्यथितो न्यपतद्भुवि ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">2.4.8.50</span>
+  <span><span class="deva verse-first">पुनश्चोत्थाय दैत्येन्द्रस्तारकोऽसुरनायकः । चिच्छेद त्वरितं चक्रं स्वशक्त्यातिबलान्वितः ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">2.4.8.51</span>
+  <span><span class="deva verse-first">पुनस्तया महाशक्त्या जघानामरवल्लभम् । अच्युतोऽपि महावीरो नन्दकेन जघान तम् ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">2.4.8.52</span>
+  <span><span class="deva verse-first">एवमन्योऽन्यमसुरो विष्णुश्च बलवानुभौ । युयुधाते रणे भूरि तत्राक्षतबलौ मुने ॥</span><span class="verse-spk">ब्रह्मा &rarr; नारदः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-07/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 7 — Yuddhaprārambhavarṇanam</div></a><a class="next" href="../adhyaya-09/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 9 — Tārakavākyaśakraviṣṇuvīrabhadrayuddhavarṇanam</div></a></div>
+
+<div class="footer">Shiva Purana Study &middot; verse-by-verse study library</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shiva-purana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
