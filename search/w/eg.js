@@ -1,1 +1,1 @@
-SP.words("eg",{"ego":"wf,1n,6ig,21b,2x2,u,bd,1,4,2i6,1si,na","egg":"1s9,5,1,1,1,dv,5,1,1,1,1,23m,7lq,1gl,53,l,6,d6,1,4c,1x7,9f,1,b,1,2,6,3,4d,9,ji,40,cf,zc,3d,48,6,gf","eggs":"418,9h2,109,1ej,v,96,23s,3i,5a","egoity":"heh","egoistic":"iqd,4"});
+SP.words("eg",{"ego":"wf,1n,25,6gb,21b,2x2,u,bd,1,4,2i6,1si,na","egg":"1s9,5,1,1,1,dv,5,1,1,1,1,23m,7lq,1gl,53,l,6,d6,1,4c,1x7,9f,1,b,1,2,6,3,4d,9,ji,40,cf,zc,3d,48,6,gf","eggs":"418,9h2,109,1ej,v,96,23s,3i,5a","egoity":"heh","egoistic":"iqd,4"});
